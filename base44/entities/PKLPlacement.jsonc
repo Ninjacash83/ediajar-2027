@@ -1,0 +1,69 @@
+{
+  "name": "PKLPlacement",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa"
+    },
+    "kelas": {
+      "type": "string",
+      "description": "Kelas siswa"
+    },
+    "mitra_nama": {
+      "type": "string",
+      "description": "Nama mitra industri/perusahaan"
+    },
+    "mitra_alamat": {
+      "type": "string",
+      "description": "Alamat mitra industri"
+    },
+    "mitra_kontak": {
+      "type": "string",
+      "description": "Kontak mitra industri"
+    },
+    "pembimbing_mitra": {
+      "type": "string",
+      "description": "Nama pembimbing dari mitra industri"
+    },
+    "pembimbing_sekolah": {
+      "type": "string",
+      "description": "Nama guru pembimbing dari sekolah"
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal mulai PKL"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal selesai PKL"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Ditempatkan",
+        "Sedang PKL",
+        "Selesai",
+        "Dibatalkan"
+      ],
+      "default": "Ditempatkan"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan tambahan"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "siswa_nama",
+    "mitra_nama",
+    "tanggal_mulai",
+    "tanggal_selesai"
+  ]
+}

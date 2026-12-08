@@ -1,0 +1,44 @@
+{
+  "name": "LibraryMember",
+  "type": "object",
+  "properties": {
+    "nomor_anggota": {
+      "type": "string",
+      "description": "Nomor anggota perpustakaan"
+    },
+    "tipe_anggota": {
+      "type": "string",
+      "enum": [
+        "Siswa",
+        "Guru"
+      ],
+      "description": "Tipe anggota"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa jika anggota adalah siswa"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru jika anggota adalah guru"
+    },
+    "tanggal_daftar": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pendaftaran"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Aktif",
+        "Tidak Aktif"
+      ],
+      "default": "Aktif"
+    }
+  },
+  "required": [
+    "nomor_anggota",
+    "tipe_anggota",
+    "tanggal_daftar"
+  ]
+}

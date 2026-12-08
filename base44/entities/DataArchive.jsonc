@@ -1,0 +1,45 @@
+{
+  "name": "DataArchive",
+  "type": "object",
+  "properties": {
+    "entity_type": {
+      "type": "string",
+      "description": "Nama entity asli yang diarsipkan (contoh: Student, RKAS, Payment)"
+    },
+    "entity_label": {
+      "type": "string",
+      "description": "Label entity untuk tampilan"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran data yang diarsipkan (contoh: 2023/2024)"
+    },
+    "operation": {
+      "type": "string",
+      "enum": [
+        "move",
+        "copy"
+      ],
+      "description": "move = pindahkan (hapus dari asli), copy = salin (tetap simpan di asli)"
+    },
+    "record_count": {
+      "type": "number",
+      "description": "Jumlah record yang diarsipkan"
+    },
+    "data_json": {
+      "type": "string",
+      "description": "JSON string berisi array data yang diarsipkan"
+    },
+    "note": {
+      "type": "string",
+      "description": "Catatan tambahan"
+    }
+  },
+  "required": [
+    "entity_type",
+    "tahun_ajaran",
+    "operation",
+    "record_count",
+    "data_json"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "StudentGraduation",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa yang lulus"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran kelulusan (contoh: 2023/2024)"
+    },
+    "tanggal_lulus": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kelulusan"
+    },
+    "status_kelulusan": {
+      "type": "string",
+      "enum": [
+        "LULUS",
+        "TIDAK LULUS",
+        "DITUNDA"
+      ],
+      "default": "LULUS",
+      "description": "Status kelulusan siswa"
+    },
+    "nomor_ijazah": {
+      "type": "string",
+      "description": "Nomor ijazah"
+    },
+    "nomor_skhun": {
+      "type": "string",
+      "description": "Nomor SKHUN"
+    },
+    "rata_rata_nilai": {
+      "type": "number",
+      "description": "Rata-rata nilai kelulusan"
+    },
+    "predikat": {
+      "type": "string",
+      "enum": [
+        "Sangat Baik",
+        "Baik",
+        "Cukup"
+      ],
+      "description": "Predikat kelulusan"
+    },
+    "sekolah_lanjutan": {
+      "type": "string",
+      "description": "Nama sekolah lanjutan (SMA/SMK)"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "tahun_ajaran",
+    "tanggal_lulus"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "PaymentCategory",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama jenis pembayaran (SPP, Ujian, Iuran, Kegiatan, dll)"
+    },
+    "warna": {
+      "type": "string",
+      "description": "Warna hex untuk badge dan card (contoh: #10b981)"
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan tampilan"
+    }
+  },
+  "required": [
+    "nama"
+  ]
+}

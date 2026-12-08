@@ -1,0 +1,48 @@
+{
+  "name": "TeacherDuty",
+  "type": "object",
+  "properties": {
+    "hari": {
+      "type": "string",
+      "enum": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "description": "Hari piket"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru yang bertugas"
+    },
+    "shift": {
+      "type": "string",
+      "enum": [
+        "Pagi",
+        "Siang",
+        "Full Day"
+      ],
+      "default": "Full Day"
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai piket (HH:MM)"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai piket (HH:MM)"
+    },
+    "tugas": {
+      "type": "string",
+      "description": "Deskripsi tugas piket"
+    }
+  },
+  "required": [
+    "hari",
+    "guru_id"
+  ]
+}

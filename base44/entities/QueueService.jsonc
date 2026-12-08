@@ -1,0 +1,35 @@
+{
+  "name": "QueueService",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama jenis layanan"
+    },
+    "kode": {
+      "type": "string",
+      "description": "Kode prefix nomor antrian (contoh: A, B, C)"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi layanan"
+    },
+    "estimasi_durasi": {
+      "type": "number",
+      "default": 5,
+      "description": "Estimasi durasi pelayanan dalam menit"
+    },
+    "aktif": {
+      "type": "boolean",
+      "default": true
+    },
+    "urutan": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "nama",
+    "kode"
+  ]
+}

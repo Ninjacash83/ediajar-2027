@@ -1,0 +1,70 @@
+{
+  "name": "Payment",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas saat pembayaran"
+    },
+    "jenis_pembayaran": {
+      "type": "string",
+      "description": "Jenis pembayaran (dinamis, mengacu pada PaymentCategory)"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan pembayaran"
+    },
+    "jumlah_tagihan": {
+      "type": "number",
+      "description": "Total jumlah tagihan yang harus dibayar"
+    },
+    "nominal": {
+      "type": "number",
+      "description": "Jumlah pembayaran pertama / cicilan ke-1"
+    },
+    "cicilan": {
+      "type": "array",
+      "description": "Daftar cicilan tambahan",
+      "items": {
+        "type": "object",
+        "properties": {
+          "nominal": {
+            "type": "number"
+          },
+          "tanggal": {
+            "type": "string"
+          },
+          "keterangan": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "tanggal_pembayaran": {
+      "type": "string",
+      "format": "date"
+    },
+    "bulan": {
+      "type": "string",
+      "description": "Bulan pembayaran (untuk SPP)"
+    },
+    "tahun": {
+      "type": "string",
+      "description": "Tahun pembayaran"
+    },
+    "nomor_kwitansi": {
+      "type": "string",
+      "description": "Nomor kwitansi"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "jenis_pembayaran",
+    "nominal",
+    "tanggal_pembayaran"
+  ]
+}

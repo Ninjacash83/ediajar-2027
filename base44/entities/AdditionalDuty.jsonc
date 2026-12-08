@@ -1,0 +1,23 @@
+{
+  "name": "AdditionalDuty",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama tugas tambahan (contoh: Wali Kelas, Bendahara, Kepala Lab IPA)"
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan tampilan",
+      "default": 0
+    },
+    "aktif": {
+      "type": "boolean",
+      "default": true,
+      "description": "Status aktif tugas tambahan"
+    }
+  },
+  "required": [
+    "nama"
+  ]
+}

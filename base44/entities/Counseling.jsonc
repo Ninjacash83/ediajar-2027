@@ -1,0 +1,51 @@
+{
+  "name": "Counseling",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal konseling"
+    },
+    "guru_bk_id": {
+      "type": "string",
+      "description": "ID guru BK"
+    },
+    "jenis_konseling": {
+      "type": "string",
+      "enum": [
+        "Pribadi",
+        "Sosial",
+        "Belajar",
+        "Karir"
+      ],
+      "default": "Pribadi"
+    },
+    "permasalahan": {
+      "type": "string",
+      "description": "Deskripsi permasalahan"
+    },
+    "tindakan": {
+      "type": "string",
+      "description": "Tindakan yang dilakukan"
+    },
+    "hasil": {
+      "type": "string",
+      "description": "Hasil konseling"
+    },
+    "tindak_lanjut": {
+      "type": "string",
+      "description": "Rencana tindak lanjut"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "tanggal",
+    "jenis_konseling",
+    "permasalahan"
+  ]
+}

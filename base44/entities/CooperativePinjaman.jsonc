@@ -1,0 +1,67 @@
+{
+  "name": "CooperativePinjaman",
+  "type": "object",
+  "properties": {
+    "nama_anggota": {
+      "type": "string",
+      "description": "Nama anggota peminjam"
+    },
+    "tipe_anggota": {
+      "type": "string",
+      "enum": [
+        "Siswa",
+        "Guru"
+      ],
+      "default": "Siswa",
+      "description": "Tipe anggota (Siswa/Guru)"
+    },
+    "kelas": {
+      "type": "string",
+      "description": "Kelas anggota"
+    },
+    "tanggal_pinjam": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal peminjaman"
+    },
+    "jumlah_pinjam": {
+      "type": "number",
+      "description": "Jumlah pinjaman (Rp)"
+    },
+    "cicilan_per_bulan": {
+      "type": "number",
+      "description": "Cicilan per bulan (Rp)"
+    },
+    "bunga_persen": {
+      "type": "number",
+      "default": 0,
+      "description": "Bunga pinjaman (%)"
+    },
+    "total_bayar": {
+      "type": "number",
+      "description": "Total yang harus dibayar (Rp)"
+    },
+    "sisa_pinjaman": {
+      "type": "number",
+      "description": "Sisa pinjaman (Rp)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Berjalan",
+        "Lunas"
+      ],
+      "default": "Berjalan",
+      "description": "Status pinjaman"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "nama_anggota",
+    "tanggal_pinjam",
+    "jumlah_pinjam"
+  ]
+}

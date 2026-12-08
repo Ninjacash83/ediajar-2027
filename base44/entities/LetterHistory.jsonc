@@ -1,0 +1,48 @@
+{
+  "name": "LetterHistory",
+  "type": "object",
+  "properties": {
+    "template_key": {
+      "type": "string",
+      "description": "Kunci template surat (mis. ket_aktif, edaran, sppd)"
+    },
+    "template_label": {
+      "type": "string",
+      "description": "Nama tampilan template"
+    },
+    "nomor_surat": {
+      "type": "string",
+      "description": "Nomor surat yang diterbitkan"
+    },
+    "tanggal_surat": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal surat"
+    },
+    "perihal": {
+      "type": "string",
+      "description": "Perihal / keperluan surat"
+    },
+    "nama_penerima": {
+      "type": "string",
+      "description": "Nama siswa / tujuan surat"
+    },
+    "kelas": {
+      "type": "string",
+      "description": "Kelas siswa (jika relevan)"
+    },
+    "form_data": {
+      "type": "string",
+      "description": "JSON seluruh data form saat surat dicetak (untuk cetak ulang)"
+    },
+    "html_content": {
+      "type": "string",
+      "description": "HTML konten surat (untuk preview / cetak ulang)"
+    }
+  },
+  "required": [
+    "template_key",
+    "template_label",
+    "tanggal_surat"
+  ]
+}

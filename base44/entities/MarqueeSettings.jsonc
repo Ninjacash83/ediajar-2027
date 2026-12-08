@@ -1,0 +1,53 @@
+{
+  "name": "MarqueeSettings",
+  "type": "object",
+  "properties": {
+    "text": {
+      "type": "string",
+      "description": "Teks yang akan ditampilkan sebagai marquee"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": false,
+      "description": "Status aktif marquee"
+    },
+    "bg_color": {
+      "type": "string",
+      "default": "bg-blue-600",
+      "description": "Kelas Tailwind untuk warna background"
+    },
+    "text_color": {
+      "type": "string",
+      "default": "text-white",
+      "description": "Kelas Tailwind untuk warna teks"
+    },
+    "font_style": {
+      "type": "string",
+      "default": "font-normal",
+      "description": "Kelas Tailwind untuk gaya tulisan"
+    },
+    "font_size": {
+      "type": "string",
+      "default": "text-sm",
+      "description": "Ukuran font"
+    },
+    "icon": {
+      "type": "string",
+      "default": "",
+      "description": "Nama ikon lucide-react (opsional)"
+    },
+    "speed": {
+      "type": "string",
+      "enum": [
+        "Lambat",
+        "Sedang",
+        "Cepat"
+      ],
+      "default": "Sedang",
+      "description": "Kecepatan animasi marquee"
+    }
+  },
+  "required": [
+    "text"
+  ]
+}

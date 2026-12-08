@@ -1,0 +1,122 @@
+{
+  "name": "SupervisionRecord",
+  "type": "object",
+  "properties": {
+    "teacher_id": {
+      "type": "string",
+      "description": "ID Teacher yang disupervisi (referensi entity Teacher)"
+    },
+    "supervisor_id": {
+      "type": "string",
+      "description": "ID Teacher supervisor (opsional)"
+    },
+    "supervisor_name": {
+      "type": "string",
+      "description": "Nama supervisor"
+    },
+    "subject_id": {
+      "type": "string",
+      "description": "ID Subject"
+    },
+    "class_id": {
+      "type": "string",
+      "description": "ID Class"
+    },
+    "school_id": {
+      "type": "string",
+      "description": "ID SchoolProfile"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun pelajaran, mis. 2026/2027"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "konsentrasi_keahlian": {
+      "type": "string"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "jam_pelajaran": {
+      "type": "string"
+    },
+    "materi": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "SCHEDULED",
+        "IN_PROGRESS",
+        "SUBMITTED",
+        "REVIEWED",
+        "FOLLOW_UP",
+        "COMPLETED"
+      ],
+      "default": "DRAFT"
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Map kode indikator -> {score, note}"
+    },
+    "section_scores": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Subtotal per bagian (dihitung otomatis)"
+    },
+    "total_score": {
+      "type": "number"
+    },
+    "final_score": {
+      "type": "number"
+    },
+    "predicate": {
+      "type": "string"
+    },
+    "catatan": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "refleksi": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "followups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "review_note": {
+      "type": "string"
+    },
+    "updated_by": {
+      "type": "string"
+    },
+    "submitted_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "teacher_id"
+  ]
+}

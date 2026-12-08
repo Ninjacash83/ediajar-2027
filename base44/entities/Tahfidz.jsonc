@@ -1,0 +1,79 @@
+{
+  "name": "Tahfidz",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa"
+    },
+    "kelas": {
+      "type": "string",
+      "description": "Kelas siswa"
+    },
+    "juz": {
+      "type": "number",
+      "description": "Juz Al-Qur'an (1-30)",
+      "minimum": 1,
+      "maximum": 30
+    },
+    "surat": {
+      "type": "string",
+      "description": "Nama surat"
+    },
+    "ayat_mulai": {
+      "type": "number",
+      "description": "Ayat mulai hafalan"
+    },
+    "ayat_selesai": {
+      "type": "number",
+      "description": "Ayat selesai hafalan"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal setoran hafalan"
+    },
+    "nilai": {
+      "type": "string",
+      "enum": [
+        "Mumtaz",
+        "Jayyid Jiddan",
+        "Jayyid",
+        "Maqbul"
+      ],
+      "description": "Nilai hafalan"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Lancar",
+        "Cukup Lancar",
+        "Belum Lancar",
+        "Murojaah"
+      ],
+      "default": "Cukup Lancar",
+      "description": "Status kelancaran hafalan"
+    },
+    "guru_penguji": {
+      "type": "string",
+      "description": "Nama guru penguji tahfidz"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan tambahan"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "siswa_nama",
+    "juz",
+    "surat",
+    "ayat_mulai",
+    "ayat_selesai",
+    "tanggal"
+  ]
+}

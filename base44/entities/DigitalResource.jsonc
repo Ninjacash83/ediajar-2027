@@ -1,0 +1,77 @@
+{
+  "name": "DigitalResource",
+  "type": "object",
+  "properties": {
+    "judul": {
+      "type": "string",
+      "description": "Judul sumber belajar"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi sumber belajar"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "E-Book",
+        "Video",
+        "Audio",
+        "Artikel",
+        "Presentasi",
+        "Worksheet",
+        "Link External"
+      ],
+      "default": "E-Book"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran terkait"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file sumber belajar"
+    },
+    "external_url": {
+      "type": "string",
+      "description": "URL external (YouTube, website, dll)"
+    },
+    "thumbnail_url": {
+      "type": "string",
+      "description": "URL thumbnail"
+    },
+    "ukuran_file_mb": {
+      "type": "number",
+      "description": "Ukuran file dalam MB"
+    },
+    "jumlah_download": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah download"
+    },
+    "jumlah_view": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah dilihat"
+    },
+    "penulis": {
+      "type": "string",
+      "description": "Penulis/pembuat"
+    },
+    "tags": {
+      "type": "string",
+      "description": "Tag untuk pencarian (comma separated)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Aktif",
+        "Arsip"
+      ],
+      "default": "Aktif"
+    }
+  },
+  "required": [
+    "judul",
+    "kategori"
+  ]
+}

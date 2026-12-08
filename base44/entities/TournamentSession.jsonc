@@ -1,0 +1,71 @@
+{
+  "name": "TournamentSession",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "description": "Kode sesi 6 karakter untuk siswa bergabung"
+    },
+    "mode": {
+      "type": "string",
+      "enum": [
+        "kahoot",
+        "bracket"
+      ],
+      "default": "kahoot",
+      "description": "Mode turnamen: kahoot (semua bersamaan) atau bracket (1 vs 1)"
+    },
+    "jenis_game": {
+      "type": "string",
+      "description": "Jenis game/kategori soal"
+    },
+    "questions": {
+      "type": "string",
+      "description": "Array soal dalam format JSON"
+    },
+    "manual_questions": {
+      "type": "string",
+      "description": "JSON array soal manual (untuk jenis_game = Soal Manual)"
+    },
+    "current_question": {
+      "type": "number",
+      "description": "Indeks soal saat ini (0-based)",
+      "default": -1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "waiting",
+        "question",
+        "result",
+        "leaderboard",
+        "bracket_playing",
+        "bracket_result",
+        "finished"
+      ],
+      "default": "waiting"
+    },
+    "time_per_question": {
+      "type": "number",
+      "default": 20
+    },
+    "question_started_at": {
+      "type": "string",
+      "description": "Timestamp ISO kapan soal mulai ditampilkan"
+    },
+    "bracket_data": {
+      "type": "string",
+      "description": "JSON struktur bracket: rounds, currentRound, currentMatch, champion"
+    },
+    "questions_per_match": {
+      "type": "number",
+      "description": "Jumlah soal per match (untuk mode bracket)",
+      "default": 5
+    }
+  },
+  "required": [
+    "code",
+    "jenis_game",
+    "questions"
+  ]
+}

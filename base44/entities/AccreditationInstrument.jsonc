@@ -1,0 +1,41 @@
+{
+  "name": "AccreditationInstrument",
+  "type": "object",
+  "properties": {
+    "butir": {
+      "type": "string",
+      "description": "Nomor butir instrumen (contoh: 1.1.1)"
+    },
+    "standar": {
+      "type": "string",
+      "description": "Nama standar akreditasi"
+    },
+    "indikator": {
+      "type": "string",
+      "description": "Indikator pemenuhan standar"
+    },
+    "bobot": {
+      "type": "number",
+      "default": 1,
+      "description": "Bobot nilai butir instrumen"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Terpenuhi",
+        "Belum",
+        "Dalam Proses"
+      ],
+      "default": "Belum"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan tambahan"
+    }
+  },
+  "required": [
+    "butir",
+    "standar",
+    "indikator"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "KAIHHabit",
+  "type": "object",
+  "properties": {
+    "kode": {
+      "type": "string",
+      "description": "Kode unik kebiasaan, mis. bangun_pagi"
+    },
+    "nama": {
+      "type": "string",
+      "description": "Nama kebiasaan, mis. Bangun Pagi"
+    },
+    "deskripsi": {
+      "type": "string"
+    },
+    "urutan": {
+      "type": "number",
+      "default": 1,
+      "description": "Urutan tampil 1-7"
+    },
+    "ikon": {
+      "type": "string",
+      "description": "Nama ikon: sunrise, sparkles, dumbbell, apple, book, handshake, moon"
+    },
+    "warna": {
+      "type": "string",
+      "description": "Palet warna: emerald, teal, amber, orange, blue, rose, violet"
+    },
+    "target_harian": {
+      "type": "number",
+      "default": 1,
+      "description": "Target aktivitas per hari"
+    },
+    "target_mingguan": {
+      "type": "number",
+      "default": 7,
+      "description": "Target aktivitas terverifikasi per minggu"
+    },
+    "indikator": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Daftar indikator universal kebiasaan"
+    },
+    "varian_indikator": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "agama": {
+            "type": "string"
+          },
+          "indikator": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "description": "Indikator khusus per agama/keyakinan (dipakai pada kebiasaan Beribadah)"
+    },
+    "jenjang_target": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Override target per jenjang, mis. { \"SD\": 5, \"SMP\": 6 }"
+    },
+    "aktif": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "kode",
+    "nama"
+  ]
+}

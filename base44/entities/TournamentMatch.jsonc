@@ -1,0 +1,56 @@
+{
+  "name": "TournamentMatch",
+  "type": "object",
+  "properties": {
+    "tournament_id": {
+      "type": "string"
+    },
+    "round_number": {
+      "type": "number"
+    },
+    "match_number": {
+      "type": "number"
+    },
+    "player1_id": {
+      "type": "string"
+    },
+    "player2_id": {
+      "type": "string"
+    },
+    "player1_score": {
+      "type": "number",
+      "default": 0
+    },
+    "player2_score": {
+      "type": "number",
+      "default": 0
+    },
+    "winner_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "active",
+        "completed"
+      ],
+      "default": "pending"
+    },
+    "questions": {
+      "type": "string",
+      "description": "JSON soal pertandingan"
+    },
+    "answers": {
+      "type": "string",
+      "description": "JSON jawaban kedua pemain"
+    }
+  },
+  "required": [
+    "tournament_id",
+    "round_number",
+    "match_number",
+    "player1_id",
+    "player2_id"
+  ]
+}

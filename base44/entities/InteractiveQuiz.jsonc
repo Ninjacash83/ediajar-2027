@@ -1,0 +1,183 @@
+{
+  "name": "InteractiveQuiz",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pembuat kuis"
+    },
+    "topik_materi": {
+      "type": "string",
+      "description": "Topik/Materi kuis"
+    },
+    "jenjang_pendidikan": {
+      "type": "string",
+      "enum": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "description": "Jenjang pendidikan"
+    },
+    "fase": {
+      "type": "string",
+      "enum": [
+        "Fase A",
+        "Fase B",
+        "Fase C",
+        "Fase D",
+        "Fase E",
+        "Fase F"
+      ],
+      "description": "Fase kurikulum merdeka"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "mata_pelajaran_nama": {
+      "type": "string",
+      "description": "Nama mata pelajaran"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ],
+      "description": "Semester"
+    },
+    "capaian_pembelajaran": {
+      "type": "string",
+      "description": "Capaian pembelajaran (CP)"
+    },
+    "tujuan_pembelajaran": {
+      "type": "string",
+      "description": "Tujuan pembelajaran (TP)"
+    },
+    "jenis_kuis": {
+      "type": "string",
+      "enum": [
+        "Kuis Diagnostik",
+        "Kuis Formatif",
+        "Kuis Refleksi",
+        "Kuis Pengayaan"
+      ],
+      "default": "Kuis Formatif",
+      "description": "Jenis kuis"
+    },
+    "jumlah_pertanyaan": {
+      "type": "number",
+      "default": 10,
+      "description": "Jumlah pertanyaan"
+    },
+    "bentuk_soal": {
+      "type": "string",
+      "enum": [
+        "Pilihan Ganda",
+        "Benar-Salah",
+        "Isian Singkat",
+        "Uraian Singkat",
+        "Menjodohkan",
+        "Soal Bergambar"
+      ],
+      "default": "Pilihan Ganda",
+      "description": "Bentuk soal"
+    },
+    "level_kognitif": {
+      "type": "string",
+      "enum": [
+        "LOTS",
+        "MOTS",
+        "HOTS"
+      ],
+      "default": "MOTS",
+      "description": "Level kognitif soal"
+    },
+    "tingkat_kesulitan": {
+      "type": "string",
+      "enum": [
+        "Mudah",
+        "Sedang",
+        "Sulit"
+      ],
+      "default": "Sedang",
+      "description": "Tingkat kesulitan"
+    },
+    "konteks_soal": {
+      "type": "string",
+      "enum": [
+        "Keseharian",
+        "Literasi",
+        "Numerasi"
+      ],
+      "default": "Keseharian",
+      "description": "Konteks soal"
+    },
+    "deep_learning_mode": {
+      "type": "boolean",
+      "default": false,
+      "description": "Mode deep learning untuk soal kontekstual dan HOTS"
+    },
+    "gunakan_gambar": {
+      "type": "boolean",
+      "default": false,
+      "description": "Gunakan soal bergambar"
+    },
+    "gambar_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "URL gambar untuk kuis"
+    },
+    "enable_timer": {
+      "type": "boolean",
+      "default": false,
+      "description": "Aktifkan timer"
+    },
+    "durasi_menit": {
+      "type": "number",
+      "default": 15,
+      "description": "Durasi kuis dalam menit"
+    },
+    "enable_acak_soal": {
+      "type": "boolean",
+      "default": false,
+      "description": "Acak urutan soal"
+    },
+    "enable_acak_jawaban": {
+      "type": "boolean",
+      "default": false,
+      "description": "Acak urutan jawaban"
+    },
+    "konten_lengkap": {
+      "type": "string",
+      "description": "Konten lengkap kuis (paket, kunci, feedback) dalam JSON"
+    },
+    "quiz_link": {
+      "type": "string",
+      "description": "Link untuk share kuis"
+    },
+    "generated_by_ai": {
+      "type": "boolean",
+      "default": false,
+      "description": "Dibuat dengan AI atau manual"
+    }
+  },
+  "required": [
+    "topik_materi",
+    "jenjang_pendidikan",
+    "mata_pelajaran_nama",
+    "kelas_nama"
+  ]
+}

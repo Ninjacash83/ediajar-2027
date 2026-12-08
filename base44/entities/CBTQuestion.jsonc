@@ -1,0 +1,101 @@
+{
+  "name": "CBTQuestion",
+  "type": "object",
+  "properties": {
+    "ujian_id": {
+      "type": "string",
+      "description": "ID ujian"
+    },
+    "nomor_soal": {
+      "type": "number",
+      "description": "Nomor urut soal"
+    },
+    "tipe_soal": {
+      "type": "string",
+      "enum": [
+        "Pilihan Ganda",
+        "Essay",
+        "Benar/Salah"
+      ],
+      "default": "Pilihan Ganda",
+      "description": "Tipe soal"
+    },
+    "pertanyaan": {
+      "type": "string",
+      "description": "Pertanyaan soal"
+    },
+    "gambar_url": {
+      "type": "string",
+      "description": "URL gambar soal (opsional)"
+    },
+    "pilihan_a": {
+      "type": "string",
+      "description": "Pilihan jawaban A"
+    },
+    "pilihan_a_gambar": {
+      "type": "string",
+      "description": "URL gambar pilihan A (opsional)"
+    },
+    "pilihan_b": {
+      "type": "string",
+      "description": "Pilihan jawaban B"
+    },
+    "pilihan_b_gambar": {
+      "type": "string",
+      "description": "URL gambar pilihan B (opsional)"
+    },
+    "pilihan_c": {
+      "type": "string",
+      "description": "Pilihan jawaban C"
+    },
+    "pilihan_c_gambar": {
+      "type": "string",
+      "description": "URL gambar pilihan C (opsional)"
+    },
+    "pilihan_d": {
+      "type": "string",
+      "description": "Pilihan jawaban D"
+    },
+    "pilihan_d_gambar": {
+      "type": "string",
+      "description": "URL gambar pilihan D (opsional)"
+    },
+    "pilihan_e": {
+      "type": "string",
+      "description": "Pilihan jawaban E"
+    },
+    "pilihan_e_gambar": {
+      "type": "string",
+      "description": "URL gambar pilihan E (opsional)"
+    },
+    "jawaban_benar": {
+      "type": "string",
+      "description": "Kunci jawaban yang benar"
+    },
+    "pembahasan": {
+      "type": "string",
+      "description": "Pembahasan soal"
+    },
+    "bobot": {
+      "type": "number",
+      "default": 1,
+      "description": "Bobot nilai soal"
+    },
+    "gunakan_timer": {
+      "type": "boolean",
+      "default": false,
+      "description": "Aktifkan timer per soal"
+    },
+    "durasi_timer": {
+      "type": "number",
+      "default": 60,
+      "description": "Durasi timer per soal dalam detik"
+    }
+  },
+  "required": [
+    "ujian_id",
+    "nomor_soal",
+    "pertanyaan",
+    "jawaban_benar"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "JobPosition",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama jabatan (contoh: Kepala Sekolah, Guru, Tenaga Kependidikan)"
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan tampilan",
+      "default": 0
+    },
+    "aktif": {
+      "type": "boolean",
+      "default": true,
+      "description": "Status aktif jabatan"
+    }
+  },
+  "required": [
+    "nama"
+  ]
+}

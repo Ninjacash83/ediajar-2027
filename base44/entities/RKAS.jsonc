@@ -1,0 +1,91 @@
+{
+  "name": "RKAS",
+  "type": "object",
+  "properties": {
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran anggaran (misal: 2024/2025)"
+    },
+    "kategori_kegiatan": {
+      "type": "string",
+      "description": "Nama kategori kegiatan besar (misal: Penerimaan Siswa Baru, Ujian Semester, dll)"
+    },
+    "kategori_belanja": {
+      "type": "string",
+      "enum": [
+        "Belanja Pegawai",
+        "Belanja Barang & Jasa",
+        "Belanja Modal",
+        "Belanja Pemeliharaan",
+        "Belanja Kegiatan Siswa",
+        "Belanja Lainnya"
+      ],
+      "description": "Kategori belanja"
+    },
+    "kode_rekening": {
+      "type": "string",
+      "description": "Kode rekening anggaran"
+    },
+    "uraian_kegiatan": {
+      "type": "string",
+      "description": "Uraian kegiatan/item belanja"
+    },
+    "volume": {
+      "type": "number",
+      "description": "Volume/jumlah"
+    },
+    "satuan": {
+      "type": "string",
+      "description": "Satuan (buah, paket, kegiatan, dsb)"
+    },
+    "harga_satuan": {
+      "type": "number",
+      "description": "Harga per satuan"
+    },
+    "anggaran_total": {
+      "type": "number",
+      "description": "Total anggaran (volume x harga satuan)"
+    },
+    "sumber_dana": {
+      "type": "string",
+      "enum": [
+        "BOS",
+        "APBD",
+        "Komite",
+        "Dana Lainnya"
+      ],
+      "default": "BOS",
+      "description": "Sumber dana"
+    },
+    "detail_bulan": {
+      "type": "array",
+      "description": "Rincian anggaran per bulan",
+      "items": {
+        "type": "object",
+        "properties": {
+          "bulan": {
+            "type": "string"
+          },
+          "anggaran_bulan": {
+            "type": "number"
+          },
+          "realisasi_bulan": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "tahun_ajaran",
+    "kategori_belanja",
+    "uraian_kegiatan",
+    "volume",
+    "harga_satuan",
+    "sumber_dana"
+  ]
+}

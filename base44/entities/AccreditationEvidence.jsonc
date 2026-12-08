@@ -1,0 +1,30 @@
+{
+  "name": "AccreditationEvidence",
+  "type": "object",
+  "properties": {
+    "instrument_id": {
+      "type": "string",
+      "description": "ID butir instrumen yang dibuktikan"
+    },
+    "judul": {
+      "type": "string",
+      "description": "Judul atau nama bukti"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi bukti"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file bukti yang diupload"
+    },
+    "link_url": {
+      "type": "string",
+      "description": "Link eksternal bukti"
+    }
+  },
+  "required": [
+    "instrument_id",
+    "judul"
+  ]
+}

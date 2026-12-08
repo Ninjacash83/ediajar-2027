@@ -1,0 +1,41 @@
+{
+  "name": "TournamentSessionAnswer",
+  "type": "object",
+  "properties": {
+    "session_id": {
+      "type": "string",
+      "description": "ID sesi turnamen"
+    },
+    "player_name": {
+      "type": "string",
+      "description": "Nama pemain"
+    },
+    "question_index": {
+      "type": "number",
+      "description": "Indeks soal yang dijawab"
+    },
+    "answer": {
+      "type": "string",
+      "description": "Jawaban yang dipilih"
+    },
+    "is_correct": {
+      "type": "boolean",
+      "description": "Apakah jawaban benar"
+    },
+    "score": {
+      "type": "number",
+      "description": "Skor yang didapat (berdasarkan kecepatan)",
+      "default": 0
+    },
+    "answered_at": {
+      "type": "string",
+      "description": "Timestamp ISO saat menjawab"
+    }
+  },
+  "required": [
+    "session_id",
+    "player_name",
+    "question_index",
+    "answer"
+  ]
+}

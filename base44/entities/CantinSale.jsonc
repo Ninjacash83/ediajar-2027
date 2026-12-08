@@ -1,0 +1,60 @@
+{
+  "name": "CantinSale",
+  "type": "object",
+  "properties": {
+    "nomor_transaksi": {
+      "type": "string",
+      "description": "Nomor transaksi unik"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal penjualan"
+    },
+    "metode_pembayaran": {
+      "type": "string",
+      "enum": [
+        "Tunai",
+        "E-Money"
+      ],
+      "default": "Tunai",
+      "description": "Metode pembayaran"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa (untuk pembayaran E-Money)"
+    },
+    "nomor_kartu": {
+      "type": "string",
+      "description": "Nomor kartu e-money (untuk pembayaran E-Money)"
+    },
+    "items": {
+      "type": "string",
+      "description": "JSON array item yang terjual [{produk_id, nama_produk, qty, harga, subtotal}]"
+    },
+    "total": {
+      "type": "number",
+      "description": "Total penjualan (Rp)"
+    },
+    "pembayaran": {
+      "type": "number",
+      "description": "Jumlah uang dibayar (Rp)"
+    },
+    "kembalian": {
+      "type": "number",
+      "description": "Kembalian (Rp)"
+    },
+    "nama_pembeli": {
+      "type": "string",
+      "description": "Nama pembeli (opsional)"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan"
+    }
+  },
+  "required": [
+    "tanggal",
+    "total"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "name": "QuestionBank",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pembuat bank soal"
+    },
+    "topik_materi": {
+      "type": "string",
+      "description": "Topik/Materi soal"
+    },
+    "jenjang_pendidikan": {
+      "type": "string",
+      "enum": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "description": "Jenjang pendidikan"
+    },
+    "fase": {
+      "type": "string",
+      "enum": [
+        "Fase A",
+        "Fase B",
+        "Fase C",
+        "Fase D",
+        "Fase E",
+        "Fase F"
+      ],
+      "description": "Fase kurikulum merdeka"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "mata_pelajaran_nama": {
+      "type": "string",
+      "description": "Nama mata pelajaran"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ],
+      "description": "Semester"
+    },
+    "capaian_pembelajaran": {
+      "type": "string",
+      "description": "Capaian pembelajaran (CP)"
+    },
+    "tujuan_pembelajaran": {
+      "type": "string",
+      "description": "Tujuan pembelajaran (TP)"
+    },
+    "level_kognitif": {
+      "type": "string",
+      "enum": [
+        "LOTS",
+        "MOTS",
+        "HOTS"
+      ],
+      "default": "MOTS",
+      "description": "Level kognitif soal"
+    },
+    "jumlah_soal": {
+      "type": "number",
+      "default": 10,
+      "description": "Jumlah soal"
+    },
+    "bentuk_soal": {
+      "type": "string",
+      "enum": [
+        "Pilihan Ganda",
+        "Pilihan Ganda Kompleks",
+        "Isian Singkat",
+        "Benar-Salah",
+        "Menjodohkan",
+        "Uraian",
+        "Studi Kasus",
+        "Soal Bergambar"
+      ],
+      "default": "Pilihan Ganda",
+      "description": "Bentuk soal"
+    },
+    "tingkat_kesulitan": {
+      "type": "string",
+      "enum": [
+        "Mudah",
+        "Sedang",
+        "Sulit"
+      ],
+      "default": "Sedang",
+      "description": "Tingkat kesulitan"
+    },
+    "konteks_soal": {
+      "type": "string",
+      "enum": [
+        "Keseharian",
+        "Literasi",
+        "Numerasi",
+        "Projek"
+      ],
+      "default": "Keseharian",
+      "description": "Konteks soal"
+    },
+    "bahasa_soal": {
+      "type": "string",
+      "default": "Bahasa Indonesia",
+      "description": "Bahasa soal"
+    },
+    "gunakan_gambar": {
+      "type": "boolean",
+      "default": false,
+      "description": "Gunakan soal bergambar"
+    },
+    "jenis_gambar": {
+      "type": "string",
+      "enum": [
+        "Diagram",
+        "Grafik/Tabel",
+        "Ilustrasi Situasi",
+        "Peta/Denah",
+        "Gambar Eksperimen/Proses"
+      ],
+      "description": "Jenis gambar untuk soal bergambar"
+    },
+    "gambar_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "URL gambar yang diupload"
+    },
+    "deep_learning_mode": {
+      "type": "boolean",
+      "default": false,
+      "description": "Mode deep learning untuk HOTS dan kontekstual"
+    },
+    "konten_lengkap": {
+      "type": "string",
+      "description": "Konten lengkap soal dalam format JSON (kisi-kisi, soal, kunci, pembahasan)"
+    },
+    "generated_by_ai": {
+      "type": "boolean",
+      "default": false,
+      "description": "Dibuat dengan AI atau manual"
+    }
+  },
+  "required": [
+    "topik_materi",
+    "jenjang_pendidikan",
+    "mata_pelajaran_nama",
+    "kelas_nama"
+  ]
+}

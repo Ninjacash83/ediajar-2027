@@ -1,0 +1,69 @@
+{
+  "name": "TeacherPerformanceAssessment",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string"
+    },
+    "penilai_id": {
+      "type": "string"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "tanggal_penilaian": {
+      "type": "string",
+      "format": "date"
+    },
+    "kompetensi_pedagogik": {
+      "type": "number",
+      "description": "Skor 1-100"
+    },
+    "kompetensi_kepribadian": {
+      "type": "number"
+    },
+    "kompetensi_sosial": {
+      "type": "number"
+    },
+    "kompetensi_profesional": {
+      "type": "number"
+    },
+    "kehadiran_persen": {
+      "type": "number"
+    },
+    "administrasi_guru": {
+      "type": "number"
+    },
+    "ketepatan_waktu": {
+      "type": "number"
+    },
+    "inovasi_pembelajaran": {
+      "type": "number"
+    },
+    "catatan": {
+      "type": "string"
+    },
+    "predikat": {
+      "type": "string",
+      "enum": [
+        "Amat Baik",
+        "Baik",
+        "Cukup",
+        "Kurang"
+      ]
+    }
+  },
+  "required": [
+    "guru_id",
+    "semester",
+    "tahun_ajaran",
+    "tanggal_penilaian"
+  ]
+}

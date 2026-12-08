@@ -1,0 +1,53 @@
+{
+  "name": "PsychologyResult",
+  "type": "object",
+  "properties": {
+    "test_id": {
+      "type": "string",
+      "description": "ID tes psikologi"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas siswa"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas siswa"
+    },
+    "tanggal_tes": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pengerjaan tes"
+    },
+    "skor_aspek": {
+      "type": "object",
+      "description": "JSON skor per aspek kecerdasan",
+      "additionalProperties": true
+    },
+    "kecerdasan_dominan": {
+      "type": "string",
+      "description": "Kecerdasan dengan skor tertinggi"
+    },
+    "analisis": {
+      "type": "string",
+      "description": "JSON array analisis lengkap per aspek"
+    },
+    "jawaban": {
+      "type": "string",
+      "description": "JSON jawaban siswa per soal"
+    }
+  },
+  "required": [
+    "test_id",
+    "siswa_nama",
+    "tanggal_tes"
+  ]
+}

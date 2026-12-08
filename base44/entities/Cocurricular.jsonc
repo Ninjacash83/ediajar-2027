@@ -1,0 +1,46 @@
+{
+  "name": "Cocurricular",
+  "type": "object",
+  "properties": {
+    "nama_kokurikuler": {
+      "type": "string",
+      "description": "Nama kokurikuler"
+    },
+    "pembina_id": {
+      "type": "string",
+      "description": "ID guru pembina"
+    },
+    "hari": {
+      "type": "string",
+      "enum": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ]
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai kegiatan"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai kegiatan"
+    },
+    "tempat": {
+      "type": "string",
+      "description": "Tempat kegiatan"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi kokurikuler"
+    }
+  },
+  "required": [
+    "nama_kokurikuler",
+    "hari"
+  ]
+}

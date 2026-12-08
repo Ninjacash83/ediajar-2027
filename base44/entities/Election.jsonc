@@ -1,0 +1,43 @@
+{
+  "name": "Election",
+  "type": "object",
+  "properties": {
+    "nama_pemilihan": {
+      "type": "string",
+      "description": "Nama pemilihan (OSIS, MPK, dll)"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi pemilihan"
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal mulai voting"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal selesai voting"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Persiapan",
+        "Berlangsung",
+        "Selesai"
+      ],
+      "default": "Persiapan",
+      "description": "Status pemilihan"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "nama_pemilihan",
+    "tanggal_mulai",
+    "tanggal_selesai"
+  ]
+}

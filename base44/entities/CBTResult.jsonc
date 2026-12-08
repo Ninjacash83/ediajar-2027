@@ -1,0 +1,113 @@
+{
+  "name": "CBTResult",
+  "type": "object",
+  "properties": {
+    "ujian_id": {
+      "type": "string",
+      "description": "ID ujian"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "waktu_mulai": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Waktu mulai mengerjakan"
+    },
+    "waktu_selesai": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Waktu selesai mengerjakan"
+    },
+    "durasi_pengerjaan": {
+      "type": "number",
+      "description": "Durasi pengerjaan dalam menit"
+    },
+    "jawaban": {
+      "type": "string",
+      "description": "JSON jawaban siswa"
+    },
+    "jumlah_benar": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah jawaban benar"
+    },
+    "jumlah_salah": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah jawaban salah"
+    },
+    "jumlah_kosong": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah tidak dijawab"
+    },
+    "nilai_pilihan_ganda": {
+      "type": "number",
+      "default": 0,
+      "description": "Nilai dari soal pilihan ganda dan benar/salah"
+    },
+    "nilai_essay": {
+      "type": "number",
+      "default": 0,
+      "description": "Nilai dari soal essay"
+    },
+    "nilai": {
+      "type": "number",
+      "description": "Nilai akhir (pilihan ganda + essay)"
+    },
+    "status_penilaian_essay": {
+      "type": "string",
+      "enum": [
+        "Tidak Ada Essay",
+        "Menunggu Penilaian",
+        "Sudah Dinilai"
+      ],
+      "default": "Tidak Ada Essay",
+      "description": "Status penilaian essay"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Sedang Mengerjakan",
+        "Selesai",
+        "Tidak Hadir"
+      ],
+      "default": "Sedang Mengerjakan",
+      "description": "Status pengerjaan"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    },
+    "jumlah_pelanggaran": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah kali siswa berpindah tab/window saat ujian"
+    },
+    "log_pelanggaran": {
+      "type": "string",
+      "description": "JSON log detail waktu pelanggaran tab switching"
+    },
+    "soal_terjawab": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah soal yang sudah dijawab (untuk pemantauan ujian live)"
+    },
+    "soal_ke": {
+      "type": "number",
+      "default": 0,
+      "description": "Nomor soal yang sedang dikerjakan (untuk pemantauan ujian live)"
+    },
+    "last_activity": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Waktu aktivitas terakhir peserta (heartbeat pemantauan ujian live)"
+    }
+  },
+  "required": [
+    "ujian_id",
+    "siswa_id"
+  ]
+}

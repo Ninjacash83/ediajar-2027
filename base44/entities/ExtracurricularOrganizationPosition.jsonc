@@ -1,0 +1,51 @@
+{
+  "name": "ExtracurricularOrganizationPosition",
+  "type": "object",
+  "properties": {
+    "ekskul_id": {
+      "type": "string",
+      "description": "ID ekstrakurikuler"
+    },
+    "posisi": {
+      "type": "string",
+      "description": "Nama posisi/jabatan"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Pembina",
+        "Ketua",
+        "Wakil Ketua",
+        "Sekretaris",
+        "Bendahara",
+        "Anggota",
+        "Seksi"
+      ],
+      "default": "Anggota"
+    },
+    "level": {
+      "type": "number",
+      "description": "Level hierarki (1=paling atas)",
+      "default": 4
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan tampilan dalam level yang sama",
+      "default": 0
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa yang menjabat (kosong = belum diisi)"
+    },
+    "warna": {
+      "type": "string",
+      "description": "Warna kartu",
+      "default": "orange"
+    }
+  },
+  "required": [
+    "ekskul_id",
+    "posisi",
+    "level"
+  ]
+}

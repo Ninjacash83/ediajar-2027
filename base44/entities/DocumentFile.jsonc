@@ -1,0 +1,45 @@
+{
+  "name": "DocumentFile",
+  "type": "object",
+  "properties": {
+    "nama_file": {
+      "type": "string",
+      "description": "Nama file"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi file"
+    },
+    "folder_id": {
+      "type": "string",
+      "description": "ID folder tempat file disimpan"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file yang diupload"
+    },
+    "link_url": {
+      "type": "string",
+      "description": "Link eksternal dokumen (Google Drive, YouTube, dll)"
+    },
+    "nama_asli": {
+      "type": "string",
+      "description": "Nama file asli"
+    },
+    "tipe_file": {
+      "type": "string",
+      "description": "Ekstensi/tipe file"
+    },
+    "ukuran_file": {
+      "type": "string",
+      "description": "Ukuran file"
+    },
+    "uploaded_by": {
+      "type": "string",
+      "description": "Nama pengunggah"
+    }
+  },
+  "required": [
+    "nama_file"
+  ]
+}

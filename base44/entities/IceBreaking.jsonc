@@ -1,0 +1,56 @@
+{
+  "name": "IceBreaking",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pembuat ice breaking"
+    },
+    "judul": {
+      "type": "string",
+      "description": "Judul ice breaking"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Energizer",
+        "Brain Gym",
+        "Games",
+        "Storytelling",
+        "Music & Movement",
+        "Riddles"
+      ],
+      "default": "Energizer"
+    },
+    "durasi_menit": {
+      "type": "number",
+      "description": "Durasi dalam menit"
+    },
+    "jumlah_peserta": {
+      "type": "string",
+      "description": "Jumlah peserta (contoh: 10-30 siswa)"
+    },
+    "tujuan": {
+      "type": "string",
+      "description": "Tujuan ice breaking"
+    },
+    "cara_bermain": {
+      "type": "string",
+      "description": "Cara bermain/pelaksanaan"
+    },
+    "alat_bahan": {
+      "type": "string",
+      "description": "Alat dan bahan yang diperlukan"
+    },
+    "generated_by_ai": {
+      "type": "boolean",
+      "default": false,
+      "description": "Dibuat dengan AI atau manual"
+    }
+  },
+  "required": [
+    "judul",
+    "kategori",
+    "cara_bermain"
+  ]
+}

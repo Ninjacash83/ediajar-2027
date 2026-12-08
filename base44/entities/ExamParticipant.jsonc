@@ -1,0 +1,42 @@
+{
+  "name": "ExamParticipant",
+  "type": "object",
+  "properties": {
+    "exam_schedule_id": {
+      "type": "string",
+      "description": "ID jadwal ujian"
+    },
+    "student_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "nomor_peserta": {
+      "type": "string",
+      "description": "Nomor peserta ujian"
+    },
+    "username": {
+      "type": "string",
+      "description": "Username login siswa"
+    },
+    "sesi": {
+      "type": "string",
+      "description": "Sesi ujian (Sesi 1, Sesi 2, dst)"
+    },
+    "ruangan": {
+      "type": "string",
+      "description": "Ruangan ujian"
+    },
+    "password": {
+      "type": "string",
+      "description": "Password ujian"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "exam_schedule_id",
+    "student_id"
+  ]
+}

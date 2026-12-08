@@ -1,0 +1,86 @@
+{
+  "name": "RaporArchive",
+  "type": "object",
+  "properties": {
+    "nama_siswa": {
+      "type": "string",
+      "description": "Nama lengkap siswa"
+    },
+    "nis": {
+      "type": "string",
+      "description": "Nomor Induk Siswa"
+    },
+    "nisn": {
+      "type": "string",
+      "description": "Nomor Induk Siswa Nasional"
+    },
+    "kelas": {
+      "type": "string",
+      "description": "Kelas siswa"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ],
+      "description": "Semester"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran (mis. 2024/2025)"
+    },
+    "nilai_mapel": {
+      "type": "string",
+      "description": "JSON array nilai per mata pelajaran"
+    },
+    "rata_rata": {
+      "type": "number",
+      "description": "Nilai rata-rata"
+    },
+    "predikat": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "Predikat kelulusan"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi / catatan wali kelas"
+    },
+    "kehadiran_hadir": {
+      "type": "number",
+      "description": "Jumlah hari hadir"
+    },
+    "kehadiran_sakit": {
+      "type": "number",
+      "description": "Jumlah hari sakit"
+    },
+    "kehadiran_izin": {
+      "type": "number",
+      "description": "Jumlah hari izin"
+    },
+    "kehadiran_alpa": {
+      "type": "number",
+      "description": "Jumlah hari alpa"
+    },
+    "wali_kelas": {
+      "type": "string",
+      "description": "Nama wali kelas"
+    },
+    "catatan_wali": {
+      "type": "string",
+      "description": "Catatan dari wali kelas"
+    }
+  },
+  "required": [
+    "nama_siswa",
+    "kelas",
+    "semester",
+    "tahun_ajaran"
+  ]
+}

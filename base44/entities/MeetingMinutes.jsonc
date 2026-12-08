@@ -1,0 +1,30 @@
+{
+  "name": "MeetingMinutes",
+  "type": "object",
+  "properties": {
+    "meeting_id": {
+      "type": "string",
+      "description": "ID jadwal rapat"
+    },
+    "notulis": {
+      "type": "string",
+      "description": "Nama notulis"
+    },
+    "pembahasan": {
+      "type": "string",
+      "description": "Isi pembahasan rapat"
+    },
+    "keputusan": {
+      "type": "string",
+      "description": "Keputusan yang diambil"
+    },
+    "lampiran_url": {
+      "type": "string",
+      "description": "URL file lampiran"
+    }
+  },
+  "required": [
+    "meeting_id",
+    "pembahasan"
+  ]
+}

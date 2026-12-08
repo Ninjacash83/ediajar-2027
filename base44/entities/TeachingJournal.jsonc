@@ -1,0 +1,116 @@
+{
+  "name": "TeachingJournal",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pengajar"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal mengajar"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "mapel_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "topik": {
+      "type": "string",
+      "description": "Topik/materi yang diajarkan"
+    },
+    "tujuan_pembelajaran": {
+      "type": "string",
+      "description": "Tujuan pembelajaran"
+    },
+    "kegiatan_pembelajaran": {
+      "type": "string",
+      "description": "Deskripsi kegiatan pembelajaran"
+    },
+    "metode_pembelajaran": {
+      "type": "string",
+      "enum": [
+        "Ceramah",
+        "Diskusi",
+        "PBL",
+        "PjBL",
+        "Demonstrasi",
+        "Praktik",
+        "Kooperatif",
+        "Inkuiri",
+        "Lainnya"
+      ]
+    },
+    "media_sumber_belajar": {
+      "type": "string",
+      "description": "Media/sumber belajar yang digunakan"
+    },
+    "penilaian": {
+      "type": "string",
+      "enum": [
+        "Tidak Ada",
+        "Kuis",
+        "Tugas",
+        "Observasi",
+        "Presentasi",
+        "Praktik",
+        "Portofolio"
+      ]
+    },
+    "pemahaman_siswa": {
+      "type": "string",
+      "enum": [
+        "Sangat Baik",
+        "Baik",
+        "Cukup",
+        "Kurang"
+      ],
+      "description": "Tingkat pemahaman umum siswa"
+    },
+    "partisipasi_siswa": {
+      "type": "string",
+      "enum": [
+        "Sangat Aktif",
+        "Aktif",
+        "Cukup Aktif",
+        "Kurang Aktif"
+      ]
+    },
+    "catatan_kelas": {
+      "type": "string",
+      "description": "Catatan kondisi atau perilaku kelas"
+    },
+    "refleksi_guru": {
+      "type": "string",
+      "description": "Refleksi dan evaluasi diri guru"
+    },
+    "tindak_lanjut": {
+      "type": "string",
+      "description": "Rencana tindak lanjut"
+    },
+    "lampiran_url": {
+      "type": "string",
+      "description": "URL lampiran file"
+    }
+  },
+  "required": [
+    "tanggal",
+    "kelas_id",
+    "mapel_id",
+    "topik"
+  ]
+}

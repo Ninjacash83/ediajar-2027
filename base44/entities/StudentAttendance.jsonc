@@ -1,0 +1,62 @@
+{
+  "name": "StudentAttendance",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Hadir",
+        "Izin",
+        "Sakit",
+        "Alpa"
+      ]
+    },
+    "jam_masuk": {
+      "type": "string",
+      "description": "Jam masuk (HH:MM)"
+    },
+    "jam_pulang": {
+      "type": "string",
+      "description": "Jam pulang (HH:MM)"
+    },
+    "pulang_awal": {
+      "type": "boolean",
+      "default": false,
+      "description": "Apakah siswa pulang lebih awal"
+    },
+    "jam_pulang_awal": {
+      "type": "string",
+      "description": "Jam pulang awal (HH:MM)"
+    },
+    "alasan_pulang_awal": {
+      "type": "string",
+      "description": "Alasan pulang lebih awal (mis. sakit, keperluan keluarga)"
+    },
+    "presensi_method": {
+      "type": "string",
+      "enum": [
+        "barcode",
+        "rfid_fingerprint"
+      ],
+      "description": "Metode presensi: barcode (Absensi Barcode) atau rfid_fingerprint (Presensi RFID + Fingerprint)"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "kelas_id",
+    "tanggal",
+    "status"
+  ]
+}

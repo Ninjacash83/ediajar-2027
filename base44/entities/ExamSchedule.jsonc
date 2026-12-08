@@ -1,0 +1,164 @@
+{
+  "name": "ExamSchedule",
+  "type": "object",
+  "properties": {
+    "nama_ujian": {
+      "type": "string",
+      "description": "Nama ujian"
+    },
+    "sesi": {
+      "type": "number",
+      "description": "Sesi ujian (1 sampai 4)"
+    },
+    "ruangan": {
+      "type": "string",
+      "description": "Ruang ujian (Ruang 1 sampai Ruang 6)"
+    },
+    "jam_list": {
+      "type": "array",
+      "description": "Daftar slot jam ujian (JAM I, II, III, ...). Setiap slot bisa punya mata pelajaran berbeda per kelas.",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "mulai": {
+            "type": "string"
+          },
+          "selesai": {
+            "type": "string"
+          },
+          "mapel": {
+            "type": "string",
+            "description": "Mata pelajaran ringkas/lintas kelas pada slot ini"
+          },
+          "mapel_per_kelas": {
+            "type": "object",
+            "additionalProperties": true,
+            "description": "Mata pelajaran per kelas pada slot ini (key = ID kelas, value = nama mata pelajaran)"
+          }
+        }
+      }
+    },
+    "mata_pelajaran": {
+      "type": "string",
+      "description": "Daftar mata pelajaran (dipisah newline) - ringkasan dari jam_list"
+    },
+    "kelas_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ID kelas yang mengikuti ujian"
+    },
+    "hari": {
+      "type": "string",
+      "enum": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ]
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Terjadwal",
+        "Berlangsung",
+        "Selesai",
+        "Dibatalkan"
+      ],
+      "default": "Terjadwal",
+      "enumColors": [
+        "blue",
+        "yellow",
+        "green",
+        "red"
+      ],
+      "description": "Status pelaksanaan jadwal ujian"
+    },
+    "sesi1_jam1_mulai": {
+      "type": "string"
+    },
+    "sesi1_jam1_selesai": {
+      "type": "string"
+    },
+    "sesi1_jam2_mulai": {
+      "type": "string"
+    },
+    "sesi1_jam2_selesai": {
+      "type": "string"
+    },
+    "sesi1_jam3_mulai": {
+      "type": "string"
+    },
+    "sesi1_jam3_selesai": {
+      "type": "string"
+    },
+    "sesi2_jam1_mulai": {
+      "type": "string"
+    },
+    "sesi2_jam1_selesai": {
+      "type": "string"
+    },
+    "sesi2_jam2_mulai": {
+      "type": "string"
+    },
+    "sesi2_jam2_selesai": {
+      "type": "string"
+    },
+    "sesi2_jam3_mulai": {
+      "type": "string"
+    },
+    "sesi2_jam3_selesai": {
+      "type": "string"
+    },
+    "sesi3_jam1_mulai": {
+      "type": "string"
+    },
+    "sesi3_jam1_selesai": {
+      "type": "string"
+    },
+    "sesi3_jam2_mulai": {
+      "type": "string"
+    },
+    "sesi3_jam2_selesai": {
+      "type": "string"
+    },
+    "sesi3_jam3_mulai": {
+      "type": "string"
+    },
+    "sesi3_jam3_selesai": {
+      "type": "string"
+    },
+    "sesi4_jam1_mulai": {
+      "type": "string"
+    },
+    "sesi4_jam1_selesai": {
+      "type": "string"
+    },
+    "sesi4_jam2_mulai": {
+      "type": "string"
+    },
+    "sesi4_jam2_selesai": {
+      "type": "string"
+    },
+    "pengawas": {
+      "type": "string",
+      "description": "Nama pengawas pada ruang/sesi ini (dipisah newline)"
+    },
+    "keterangan": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "nama_ujian",
+    "hari"
+  ]
+}

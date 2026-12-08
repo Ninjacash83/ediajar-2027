@@ -1,0 +1,62 @@
+{
+  "name": "SchoolLayout",
+  "type": "object",
+  "properties": {
+    "nama_ruangan": {
+      "type": "string",
+      "description": "Nama ruangan/area"
+    },
+    "jenis": {
+      "type": "string",
+      "enum": [
+        "Kelas",
+        "Kantor",
+        "Lab",
+        "Perpustakaan",
+        "Musholla",
+        "Toilet",
+        "Kantin",
+        "Lapangan",
+        "Parkir",
+        "Taman",
+        "Ruang Guru",
+        "UKS",
+        "Koperasi",
+        "Lainnya"
+      ],
+      "default": "Kelas"
+    },
+    "posisi_x": {
+      "type": "number",
+      "description": "Posisi horizontal (px)"
+    },
+    "posisi_y": {
+      "type": "number",
+      "description": "Posisi vertikal (px)"
+    },
+    "lebar": {
+      "type": "number",
+      "description": "Lebar ruangan (px)",
+      "default": 150
+    },
+    "tinggi": {
+      "type": "number",
+      "description": "Tinggi ruangan (px)",
+      "default": 100
+    },
+    "warna": {
+      "type": "string",
+      "description": "Warna background",
+      "default": "#3B82F6"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "nama_ruangan",
+    "posisi_x",
+    "posisi_y"
+  ]
+}

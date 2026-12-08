@@ -1,0 +1,47 @@
+{
+  "name": "PIPRecipient",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa penerima PIP"
+    },
+    "tahun": {
+      "type": "string",
+      "description": "Tahun penerimaan PIP"
+    },
+    "tahap": {
+      "type": "string",
+      "description": "Tahap pencairan PIP (contoh: Tahap 1, Tahap 2)"
+    },
+    "no_rekening": {
+      "type": "string",
+      "description": "Nomor rekening siswa"
+    },
+    "nominal": {
+      "type": "number",
+      "description": "Nominal bantuan PIP"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Pencairan",
+        "Aktivasi"
+      ],
+      "default": "Pencairan"
+    },
+    "tanggal_pencairan": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pencairan dana"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "status"
+  ]
+}

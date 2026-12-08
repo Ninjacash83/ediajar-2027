@@ -1,0 +1,76 @@
+{
+  "name": "Assignment",
+  "type": "object",
+  "properties": {
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pembuat tugas"
+    },
+    "judul": {
+      "type": "string",
+      "description": "Judul tugas"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi dan instruksi tugas"
+    },
+    "tipe_tugas": {
+      "type": "string",
+      "enum": [
+        "Upload File",
+        "Essay",
+        "Pilihan Ganda",
+        "Praktik"
+      ],
+      "default": "Upload File"
+    },
+    "file_soal_url": {
+      "type": "string",
+      "description": "URL file soal tugas"
+    },
+    "tanggal_dibuat": {
+      "type": "string",
+      "format": "date"
+    },
+    "tanggal_deadline": {
+      "type": "string",
+      "format": "date"
+    },
+    "jam_deadline": {
+      "type": "string",
+      "description": "Jam deadline (HH:MM)"
+    },
+    "nilai_maksimal": {
+      "type": "number",
+      "default": 100
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Aktif",
+        "Ditutup"
+      ],
+      "default": "Draft"
+    },
+    "allow_late_submission": {
+      "type": "boolean",
+      "default": false,
+      "description": "Izinkan pengumpulan terlambat"
+    }
+  },
+  "required": [
+    "mata_pelajaran_id",
+    "kelas_id",
+    "judul",
+    "tanggal_deadline"
+  ]
+}

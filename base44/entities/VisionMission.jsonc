@@ -1,0 +1,25 @@
+{
+  "name": "VisionMission",
+  "type": "object",
+  "properties": {
+    "visi": {
+      "type": "string",
+      "description": "Visi sekolah"
+    },
+    "misi": {
+      "type": "string",
+      "description": "Misi sekolah (pisahkan dengan enter untuk list)"
+    },
+    "tujuan": {
+      "type": "string",
+      "description": "Tujuan sekolah"
+    },
+    "motto": {
+      "type": "string",
+      "description": "Motto sekolah"
+    }
+  },
+  "required": [
+    "visi"
+  ]
+}

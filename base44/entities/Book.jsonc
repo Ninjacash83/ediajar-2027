@@ -1,0 +1,74 @@
+{
+  "name": "Book",
+  "type": "object",
+  "properties": {
+    "judul": {
+      "type": "string",
+      "description": "Judul buku"
+    },
+    "pengarang": {
+      "type": "string",
+      "description": "Nama pengarang"
+    },
+    "penerbit": {
+      "type": "string",
+      "description": "Nama penerbit"
+    },
+    "tahun_terbit": {
+      "type": "string",
+      "description": "Tahun terbit"
+    },
+    "isbn": {
+      "type": "string",
+      "description": "Nomor ISBN"
+    },
+    "kode_klasifikasi": {
+      "type": "string",
+      "description": "Kode klasifikasi DDC (Dewey Decimal Classification), contoh: 510, 813.6"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Fiksi",
+        "Non-Fiksi",
+        "Pelajaran",
+        "Referensi",
+        "Biografi",
+        "Sejarah",
+        "Sains",
+        "Teknologi",
+        "Agama",
+        "Ensiklopedia",
+        "Lainnya"
+      ],
+      "default": "Pelajaran"
+    },
+    "jumlah_tersedia": {
+      "type": "number",
+      "description": "Jumlah buku yang tersedia"
+    },
+    "jumlah_total": {
+      "type": "number",
+      "description": "Jumlah total buku"
+    },
+    "lokasi_rak": {
+      "type": "string",
+      "description": "Lokasi rak buku"
+    },
+    "kondisi": {
+      "type": "string",
+      "enum": [
+        "Baik",
+        "Rusak Ringan",
+        "Rusak Berat"
+      ],
+      "default": "Baik"
+    }
+  },
+  "required": [
+    "judul",
+    "pengarang",
+    "jumlah_tersedia",
+    "jumlah_total"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "name": "StudentGrade",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "mapel_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "tugas1": {
+      "type": "number"
+    },
+    "tugas2": {
+      "type": "number"
+    },
+    "tugas3": {
+      "type": "number"
+    },
+    "tugas4": {
+      "type": "number"
+    },
+    "tugas5": {
+      "type": "number"
+    },
+    "tugas6": {
+      "type": "number"
+    },
+    "tugas7": {
+      "type": "number"
+    },
+    "tugas8": {
+      "type": "number"
+    },
+    "tugas9": {
+      "type": "number"
+    },
+    "tugas10": {
+      "type": "number"
+    },
+    "uh1": {
+      "type": "number"
+    },
+    "uh2": {
+      "type": "number"
+    },
+    "uh3": {
+      "type": "number"
+    },
+    "uh4": {
+      "type": "number"
+    },
+    "uh5": {
+      "type": "number"
+    },
+    "uh6": {
+      "type": "number"
+    },
+    "uh7": {
+      "type": "number"
+    },
+    "uh8": {
+      "type": "number"
+    },
+    "uh9": {
+      "type": "number"
+    },
+    "uh10": {
+      "type": "number"
+    },
+    "praktek1": {
+      "type": "number"
+    },
+    "praktek2": {
+      "type": "number"
+    },
+    "praktek3": {
+      "type": "number"
+    },
+    "praktek4": {
+      "type": "number"
+    },
+    "praktek5": {
+      "type": "number"
+    },
+    "praktek6": {
+      "type": "number"
+    },
+    "praktek7": {
+      "type": "number"
+    },
+    "praktek8": {
+      "type": "number"
+    },
+    "praktek9": {
+      "type": "number"
+    },
+    "praktek10": {
+      "type": "number"
+    },
+    "nilai_asts": {
+      "type": "number",
+      "description": "Asesmen Tengah Semester"
+    },
+    "nilai_asas": {
+      "type": "number",
+      "description": "Asesmen Akhir Semester"
+    },
+    "nilai_asat": {
+      "type": "number",
+      "description": "Asesmen Sumatif Akhir Tahun"
+    },
+    "nilai_asaj": {
+      "type": "number",
+      "description": "Asesmen Sumatif Akhir Jenjang (PSAJ/Kelas 9)"
+    },
+    "nilai_katrol": {
+      "type": "number",
+      "description": "Nilai setelah dikontrol/dikunci"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "kelas_id",
+    "mapel_id",
+    "semester"
+  ]
+}

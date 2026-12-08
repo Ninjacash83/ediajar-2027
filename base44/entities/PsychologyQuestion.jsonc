@@ -1,0 +1,49 @@
+{
+  "name": "PsychologyQuestion",
+  "type": "object",
+  "properties": {
+    "test_id": {
+      "type": "string",
+      "description": "ID tes psikologi"
+    },
+    "teks_soal": {
+      "type": "string",
+      "description": "Teks pertanyaan/pernyataan"
+    },
+    "aspek": {
+      "type": "string",
+      "enum": [
+        "Linguistik",
+        "Logis-Matematis",
+        "Spasial-Visual",
+        "Kinestetik",
+        "Musikal",
+        "Interpersonal",
+        "Intrapersonal",
+        "Naturalis",
+        "Eksistensial"
+      ],
+      "description": "Aspek kecerdasan yang diukur"
+    },
+    "jenjang": {
+      "type": "string",
+      "enum": [
+        "",
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "default": "",
+      "description": "Jenjang soal: SD (setara SD/MI/Paket A), SMP (setara SMP/MTs/Paket B), SMA (setara SMA/SMK/MA/Paket C). Kosong = semua jenjang."
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan soal"
+    }
+  },
+  "required": [
+    "test_id",
+    "teks_soal",
+    "aspek"
+  ]
+}

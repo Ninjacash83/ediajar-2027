@@ -1,0 +1,66 @@
+{
+  "name": "ActivityLog",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "ID pengguna dari localStorage app_identity"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Nama pengguna"
+    },
+    "user_type": {
+      "type": "string",
+      "enum": [
+        "Guru",
+        "Siswa",
+        "Admin"
+      ],
+      "description": "Tipe pengguna"
+    },
+    "activity_type": {
+      "type": "string",
+      "enum": [
+        "login",
+        "logout",
+        "page_view",
+        "create",
+        "update",
+        "delete",
+        "upload",
+        "download",
+        "profile_change",
+        "academic",
+        "agenda",
+        "other"
+      ],
+      "description": "Jenis aktivitas"
+    },
+    "module": {
+      "type": "string",
+      "description": "Modul/menu tempat aktivitas terjadi"
+    },
+    "description": {
+      "type": "string",
+      "description": "Deskripsi aktivitas"
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "success",
+        "failed"
+      ],
+      "default": "success",
+      "description": "Hasil aktivitas"
+    },
+    "device_info": {
+      "type": "string",
+      "description": "Info perangkat/browser (parsed from user agent)"
+    }
+  },
+  "required": [
+    "user_name",
+    "activity_type"
+  ]
+}

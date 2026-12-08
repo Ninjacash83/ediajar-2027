@@ -1,0 +1,62 @@
+{
+  "name": "Schedule",
+  "type": "object",
+  "properties": {
+    "hari": {
+      "type": "string",
+      "enum": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ]
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "jenis_slot": {
+      "type": "string",
+      "enum": [
+        "Pelajaran",
+        "Upacara",
+        "Istirahat",
+        "Ekstrakurikuler",
+        "Olahraga",
+        "Kegiatan Khusus",
+        "Lainnya"
+      ],
+      "default": "Pelajaran",
+      "description": "Jenis slot jadwal"
+    },
+    "mapel_id": {
+      "type": "string",
+      "description": "ID mata pelajaran (hanya untuk jenis Pelajaran)"
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai (HH:MM)"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai (HH:MM)"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pengampu (hanya untuk jenis Pelajaran)"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan atau nama kegiatan"
+    }
+  },
+  "required": [
+    "hari",
+    "kelas_id",
+    "jam_mulai",
+    "jam_selesai"
+  ]
+}

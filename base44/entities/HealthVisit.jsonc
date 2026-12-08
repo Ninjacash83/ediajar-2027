@@ -1,0 +1,67 @@
+{
+  "name": "HealthVisit",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "tanggal_kunjungan": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kunjungan"
+    },
+    "jam_kunjungan": {
+      "type": "string",
+      "description": "Jam kunjungan (HH:MM)"
+    },
+    "keluhan": {
+      "type": "string",
+      "description": "Keluhan yang disampaikan"
+    },
+    "diagnosa": {
+      "type": "string",
+      "description": "Diagnosa dari petugas UKS"
+    },
+    "penanganan": {
+      "type": "string",
+      "description": "Tindakan penanganan yang dilakukan"
+    },
+    "obat_diberikan": {
+      "type": "string",
+      "description": "Obat yang diberikan"
+    },
+    "suhu_badan": {
+      "type": "number",
+      "description": "Suhu badan dalam Celsius"
+    },
+    "tekanan_darah": {
+      "type": "string",
+      "description": "Tekanan darah (contoh: 120/80)"
+    },
+    "status_tindak_lanjut": {
+      "type": "string",
+      "enum": [
+        "Sembuh",
+        "Dirujuk ke RS",
+        "Dijemput Ortu",
+        "Istirahat di UKS",
+        "Kembali ke Kelas"
+      ],
+      "default": "Kembali ke Kelas"
+    },
+    "petugas_uks": {
+      "type": "string",
+      "description": "Nama petugas UKS yang menangani"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan tambahan"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "tanggal_kunjungan",
+    "keluhan"
+  ]
+}

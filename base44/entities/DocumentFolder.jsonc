@@ -1,0 +1,36 @@
+{
+  "name": "DocumentFolder",
+  "type": "object",
+  "properties": {
+    "nama_folder": {
+      "type": "string",
+      "description": "Nama folder"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi folder"
+    },
+    "warna": {
+      "type": "string",
+      "enum": [
+        "blue",
+        "green",
+        "purple",
+        "orange",
+        "red",
+        "teal",
+        "pink",
+        "amber"
+      ],
+      "default": "blue",
+      "description": "Warna ikon folder"
+    },
+    "parent_id": {
+      "type": "string",
+      "description": "ID folder induk (null = root)"
+    }
+  },
+  "required": [
+    "nama_folder"
+  ]
+}

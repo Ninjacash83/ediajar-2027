@@ -1,0 +1,43 @@
+{
+  "name": "StudentSavings",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "jenis_transaksi": {
+      "type": "string",
+      "enum": [
+        "Setor",
+        "Tarik"
+      ]
+    },
+    "nominal": {
+      "type": "number",
+      "description": "Jumlah uang"
+    },
+    "saldo": {
+      "type": "number",
+      "description": "Saldo setelah transaksi"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan transaksi"
+    },
+    "petugas": {
+      "type": "string",
+      "description": "Nama petugas"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "tanggal",
+    "jenis_transaksi",
+    "nominal"
+  ]
+}

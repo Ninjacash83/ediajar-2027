@@ -1,0 +1,55 @@
+{
+  "name": "TeacherArchiveFile",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pengunggah file"
+    },
+    "nama_file": {
+      "type": "string",
+      "description": "Nama file arsip"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi atau keterangan file"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "RPP",
+        "Bank Soal",
+        "Kuis",
+        "Materi",
+        "Administrasi",
+        "Lainnya"
+      ],
+      "default": "Lainnya",
+      "description": "Kategori file"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file yang diupload"
+    },
+    "nama_asli": {
+      "type": "string",
+      "description": "Nama file asli saat diupload"
+    },
+    "ukuran_file": {
+      "type": "string",
+      "description": "Ukuran file (misal: 2.5 MB)"
+    },
+    "tipe_file": {
+      "type": "string",
+      "description": "Tipe/ekstensi file (pdf, docx, xlsx, dll)"
+    },
+    "uploaded_by": {
+      "type": "string",
+      "description": "Nama pengunggah"
+    }
+  },
+  "required": [
+    "nama_file",
+    "file_url"
+  ]
+}

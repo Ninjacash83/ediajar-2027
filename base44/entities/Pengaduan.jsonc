@@ -1,0 +1,77 @@
+{
+  "name": "Pengaduan",
+  "type": "object",
+  "properties": {
+    "judul": {
+      "type": "string",
+      "description": "Judul pengaduan"
+    },
+    "isi": {
+      "type": "string",
+      "description": "Isi/detail pengaduan"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Fasilitas",
+        "Akademik",
+        "Sosial",
+        "Keamanan",
+        "Lainnya"
+      ],
+      "default": "Lainnya",
+      "description": "Kategori pengaduan"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Ditinjau",
+        "Selesai",
+        "Ditolak"
+      ],
+      "default": "Pending",
+      "description": "Status pengaduan"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa pengadu"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa pengadu"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas siswa"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas siswa"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": " tanggal pengaduan"
+    },
+    "anonim": {
+      "type": "boolean",
+      "default": false,
+      "description": "Pengaduan anonim (nama siswa disembunyikan)"
+    },
+    "tanggapan": {
+      "type": "string",
+      "description": "Tanggapan dari admin/sekolah"
+    },
+    "tanggal_tanggapan": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal tanggapan diberikan"
+    }
+  },
+  "required": [
+    "judul",
+    "isi",
+    "kategori"
+  ]
+}

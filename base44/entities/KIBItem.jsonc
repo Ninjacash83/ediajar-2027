@@ -1,0 +1,182 @@
+{
+  "name": "KIBItem",
+  "type": "object",
+  "properties": {
+    "kib_type": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "description": "Jenis KIB (A=Tanah, B=Peralatan&Mesin, C=Gedung&Bangunan, D=Jalan/Irigasi/Jaringan, E=Aset Tetap Lainnya, F=Konstruksi dalam Pengerjaan)"
+    },
+    "nama_barang": {
+      "type": "string",
+      "description": "Nama/Jenis Barang"
+    },
+    "kode_barang": {
+      "type": "string",
+      "description": "Kode Barang"
+    },
+    "no_register": {
+      "type": "string",
+      "description": "Nomor Registrasi"
+    },
+    "luas": {
+      "type": "string",
+      "description": "Luas (m\u00b2) - KIB A, C, D"
+    },
+    "tahun_pengadaan": {
+      "type": "string",
+      "description": "Tahun Pengadaan/Pembelian"
+    },
+    "letak_lokasi": {
+      "type": "string",
+      "description": "Letak/Alamat/Lokasi"
+    },
+    "asal_usul": {
+      "type": "string",
+      "description": "Asal Usul"
+    },
+    "harga": {
+      "type": "number",
+      "description": "Harga (Rp)"
+    },
+    "kondisi": {
+      "type": "string",
+      "enum": [
+        "Baik",
+        "Kurang Baik",
+        "Rusak Berat"
+      ],
+      "default": "Baik"
+    },
+    "keterangan": {
+      "type": "string"
+    },
+    "hak_tanah": {
+      "type": "string",
+      "description": "KIB A: Hak Tanah"
+    },
+    "tgl_sertifikat": {
+      "type": "string",
+      "description": "KIB A: Tanggal Sertifikat"
+    },
+    "no_sertifikat": {
+      "type": "string",
+      "description": "KIB A: No Sertifikat"
+    },
+    "penggunaan": {
+      "type": "string",
+      "description": "KIB A: Penggunaan"
+    },
+    "merk_tipe": {
+      "type": "string",
+      "description": "KIB B: Merk/Tipe"
+    },
+    "ukuran_cc": {
+      "type": "string",
+      "description": "KIB B: Ukuran/CC"
+    },
+    "bahan": {
+      "type": "string",
+      "description": "KIB B: Bahan"
+    },
+    "no_pabrik": {
+      "type": "string",
+      "description": "KIB B: No Pabrik/Mesin"
+    },
+    "no_polisi": {
+      "type": "string",
+      "description": "KIB B: No Polisi/BPKB"
+    },
+    "kondisi_fisik": {
+      "type": "string",
+      "description": "KIB C: Kondisi Fisik"
+    },
+    "tingkat": {
+      "type": "string",
+      "description": "KIB C: Tingkat (Y/T)"
+    },
+    "beton": {
+      "type": "string",
+      "description": "KIB C: Beton (Y/T)"
+    },
+    "tgl_dokumen": {
+      "type": "string",
+      "description": "KIB C/D: Tgl Dokumen"
+    },
+    "no_dokumen": {
+      "type": "string",
+      "description": "KIB C/D: No Dokumen"
+    },
+    "status_tanah": {
+      "type": "string",
+      "description": "KIB C/F: Status Tanah"
+    },
+    "konstruksi_spesifikasi": {
+      "type": "string",
+      "description": "KIB D: Konstruksi/Spesifikasi"
+    },
+    "panjang": {
+      "type": "string",
+      "description": "KIB D: Panjang (m)"
+    },
+    "lebar": {
+      "type": "string",
+      "description": "KIB D: Lebar (m)"
+    },
+    "judul_pengarang": {
+      "type": "string",
+      "description": "KIB E: Buku (Judul/Pengarang)"
+    },
+    "kesenian_bahan_asal": {
+      "type": "string",
+      "description": "KIB E: Kesenian (Bahan/Asal)"
+    },
+    "hewan_tumbuhan_spesies": {
+      "type": "string",
+      "description": "KIB E: Hewan/Tumbuhan (Spesies)"
+    },
+    "jumlah": {
+      "type": "string",
+      "description": "KIB E: Jumlah"
+    },
+    "fisik_bangunan": {
+      "type": "string",
+      "description": "KIB F: Fisik Bangunan (Tingkat/Beton)"
+    },
+    "tgl_mulai_konstruksi": {
+      "type": "string",
+      "description": "KIB F: Tgl Mulai Konstruksi"
+    },
+    "no_kode_tanah_kib_a": {
+      "type": "string",
+      "description": "KIB F: No Kode Tanah (KIB A)"
+    },
+    "nilai_kontrak": {
+      "type": "number",
+      "description": "KIB F: Nilai Kontrak (Rp)"
+    },
+    "persentase_fisik": {
+      "type": "string",
+      "description": "KIB F: Persentase Fisik"
+    },
+    "ref_inventory_id": {
+      "type": "string",
+      "description": "Referensi ID dari InventoryItem"
+    },
+    "ref_facility_id": {
+      "type": "string",
+      "description": "Referensi ID dari Facility"
+    }
+  },
+  "required": [
+    "kib_type",
+    "nama_barang"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "StudentEMoney",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa (isi salah satu: siswa_id atau guru_id)"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru (isi salah satu: siswa_id atau guru_id)"
+    },
+    "tipe_pemilik": {
+      "type": "string",
+      "enum": [
+        "Siswa",
+        "Guru"
+      ],
+      "default": "Siswa",
+      "description": "Tipe pemilik akun e-money"
+    },
+    "nomor_kartu": {
+      "type": "string",
+      "description": "Nomor kartu e-money"
+    },
+    "saldo": {
+      "type": "number",
+      "description": "Saldo e-money",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Aktif",
+        "Nonaktif",
+        "Blokir"
+      ],
+      "default": "Aktif"
+    }
+  },
+  "required": [
+    "nomor_kartu"
+  ]
+}

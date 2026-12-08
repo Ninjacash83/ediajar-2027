@@ -1,0 +1,65 @@
+{
+  "name": "IQResult",
+  "type": "object",
+  "properties": {
+    "test_id": {
+      "type": "string",
+      "description": "ID tes IQ"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas siswa"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas siswa"
+    },
+    "tanggal_tes": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pengerjaan tes"
+    },
+    "skor_total": {
+      "type": "number",
+      "description": "Jumlah jawaban benar"
+    },
+    "skor_maksimal": {
+      "type": "number",
+      "description": "Total soal"
+    },
+    "persentase": {
+      "type": "number",
+      "description": "Persentase jawaban benar"
+    },
+    "estimasi_iq": {
+      "type": "number",
+      "description": "Estimasi skor IQ"
+    },
+    "kategori_iq": {
+      "type": "string",
+      "description": "Kategori IQ (Sangat Superior, Superior, Di Atas Rata-rata, Rata-rata, Di Bawah Rata-rata, Rendah)"
+    },
+    "skor_per_kategori": {
+      "type": "object",
+      "description": "JSON skor per kategori soal",
+      "additionalProperties": true
+    },
+    "jawaban": {
+      "type": "string",
+      "description": "JSON jawaban siswa per soal"
+    }
+  },
+  "required": [
+    "test_id",
+    "siswa_nama",
+    "tanggal_tes"
+  ]
+}

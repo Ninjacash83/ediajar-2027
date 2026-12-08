@@ -1,0 +1,68 @@
+{
+  "name": "Class",
+  "type": "object",
+  "properties": {
+    "nama_kelas": {
+      "type": "string",
+      "description": "Nama kelas/kelompok belajar (VII A, VII B, VIII A, Paket A-1, dll)"
+    },
+    "tingkat": {
+      "type": "string",
+      "enum": [
+        "VII",
+        "VIII",
+        "IX",
+        "X",
+        "XI",
+        "XII",
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI",
+        "Paket A",
+        "Paket B",
+        "Paket C"
+      ],
+      "description": "Tingkat kelas / Paket (untuk PKBM)"
+    },
+    "fase": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "description": "Fase Kurikulum Merdeka"
+    },
+    "jurusan": {
+      "type": "string",
+      "description": "Jurusan kelas (hanya untuk SMA/SMK/MA), contoh: IPA, IPS, TKJ, RPL, dll"
+    },
+    "wali_kelas_id": {
+      "type": "string",
+      "description": "ID guru/tutor wali kelas"
+    },
+    "paket": {
+      "type": "string",
+      "enum": [
+        "Paket A",
+        "Paket B",
+        "Paket C"
+      ],
+      "description": "Paket untuk PKBM (Paket A=setara SD, Paket B=setara SMP, Paket C=setara SMA)"
+    },
+    "region_id": {
+      "type": "string",
+      "description": "ID wilayah/desa tempat kelompok belajar dilaksanakan (khusus PKBM)"
+    }
+  },
+  "required": [
+    "nama_kelas",
+    "tingkat"
+  ]
+}

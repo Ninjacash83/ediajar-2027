@@ -1,0 +1,28 @@
+{
+  "name": "Vote",
+  "type": "object",
+  "properties": {
+    "election_id": {
+      "type": "string",
+      "description": "ID pemilihan"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa yang voting"
+    },
+    "candidate_id": {
+      "type": "string",
+      "description": "ID kandidat yang dipilih"
+    },
+    "tanggal_voting": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Waktu voting"
+    }
+  },
+  "required": [
+    "election_id",
+    "siswa_id",
+    "candidate_id"
+  ]
+}

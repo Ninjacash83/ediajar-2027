@@ -1,0 +1,55 @@
+{
+  "name": "BookRequest",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa yang mengajukan"
+    },
+    "buku_id": {
+      "type": "string",
+      "description": "ID buku yang diminta"
+    },
+    "tanggal_pengajuan": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pengajuan peminjaman"
+    },
+    "tanggal_dibutuhkan": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal mulai butuh buku"
+    },
+    "durasi_hari": {
+      "type": "number",
+      "default": 7,
+      "description": "Durasi peminjaman yang diinginkan (hari)"
+    },
+    "catatan_siswa": {
+      "type": "string",
+      "description": "Catatan atau keperluan dari siswa"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Menunggu",
+        "Disetujui",
+        "Ditolak"
+      ],
+      "default": "Menunggu"
+    },
+    "catatan_admin": {
+      "type": "string",
+      "description": "Catatan dari admin/guru"
+    },
+    "borrowing_id": {
+      "type": "string",
+      "description": "ID peminjaman yang dibuat setelah disetujui"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "buku_id",
+    "tanggal_pengajuan"
+  ]
+}

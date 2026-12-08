@@ -1,0 +1,48 @@
+{
+  "name": "KomiteRapat",
+  "type": "object",
+  "properties": {
+    "judul": {
+      "type": "string",
+      "description": "Judul rapat"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal rapat"
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai (HH:MM)"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai (HH:MM)"
+    },
+    "lokasi": {
+      "type": "string",
+      "description": "Lokasi rapat"
+    },
+    "peserta": {
+      "type": "string",
+      "description": "Daftar peserta rapat"
+    },
+    "notulensi": {
+      "type": "string",
+      "description": "Notulensi/hasil rapat"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Terjadwal",
+        "Selesai"
+      ],
+      "default": "Terjadwal",
+      "description": "Status rapat"
+    }
+  },
+  "required": [
+    "judul",
+    "tanggal"
+  ]
+}

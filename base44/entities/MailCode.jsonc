@@ -1,0 +1,22 @@
+{
+  "name": "MailCode",
+  "type": "object",
+  "properties": {
+    "kode": {
+      "type": "string",
+      "description": "Kode surat"
+    },
+    "kategori": {
+      "type": "string",
+      "description": "Kategori surat"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan kode surat"
+    }
+  },
+  "required": [
+    "kode",
+    "kategori"
+  ]
+}

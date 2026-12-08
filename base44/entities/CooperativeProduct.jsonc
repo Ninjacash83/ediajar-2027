@@ -1,0 +1,73 @@
+{
+  "name": "CooperativeProduct",
+  "type": "object",
+  "properties": {
+    "kode_produk": {
+      "type": "string",
+      "description": "Kode produk/barcode"
+    },
+    "nama_produk": {
+      "type": "string",
+      "description": "Nama produk"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Alat Tulis",
+        "Makanan Ringan",
+        "Minuman",
+        "Seragam",
+        "Buku",
+        "Lainnya"
+      ],
+      "default": "Alat Tulis"
+    },
+    "harga_beli": {
+      "type": "number",
+      "description": "Harga beli per unit"
+    },
+    "harga_jual": {
+      "type": "number",
+      "description": "Harga jual per unit"
+    },
+    "stok": {
+      "type": "number",
+      "description": "Jumlah stok tersedia",
+      "default": 0
+    },
+    "stok_minimum": {
+      "type": "number",
+      "description": "Batas minimum stok",
+      "default": 5
+    },
+    "satuan": {
+      "type": "string",
+      "enum": [
+        "Pcs",
+        "Pak",
+        "Box",
+        "Lusin",
+        "Set"
+      ],
+      "default": "Pcs"
+    },
+    "gambar_url": {
+      "type": "string",
+      "description": "URL gambar produk"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Aktif",
+        "Tidak Aktif"
+      ],
+      "default": "Aktif"
+    }
+  },
+  "required": [
+    "kode_produk",
+    "nama_produk",
+    "harga_jual",
+    "stok"
+  ]
+}

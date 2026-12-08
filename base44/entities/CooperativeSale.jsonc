@@ -1,0 +1,65 @@
+{
+  "name": "CooperativeSale",
+  "type": "object",
+  "properties": {
+    "nomor_transaksi": {
+      "type": "string",
+      "description": "Nomor transaksi unik"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "jam": {
+      "type": "string",
+      "description": "Jam transaksi (HH:MM)"
+    },
+    "metode_pembayaran": {
+      "type": "string",
+      "enum": [
+        "Tunai",
+        "E-Money"
+      ]
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa (untuk e-money)"
+    },
+    "items": {
+      "type": "string",
+      "description": "JSON string array items [{produk_id, nama, qty, harga, subtotal}]"
+    },
+    "total_harga": {
+      "type": "number",
+      "description": "Total harga transaksi"
+    },
+    "jumlah_bayar": {
+      "type": "number",
+      "description": "Jumlah uang yang dibayarkan (tunai)"
+    },
+    "kembalian": {
+      "type": "number",
+      "description": "Kembalian (tunai)",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Selesai",
+        "Dibatalkan"
+      ],
+      "default": "Selesai"
+    },
+    "kasir": {
+      "type": "string",
+      "description": "Nama kasir"
+    }
+  },
+  "required": [
+    "nomor_transaksi",
+    "tanggal",
+    "metode_pembayaran",
+    "items",
+    "total_harga"
+  ]
+}

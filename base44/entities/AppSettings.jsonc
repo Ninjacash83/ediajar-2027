@@ -1,0 +1,135 @@
+{
+  "name": "AppSettings",
+  "type": "object",
+  "properties": {
+    "password": {
+      "type": "string",
+      "description": "Password global aplikasi (digunakan jika halaman tidak memiliki password individual)"
+    },
+    "page_settings": {
+      "type": "object",
+      "description": "Pengaturan per halaman (password_protected, view_only, dll)",
+      "additionalProperties": true
+    },
+    "page_passwords": {
+      "type": "object",
+      "description": "Password individual per halaman (key = page key, value = password)",
+      "additionalProperties": true
+    },
+    "hide_student_menu_globally": {
+      "type": "boolean",
+      "default": false,
+      "description": "Sembunyikan semua menu di dashboard siswa secara global"
+    },
+    "student_menu_hidden_message": {
+      "type": "string",
+      "default": "Halaman sedang dalam pembaruan. Silakan coba lagi nanti.",
+      "description": "Pesan yang ditampilkan saat menu siswa disembunyikan"
+    },
+    "hide_all_login_menus": {
+      "type": "boolean",
+      "default": false,
+      "description": "Sembunyikan semua menu login (siswa dan guru) di halaman login"
+    },
+    "login_menus_hidden_message": {
+      "type": "string",
+      "default": "Aplikasi sedang dalam perbaikan. Silakan coba lagi nanti.",
+      "description": "Pesan yang ditampilkan saat semua menu login disembunyikan"
+    },
+    "admin_backdoor_username": {
+      "type": "string",
+      "default": "EDIAJAR2026",
+      "description": "Username untuk akses admin backdoor dari halaman login. Default: EDIAJAR2026"
+    },
+    "admin_backdoor_password": {
+      "type": "string",
+      "description": "Password khusus untuk akses admin backdoor dari halaman login. Default: BISMILLAH83",
+      "default": "BISMILLAH83"
+    },
+    "login_background_url": {
+      "type": "string",
+      "description": "URL gambar background halaman login"
+    },
+    "queue_sound": {
+      "type": "string",
+      "description": "JSON string pengaturan suara antrian (voice, rate, volume)"
+    },
+    "app_name": {
+      "type": "string",
+      "default": "E-DIAJAR 2026",
+      "description": "Nama aplikasi yang tampil di header sidebar"
+    },
+    "app_name_animation": {
+      "type": "string",
+      "enum": [
+        "static",
+        "bounce",
+        "rainbow",
+        "wave",
+        "glitch"
+      ],
+      "default": "static",
+      "description": "Gaya animasi tulisan nama aplikasi di sidebar"
+    },
+    "sidebar_theme": {
+      "type": "string",
+      "enum": [
+        "blue",
+        "emerald",
+        "purple",
+        "rose",
+        "amber",
+        "cyan",
+        "slate",
+        "red",
+        "teal",
+        "indigo",
+        "orange",
+        "lime"
+      ],
+      "default": "blue",
+      "description": "Tema warna sidebar aplikasi"
+    },
+    "payment_bank_info": {
+      "type": "string",
+      "description": "JSON string info rekening bank untuk pembayaran online (nama_bank, nomor_rekening, nama_rekening, no_hp)"
+    },
+    "lock_jenis_sekolah": {
+      "type": "string",
+      "enum": [
+        "",
+        "Umum",
+        "Madrasah",
+        "PKBM"
+      ],
+      "default": "",
+      "description": "Kunci pilihan jenis sekolah. Kosong = tidak dikunci, pilih nilai untuk mengunci."
+    },
+    "rfid_machine_name": {
+      "type": "string",
+      "description": "Nama/lokasi mesin RFID untuk sistem presensi (contoh: Mesin RFID Gerbang Utama)"
+    },
+    "rfid_ip_address": {
+      "type": "string",
+      "description": "Alamat IP mesin RFID untuk sistem presensi (contoh: 192.168.1.201)"
+    },
+    "kintun_api_key": {
+      "type": "string",
+      "description": "API Key WhatsApp Gateway KINTUN (https://kintun.my.id)"
+    },
+    "kintun_sender": {
+      "type": "string",
+      "description": "Nomor perangkat (device) pengirim WhatsApp KINTUN, contoh 62888xxxx"
+    },
+    "kintun_footer": {
+      "type": "string",
+      "description": "Footer opsional yang ikut terkirim di bawah setiap pesan WhatsApp"
+    },
+    "kintun_notif_pergantian": {
+      "type": "boolean",
+      "default": false,
+      "description": "Aktifkan notifikasi WhatsApp ke guru saat ada pergantian mata pelajaran / jadwal mengajar"
+    }
+  },
+  "required": []
+}

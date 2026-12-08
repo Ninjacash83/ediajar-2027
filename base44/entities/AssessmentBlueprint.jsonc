@@ -1,0 +1,119 @@
+{
+  "name": "AssessmentBlueprint",
+  "type": "object",
+  "properties": {
+    "nama_kisi": {
+      "type": "string",
+      "description": "Nama kisi-kisi"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun pelajaran, mis. 2026/2027"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ],
+      "default": "Ganjil"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "mata_pelajaran": {
+      "type": "string",
+      "description": "Nama mata pelajaran"
+    },
+    "kelas_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ID kelas sasaran"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas sasaran (dipisah koma)"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru penyusun"
+    },
+    "guru_nama": {
+      "type": "string",
+      "description": "Nama guru penyusun"
+    },
+    "jenis_ujian": {
+      "type": "string",
+      "enum": [
+        "Ujian Harian",
+        "PTS",
+        "PAS",
+        "PAT",
+        "Ujian Sekolah",
+        "Ujian Praktik",
+        "Asesmen Sumatif",
+        "Asesmen Diagnostik",
+        "Lainnya"
+      ],
+      "default": "PTS"
+    },
+    "tanggal_penyusunan": {
+      "type": "string",
+      "format": "date"
+    },
+    "jumlah_soal_rencana": {
+      "type": "number",
+      "description": "Jumlah soal yang direncanakan"
+    },
+    "keterangan": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "description": "Baris indikator kisi-kisi",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "nomor": {
+            "type": "number"
+          },
+          "kompetensi": {
+            "type": "string"
+          },
+          "tujuan_pembelajaran": {
+            "type": "string"
+          },
+          "materi": {
+            "type": "string"
+          },
+          "indikator_soal": {
+            "type": "string"
+          },
+          "level_kognitif": {
+            "type": "string"
+          },
+          "bentuk_soal": {
+            "type": "string"
+          },
+          "nomor_soal": {
+            "type": "number"
+          },
+          "tingkat_kesukaran": {
+            "type": "string"
+          },
+          "bobot": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "nama_kisi",
+    "mata_pelajaran"
+  ]
+}

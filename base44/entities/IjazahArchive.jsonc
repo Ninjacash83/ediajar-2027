@@ -1,0 +1,73 @@
+{
+  "name": "IjazahArchive",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "nama_siswa": {
+      "type": "string",
+      "description": "Nama siswa"
+    },
+    "nis": {
+      "type": "string",
+      "description": "NIS"
+    },
+    "nisn": {
+      "type": "string",
+      "description": "NISN"
+    },
+    "nomor_ijazah": {
+      "type": "string",
+      "description": "Nomor ijazah"
+    },
+    "nomor_shun": {
+      "type": "string",
+      "description": "Nomor SHUN / SKL"
+    },
+    "tahun_lulus": {
+      "type": "string",
+      "description": "Tahun kelulusan"
+    },
+    "tanggal_terbit": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal terbit ijazah"
+    },
+    "nilai_rata_rata": {
+      "type": "number",
+      "description": "Nilai rata-rata ujian"
+    },
+    "status_pengambilan": {
+      "type": "string",
+      "enum": [
+        "Belum Diambil",
+        "Sudah Diambil"
+      ],
+      "default": "Belum Diambil"
+    },
+    "tanggal_pengambilan": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal ijazah diambil"
+    },
+    "yang_mengambil": {
+      "type": "string",
+      "description": "Nama yang mengambil ijazah"
+    },
+    "scan_url": {
+      "type": "string",
+      "description": "URL scan ijazah"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan"
+    }
+  },
+  "required": [
+    "nama_siswa",
+    "nomor_ijazah",
+    "tahun_lulus"
+  ]
+}

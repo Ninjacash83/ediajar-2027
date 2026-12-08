@@ -1,0 +1,46 @@
+{
+  "name": "Extracurricular",
+  "type": "object",
+  "properties": {
+    "nama_ekskul": {
+      "type": "string",
+      "description": "Nama ekstrakurikuler"
+    },
+    "pembina_id": {
+      "type": "string",
+      "description": "ID guru pembina"
+    },
+    "hari": {
+      "type": "string",
+      "enum": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ]
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai kegiatan"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai kegiatan"
+    },
+    "tempat": {
+      "type": "string",
+      "description": "Tempat kegiatan"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi ekstrakurikuler"
+    }
+  },
+  "required": [
+    "nama_ekskul",
+    "hari"
+  ]
+}

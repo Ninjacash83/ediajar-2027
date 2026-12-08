@@ -1,0 +1,69 @@
+{
+  "name": "MPLSActivity",
+  "type": "object",
+  "properties": {
+    "nama_kegiatan": {
+      "type": "string",
+      "description": "Nama kegiatan MPLS"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pelaksanaan"
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai (HH:MM)"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai (HH:MM)"
+    },
+    "jenis": {
+      "type": "string",
+      "enum": [
+        "Materi",
+        "Kegiatan",
+        "Ice Breaking",
+        "Tour Sekolah",
+        "Upacara"
+      ],
+      "default": "Kegiatan",
+      "description": "Jenis kegiatan MPLS"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas target MPLS"
+    },
+    "pic": {
+      "type": "string",
+      "description": "Penanggung jawab kegiatan"
+    },
+    "lokasi": {
+      "type": "string",
+      "description": "Lokasi pelaksanaan"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi kegiatan"
+    },
+    "materi_url": {
+      "type": "string",
+      "description": "URL materi/dokumen pendukung"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Terjadwal",
+        "Berlangsung",
+        "Selesai"
+      ],
+      "default": "Terjadwal",
+      "description": "Status kegiatan"
+    }
+  },
+  "required": [
+    "nama_kegiatan",
+    "tanggal"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "LibraryVisitor",
+  "type": "object",
+  "properties": {
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kunjungan"
+    },
+    "nama": {
+      "type": "string",
+      "description": "Nama pengunjung"
+    },
+    "tipe_pengunjung": {
+      "type": "string",
+      "enum": [
+        "Siswa",
+        "Guru",
+        "Karyawan",
+        "Umum"
+      ],
+      "default": "Siswa",
+      "description": "Tipe pengunjung"
+    },
+    "kelas": {
+      "type": "string",
+      "description": "Kelas (untuk siswa)"
+    },
+    "keperluan": {
+      "type": "string",
+      "enum": [
+        "Membaca",
+        "Meminjam Buku",
+        "Mengembalikan Buku",
+        "Belajar",
+        "Lainnya"
+      ],
+      "default": "Membaca",
+      "description": "Keperluan kunjungan"
+    },
+    "jam_masuk": {
+      "type": "string",
+      "description": "Jam masuk (HH:MM)"
+    },
+    "jam_keluar": {
+      "type": "string",
+      "description": "Jam keluar (HH:MM)"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "tanggal",
+    "nama",
+    "tipe_pengunjung"
+  ]
+}

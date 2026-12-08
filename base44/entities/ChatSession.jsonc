@@ -1,0 +1,32 @@
+{
+  "name": "ChatSession",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "ID siswa atau guru"
+    },
+    "user_name": {
+      "type": "string",
+      "description": "Nama pengguna"
+    },
+    "user_type": {
+      "type": "string",
+      "enum": [
+        "Guru",
+        "Siswa"
+      ],
+      "description": "Tipe pengguna"
+    },
+    "last_active": {
+      "type": "string",
+      "description": "Timestamp terakhir aktif (ISO string)"
+    }
+  },
+  "required": [
+    "user_id",
+    "user_name",
+    "user_type",
+    "last_active"
+  ]
+}

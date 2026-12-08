@@ -1,0 +1,50 @@
+{
+  "name": "PhotoGallery",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Judul foto atau kegiatan"
+    },
+    "description": {
+      "type": "string",
+      "description": "Deskripsi singkat foto"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Umum",
+        "Acara Sekolah",
+        "Kegiatan Ekstrakurikuler",
+        "Karya Seni Siswa",
+        "Studi Tur",
+        "Perayaan",
+        "Prestasi Siswa",
+        "Fasilitas Sekolah",
+        "Lainnya"
+      ],
+      "default": "Umum",
+      "description": "Kategori foto"
+    },
+    "event_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kegiatan atau pengambilan foto"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "URL gambar yang diunggah"
+    },
+    "is_public": {
+      "type": "boolean",
+      "default": true,
+      "description": "Apakah foto dapat dilihat publik"
+    }
+  },
+  "required": [
+    "title",
+    "category",
+    "event_date",
+    "photo_url"
+  ]
+}

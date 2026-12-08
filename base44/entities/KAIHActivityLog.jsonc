@@ -1,0 +1,170 @@
+{
+  "name": "KAIHActivityLog",
+  "type": "object",
+  "properties": {
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "Relasi ke Student EDIAJAR"
+    },
+    "siswa_nama": {
+      "type": "string"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "Relasi ke Class EDIAJAR"
+    },
+    "kelas_nama": {
+      "type": "string"
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "habit_kode": {
+      "type": "string"
+    },
+    "habit_nama": {
+      "type": "string"
+    },
+    "indikator": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Indikator kebiasaan yang dicapai (bisa lebih dari satu)"
+    },
+    "aktivitas": {
+      "type": "string",
+      "description": "Deskripsi aktivitas yang dilakukan siswa"
+    },
+    "catatan_siswa": {
+      "type": "string"
+    },
+    "bukti_url": {
+      "type": "string",
+      "description": "Bukti utama (foto/dokumen)"
+    },
+    "bukti_urls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "url": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Pending Ortu",
+        "Pending Guru",
+        "Approved",
+        "Revisi",
+        "Ditolak"
+      ],
+      "default": "Pending Ortu",
+      "enumColors": [
+        "gray",
+        "yellow",
+        "yellow",
+        "green",
+        "orange",
+        "red"
+      ]
+    },
+    "program_id": {
+      "type": "string",
+      "description": "Relasi ke LKSProgram (otomatis terpetakan ke LKS)"
+    },
+    "program_nama": {
+      "type": "string"
+    },
+    "periode": {
+      "type": "string",
+      "description": "Periode bulanan format YYYY-MM"
+    },
+    "sumber": {
+      "type": "string",
+      "enum": [
+        "Aktivitas Harian",
+        "LKS",
+        "Misi Kebaikan"
+      ],
+      "default": "Aktivitas Harian"
+    },
+    "poin": {
+      "type": "number",
+      "default": 1,
+      "description": "Poin diberikan hanya setelah status Approved"
+    },
+    "verifikator_ortu": {
+      "type": "string"
+    },
+    "waktu_ortu": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "catatan_ortu": {
+      "type": "string"
+    },
+    "verifikator_guru": {
+      "type": "string"
+    },
+    "waktu_guru": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "catatan_guru": {
+      "type": "string"
+    },
+    "riwayat": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "waktu": {
+            "type": "string"
+          },
+          "oleh": {
+            "type": "string"
+          },
+          "peran": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "catatan": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Jejak audit perubahan status verifikasi"
+    }
+  },
+  "required": [
+    "tanggal",
+    "siswa_id",
+    "habit_kode",
+    "aktivitas",
+    "status"
+  ]
+}

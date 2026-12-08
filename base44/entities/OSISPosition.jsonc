@@ -1,0 +1,45 @@
+{
+  "name": "OSISPosition",
+  "type": "object",
+  "properties": {
+    "posisi": {
+      "type": "string",
+      "description": "Nama posisi/jabatan OSIS"
+    },
+    "level": {
+      "type": "number",
+      "description": "Level hierarki (1=Ketua, 2=Wakil, 3=Sekretaris/Bendahara, 4=Seksi)",
+      "default": 1
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Ketua",
+        "Wakil Ketua",
+        "Sekretaris",
+        "Bendahara",
+        "Seksi"
+      ],
+      "default": "Seksi"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa yang memegang posisi ini"
+    },
+    "warna": {
+      "type": "string",
+      "description": "Warna untuk kartu",
+      "default": "blue"
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan tampilan dalam kategori yang sama",
+      "default": 0
+    }
+  },
+  "required": [
+    "posisi",
+    "level",
+    "kategori"
+  ]
+}

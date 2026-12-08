@@ -1,0 +1,41 @@
+{
+  "name": "GraduationAnnouncement",
+  "type": "object",
+  "properties": {
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran pengumuman (contoh: 2024/2025)"
+    },
+    "judul": {
+      "type": "string",
+      "description": "Judul pengumuman kelulusan"
+    },
+    "tanggal_pengumuman": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pengumuman dikeluarkan"
+    },
+    "waktu_pengumuman": {
+      "type": "string",
+      "description": "Waktu pengumuman dikeluarkan (HH:MM)"
+    },
+    "pesan": {
+      "type": "string",
+      "description": "Pesan atau konten pengumuman kelulusan"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Dipublikasikan"
+      ],
+      "default": "Draft",
+      "description": "Status pengumuman"
+    }
+  },
+  "required": [
+    "tahun_ajaran",
+    "judul",
+    "tanggal_pengumuman"
+  ]
+}

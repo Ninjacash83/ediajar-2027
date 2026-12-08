@@ -1,0 +1,35 @@
+{
+  "name": "OutgoingMail",
+  "type": "object",
+  "properties": {
+    "nomor_surat": {
+      "type": "string"
+    },
+    "tanggal_surat": {
+      "type": "string",
+      "format": "date"
+    },
+    "tujuan": {
+      "type": "string"
+    },
+    "perihal": {
+      "type": "string"
+    },
+    "keterangan": {
+      "type": "string"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Daftar URL file lampiran"
+    }
+  },
+  "required": [
+    "nomor_surat",
+    "tanggal_surat",
+    "tujuan",
+    "perihal"
+  ]
+}

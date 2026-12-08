@@ -1,0 +1,50 @@
+{
+  "name": "Subject",
+  "type": "object",
+  "properties": {
+    "nama_mapel": {
+      "type": "string",
+      "description": "Nama mata pelajaran tanpa angka/tingkat kelas, mis. Matematika"
+    },
+    "jumlah_jam": {
+      "type": "number",
+      "description": "Jumlah jam pelajaran per minggu (nilai default bila jam tiap kelas sama)"
+    },
+    "jam_per_kelas": {
+      "type": "object",
+      "additionalProperties": true,
+      "description": "Jumlah jam per minggu untuk tiap kelas (key = ID kelas, value = jam). Dipakai bila jam tiap kelas berbeda."
+    },
+    "guru_pengampu_id": {
+      "type": "string",
+      "description": "ID guru pengampu utama"
+    },
+    "guru_pengampu_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ID seluruh guru pengampu mata pelajaran ini (untuk mapel yang diampu lebih dari satu guru, mis. OTK oleh Ayu & Dhilla)"
+    },
+    "kkm": {
+      "type": "number",
+      "description": "Kriteria Ketuntasan Minimal",
+      "default": 75
+    },
+    "kelas_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ID kelas yang memakai mata pelajaran ini (tabel bantu relasi mapel-kelas)"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas sasaran dipisah koma, untuk tampilan cepat"
+    }
+  },
+  "required": [
+    "nama_mapel",
+    "jumlah_jam"
+  ]
+}

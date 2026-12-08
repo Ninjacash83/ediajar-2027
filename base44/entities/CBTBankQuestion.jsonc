@@ -1,0 +1,158 @@
+{
+  "name": "CBTBankQuestion",
+  "type": "object",
+  "properties": {
+    "kategori": {
+      "type": "string",
+      "description": "Kategori soal (mis. Aljabar, Teks Eksposisi)"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID Subject existing"
+    },
+    "mata_pelajaran_nama": {
+      "type": "string",
+      "description": "Nama mata pelajaran (snapshot)"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID Class existing"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas (snapshot)"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran, mis. 2026/2027"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ],
+      "default": "Ganjil"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID Teacher existing"
+    },
+    "guru_nama": {
+      "type": "string",
+      "description": "Nama guru penyusun"
+    },
+    "tipe_soal": {
+      "type": "string",
+      "enum": [
+        "Pilihan Ganda",
+        "Pilihan Ganda Kompleks",
+        "Benar/Salah",
+        "Isian Singkat",
+        "Esai"
+      ],
+      "default": "Pilihan Ganda",
+      "description": "Bentuk soal"
+    },
+    "pertanyaan": {
+      "type": "string",
+      "description": "Naskah soal (HTML, mendukung rumus KaTeX)"
+    },
+    "gambar_url": {
+      "type": "string",
+      "description": "Gambar pendukung soal"
+    },
+    "rtl": {
+      "type": "boolean",
+      "default": false,
+      "description": "Tampilkan naskah arah kanan-ke-kiri (Bahasa Arab)"
+    },
+    "opsi": {
+      "type": "array",
+      "description": "Pilihan jawaban",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "kode": {
+            "type": "string"
+          },
+          "teks": {
+            "type": "string"
+          },
+          "gambar": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "kunci": {
+      "type": "array",
+      "description": "Kunci jawaban (kode opsi atau nilai Benar/Salah)",
+      "items": {
+        "type": "string"
+      }
+    },
+    "jawaban_alternatif": {
+      "type": "array",
+      "description": "Alternatif jawaban benar untuk soal isian singkat",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pembahasan": {
+      "type": "string",
+      "description": "Pembahasan / kunci uraian"
+    },
+    "rubrik": {
+      "type": "string",
+      "description": "Rubrik penilaian untuk soal esai"
+    },
+    "level_kognitif": {
+      "type": "string",
+      "enum": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ],
+      "default": "C2"
+    },
+    "tingkat_kesukaran": {
+      "type": "string",
+      "enum": [
+        "Mudah",
+        "Sedang",
+        "Sukar"
+      ],
+      "default": "Sedang"
+    },
+    "bobot": {
+      "type": "number",
+      "default": 1,
+      "description": "Bobot nilai soal"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Siap",
+        "Arsip"
+      ],
+      "default": "Siap"
+    },
+    "dipakai_di": {
+      "type": "array",
+      "description": "ID ujian tempat soal ini didistribusikan",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "tipe_soal",
+    "pertanyaan"
+  ]
+}

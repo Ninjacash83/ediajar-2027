@@ -1,0 +1,59 @@
+{
+  "name": "KahootSession",
+  "type": "object",
+  "properties": {
+    "quiz_id": {
+      "type": "string",
+      "description": "ID kuis yang dimainkan"
+    },
+    "quiz_title": {
+      "type": "string"
+    },
+    "session_code": {
+      "type": "string",
+      "description": "Kode 6 digit untuk bergabung"
+    },
+    "host_id": {
+      "type": "string",
+      "description": "ID guru host"
+    },
+    "host_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "waiting",
+        "question",
+        "show_answer",
+        "leaderboard",
+        "finished"
+      ],
+      "default": "waiting"
+    },
+    "current_question_index": {
+      "type": "number",
+      "default": 0
+    },
+    "question_start_time": {
+      "type": "string",
+      "description": "Waktu pertanyaan dimulai (ISO string)"
+    },
+    "total_questions": {
+      "type": "number",
+      "default": 0
+    },
+    "participants": {
+      "type": "array",
+      "description": "Daftar peserta yang bergabung",
+      "items": {
+        "type": "object"
+      }
+    }
+  },
+  "required": [
+    "quiz_id",
+    "session_code",
+    "host_name"
+  ]
+}

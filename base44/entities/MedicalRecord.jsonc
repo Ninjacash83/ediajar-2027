@@ -1,0 +1,67 @@
+{
+  "name": "MedicalRecord",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "golongan_darah": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "AB",
+        "O",
+        "Belum Diketahui"
+      ],
+      "default": "Belum Diketahui",
+      "description": "Golongan darah siswa"
+    },
+    "rhesus": {
+      "type": "string",
+      "enum": [
+        "Positif",
+        "Negatif",
+        "Belum Diketahui"
+      ],
+      "default": "Belum Diketahui"
+    },
+    "tinggi_badan": {
+      "type": "number",
+      "description": "Tinggi badan dalam cm"
+    },
+    "berat_badan": {
+      "type": "number",
+      "description": "Berat badan dalam kg"
+    },
+    "riwayat_penyakit": {
+      "type": "string",
+      "description": "Riwayat penyakit yang pernah diderita"
+    },
+    "alergi": {
+      "type": "string",
+      "description": "Alergi yang dimiliki"
+    },
+    "kontak_darurat": {
+      "type": "string",
+      "description": "Nomor kontak darurat"
+    },
+    "nama_kontak_darurat": {
+      "type": "string",
+      "description": "Nama kontak darurat"
+    },
+    "catatan_khusus": {
+      "type": "string",
+      "description": "Catatan kesehatan khusus"
+    },
+    "tanggal_pemeriksaan_terakhir": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pemeriksaan kesehatan terakhir"
+    }
+  },
+  "required": [
+    "siswa_id"
+  ]
+}

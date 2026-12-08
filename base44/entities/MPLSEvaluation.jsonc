@@ -1,0 +1,49 @@
+{
+  "name": "MPLSEvaluation",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal evaluasi"
+    },
+    "aspek": {
+      "type": "string",
+      "enum": [
+        "Keseluruhan",
+        "Materi",
+        "Kegiatan",
+        "Panitia",
+        "Fasilitas"
+      ],
+      "default": "Keseluruhan",
+      "description": "Aspek yang dievaluasi"
+    },
+    "penilaian": {
+      "type": "string",
+      "enum": [
+        "Sangat Baik",
+        "Baik",
+        "Cukup",
+        "Kurang"
+      ],
+      "description": "Penilaian"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan/saran"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "penilaian"
+  ]
+}

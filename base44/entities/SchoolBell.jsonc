@@ -1,0 +1,42 @@
+{
+  "name": "SchoolBell",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama sesi bel (contoh: Masuk Sekolah, Istirahat 1, Pulang)"
+    },
+    "jam": {
+      "type": "string",
+      "description": "Waktu bel dalam format HH:MM"
+    },
+    "hari": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Hari aktif bel (Senin, Selasa, dst)"
+    },
+    "audio_url": {
+      "type": "string",
+      "description": "URL file audio untuk bel ini"
+    },
+    "nama_audio": {
+      "type": "string",
+      "description": "Nama file audio"
+    },
+    "aktif": {
+      "type": "boolean",
+      "default": true,
+      "description": "Apakah bel ini aktif"
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan tampilan"
+    }
+  },
+  "required": [
+    "nama",
+    "jam"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "KahootAnswer",
+  "type": "object",
+  "properties": {
+    "session_id": {
+      "type": "string",
+      "description": "ID sesi game"
+    },
+    "question_id": {
+      "type": "string",
+      "description": "ID pertanyaan"
+    },
+    "question_index": {
+      "type": "number"
+    },
+    "player_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "player_name": {
+      "type": "string",
+      "description": "Nama siswa"
+    },
+    "answer": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "Jawaban yang dipilih"
+    },
+    "is_correct": {
+      "type": "boolean"
+    },
+    "score": {
+      "type": "number",
+      "default": 0
+    },
+    "answer_time_ms": {
+      "type": "number",
+      "description": "Waktu menjawab dalam milidetik (lebih cepat = lebih banyak poin)"
+    }
+  },
+  "required": [
+    "session_id",
+    "question_id",
+    "player_id",
+    "player_name",
+    "answer"
+  ]
+}

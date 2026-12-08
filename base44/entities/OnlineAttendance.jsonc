@@ -1,0 +1,64 @@
+{
+  "name": "OnlineAttendance",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa (diisi dari halaman publik)"
+    },
+    "siswa_nis": {
+      "type": "string",
+      "description": "NIS siswa"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "sesi_id": {
+      "type": "string",
+      "description": "ID sesi pembelajaran online"
+    },
+    "tanggal_sesi": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal sesi pembelajaran"
+    },
+    "waktu_absen": {
+      "type": "string",
+      "description": "Waktu siswa mengisi absen (HH:MM)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Hadir",
+        "Izin",
+        "Sakit",
+        "Alpa"
+      ],
+      "default": "Hadir"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    },
+    "konfirmasi_tugas": {
+      "type": "boolean",
+      "default": false,
+      "description": "Apakah siswa telah menyelesaikan tugas/aktivitas sesi"
+    }
+  },
+  "required": [
+    "siswa_nama",
+    "mata_pelajaran_id",
+    "tanggal_sesi",
+    "status"
+  ]
+}

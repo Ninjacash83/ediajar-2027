@@ -1,0 +1,64 @@
+{
+  "name": "OnlineSession",
+  "type": "object",
+  "properties": {
+    "judul_sesi": {
+      "type": "string",
+      "description": "Judul/topik sesi pembelajaran online"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pengampu"
+    },
+    "tanggal_sesi": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal sesi"
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai sesi (HH:MM)"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai sesi (HH:MM)"
+    },
+    "batas_waktu_absen_menit": {
+      "type": "number",
+      "default": 15,
+      "description": "Batas waktu pengisian absen sejak sesi dimulai (menit)"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi/agenda sesi"
+    },
+    "link_meeting": {
+      "type": "string",
+      "description": "Link meeting (Google Meet, Zoom, dll)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Dijadwalkan",
+        "Berlangsung",
+        "Selesai"
+      ],
+      "default": "Dijadwalkan"
+    }
+  },
+  "required": [
+    "judul_sesi",
+    "mata_pelajaran_id",
+    "kelas_id",
+    "tanggal_sesi",
+    "jam_mulai"
+  ]
+}

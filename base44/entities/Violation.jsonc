@@ -1,0 +1,58 @@
+{
+  "name": "Violation",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kejadian"
+    },
+    "jenis_pelanggaran": {
+      "type": "string",
+      "enum": [
+        "Ringan",
+        "Sedang",
+        "Berat"
+      ],
+      "default": "Ringan"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Kedisiplinan",
+        "Ketertiban",
+        "Kebersihan",
+        "Kesopanan",
+        "Lainnya"
+      ],
+      "default": "Kedisiplinan"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi pelanggaran"
+    },
+    "sanksi": {
+      "type": "string",
+      "description": "Sanksi yang diberikan"
+    },
+    "poin": {
+      "type": "number",
+      "description": "Poin pelanggaran",
+      "default": 0
+    },
+    "pelapor_id": {
+      "type": "string",
+      "description": "ID guru yang melaporkan"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "tanggal",
+    "jenis_pelanggaran",
+    "deskripsi"
+  ]
+}

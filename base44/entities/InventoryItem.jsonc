@@ -1,0 +1,90 @@
+{
+  "name": "InventoryItem",
+  "type": "object",
+  "properties": {
+    "kode_barang": {
+      "type": "string",
+      "description": "Kode barang"
+    },
+    "nama_barang": {
+      "type": "string",
+      "description": "Nama barang"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Mebel",
+        "Elektronik",
+        "Alat Tulis",
+        "Alat Olahraga",
+        "Alat Praktikum",
+        "Komputer",
+        "Buku",
+        "Lainnya"
+      ],
+      "default": "Mebel"
+    },
+    "merk": {
+      "type": "string",
+      "description": "Merk/brand barang"
+    },
+    "jumlah": {
+      "type": "number",
+      "description": "Jumlah barang"
+    },
+    "satuan": {
+      "type": "string",
+      "enum": [
+        "Unit",
+        "Buah",
+        "Set",
+        "Pcs",
+        "Pasang",
+        "Lusin"
+      ],
+      "default": "Unit"
+    },
+    "kondisi": {
+      "type": "string",
+      "enum": [
+        "Baik",
+        "Rusak Ringan",
+        "Rusak Berat"
+      ],
+      "default": "Baik"
+    },
+    "tanggal_perolehan": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal perolehan barang"
+    },
+    "harga_perolehan": {
+      "type": "number",
+      "description": "Harga perolehan per unit"
+    },
+    "lokasi": {
+      "type": "string",
+      "description": "Lokasi penyimpanan"
+    },
+    "sumber_dana": {
+      "type": "string",
+      "enum": [
+        "APBN",
+        "APBD",
+        "BOS",
+        "Hibah",
+        "Swadaya",
+        "Lainnya"
+      ]
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "nama_barang",
+    "kategori",
+    "jumlah"
+  ]
+}

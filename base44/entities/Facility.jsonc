@@ -1,0 +1,66 @@
+{
+  "name": "Facility",
+  "type": "object",
+  "properties": {
+    "nama_sarana": {
+      "type": "string",
+      "description": "Nama sarana/prasarana"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Ruang Kelas",
+        "Ruang Kepala Sekolah",
+        "Ruang Guru",
+        "Ruang Tata Usaha",
+        "Laboratorium IPA",
+        "Laboratorium Komputer",
+        "Laboratorium Bahasa",
+        "Perpustakaan",
+        "Ruang UKS",
+        "Ruang OSIS",
+        "Toilet Guru",
+        "Toilet Siswa",
+        "Ruang BK",
+        "Gedung Serba Guna (AULA)",
+        "Masjid/Mushola",
+        "Ruang Olahraga",
+        "Kantin",
+        "Pos Satpam",
+        "Lapangan",
+        "Parkir",
+        "Lainnya"
+      ],
+      "default": "Ruang Kelas"
+    },
+    "kondisi": {
+      "type": "string",
+      "enum": [
+        "Baik",
+        "Rusak Ringan",
+        "Rusak Berat"
+      ],
+      "default": "Baik"
+    },
+    "luas": {
+      "type": "string",
+      "description": "Luas dalam m2"
+    },
+    "kapasitas": {
+      "type": "string",
+      "description": "Kapasitas (jika ada)"
+    },
+    "lokasi": {
+      "type": "string",
+      "description": "Lokasi sarana/prasarana"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "nama_sarana",
+    "kategori"
+  ]
+}

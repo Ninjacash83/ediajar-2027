@@ -1,0 +1,40 @@
+{
+  "name": "QueueCounter",
+  "type": "object",
+  "properties": {
+    "kode": {
+      "type": "string",
+      "description": "Kode loket (contoh: L1, L2)"
+    },
+    "nama": {
+      "type": "string",
+      "description": "Nama loket"
+    },
+    "petugas": {
+      "type": "string",
+      "description": "Nama petugas loket"
+    },
+    "jenis_layanan_id": {
+      "type": "string",
+      "description": "ID jenis layanan yang dilayani"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Aktif",
+        "Istirahat",
+        "Tutup"
+      ],
+      "default": "Aktif"
+    },
+    "nomor_saat_ini": {
+      "type": "string",
+      "description": "Nomor antrian yang sedang dilayani"
+    }
+  },
+  "required": [
+    "kode",
+    "nama",
+    "jenis_layanan_id"
+  ]
+}

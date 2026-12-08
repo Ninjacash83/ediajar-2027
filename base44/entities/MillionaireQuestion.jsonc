@@ -1,0 +1,48 @@
+{
+  "name": "MillionaireQuestion",
+  "type": "object",
+  "properties": {
+    "pertanyaan": {
+      "type": "string",
+      "description": "Teks pertanyaan"
+    },
+    "pilihan_a": {
+      "type": "string",
+      "description": "Pilihan jawaban A"
+    },
+    "pilihan_b": {
+      "type": "string",
+      "description": "Pilihan jawaban B"
+    },
+    "pilihan_c": {
+      "type": "string",
+      "description": "Pilihan jawaban C"
+    },
+    "pilihan_d": {
+      "type": "string",
+      "description": "Pilihan jawaban D"
+    },
+    "jawaban_benar": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "Jawaban yang benar"
+    },
+    "kategori": {
+      "type": "string",
+      "description": "Kategori soal (Sains, Sejarah, Geografi, dll)"
+    }
+  },
+  "required": [
+    "pertanyaan",
+    "pilihan_a",
+    "pilihan_b",
+    "pilihan_c",
+    "pilihan_d",
+    "jawaban_benar"
+  ]
+}

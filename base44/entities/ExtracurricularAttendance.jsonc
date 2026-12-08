@@ -1,0 +1,44 @@
+{
+  "name": "ExtracurricularAttendance",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "ekstrakurikuler_id": {
+      "type": "string",
+      "description": "ID ekstrakurikuler"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kehadiran"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Hadir",
+        "Tidak Hadir"
+      ],
+      "default": "Hadir",
+      "description": "Status kehadiran"
+    },
+    "nilai": {
+      "type": "number",
+      "enum": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "description": "Nilai kehadiran: 1=Kurang, 2=Cukup, 3=Baik, 4=Sangat Baik"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "ekstrakurikuler_id",
+    "tanggal",
+    "status"
+  ]
+}

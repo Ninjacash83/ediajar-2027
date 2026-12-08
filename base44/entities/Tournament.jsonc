@@ -1,0 +1,69 @@
+{
+  "name": "Tournament",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama turnamen"
+    },
+    "jenis_game": {
+      "type": "string",
+      "enum": [
+        "Matematika Cepat",
+        "Bahasa Indonesia",
+        "Matematika",
+        "IPA",
+        "IPS",
+        "Sejarah",
+        "Agama & Budaya",
+        "Teknologi",
+        "Olahraga",
+        "Geografi",
+        "Soal Manual"
+      ],
+      "default": "Matematika Cepat"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "active",
+        "completed"
+      ],
+      "default": "draft"
+    },
+    "participants": {
+      "type": "string",
+      "description": "JSON array of student IDs"
+    },
+    "current_round": {
+      "type": "number",
+      "default": 0
+    },
+    "total_rounds": {
+      "type": "number",
+      "default": 0
+    },
+    "questions_per_match": {
+      "type": "number",
+      "default": 5
+    },
+    "time_per_question": {
+      "type": "number",
+      "default": 15,
+      "description": "Durasi waktu per soal dalam detik"
+    },
+    "champion_id": {
+      "type": "string",
+      "description": "ID siswa juara"
+    },
+    "manual_questions": {
+      "type": "string",
+      "description": "JSON string array soal manual (question, type, options, answer)"
+    }
+  },
+  "required": [
+    "nama",
+    "jenis_game"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "MeetingAttendance",
+  "type": "object",
+  "properties": {
+    "meeting_id": {
+      "type": "string",
+      "description": "ID jadwal rapat"
+    },
+    "nama_peserta": {
+      "type": "string",
+      "description": "Nama peserta"
+    },
+    "jabatan": {
+      "type": "string",
+      "description": "Jabatan peserta"
+    },
+    "status_kehadiran": {
+      "type": "string",
+      "enum": [
+        "Hadir",
+        "Tidak Hadir",
+        "Izin",
+        "Terlambat"
+      ],
+      "default": "Hadir"
+    },
+    "waktu_hadir": {
+      "type": "string",
+      "description": "Jam kehadiran (HH:MM)"
+    },
+    "tanda_tangan": {
+      "type": "string",
+      "description": "URL tanda tangan digital"
+    }
+  },
+  "required": [
+    "meeting_id",
+    "nama_peserta",
+    "status_kehadiran"
+  ]
+}

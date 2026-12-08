@@ -1,0 +1,177 @@
+{
+  "name": "Teacher",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama lengkap guru"
+    },
+    "nip": {
+      "type": "string"
+    },
+    "nik": {
+      "type": "string"
+    },
+    "nuptk": {
+      "type": "string"
+    },
+    "jenis_kelamin": {
+      "type": "string",
+      "enum": [
+        "Laki-laki",
+        "Perempuan"
+      ]
+    },
+    "tempat_lahir": {
+      "type": "string"
+    },
+    "tanggal_lahir": {
+      "type": "string",
+      "format": "date"
+    },
+    "agama": {
+      "type": "string"
+    },
+    "alamat": {
+      "type": "string",
+      "description": "Alamat rumah"
+    },
+    "status_kepegawaian": {
+      "type": "string",
+      "enum": [
+        "PNS",
+        "PPPK",
+        "GTY/PTY",
+        "GTT/PTT",
+        "Honorer"
+      ]
+    },
+    "golongan": {
+      "type": "string",
+      "description": "Pangkat / Golongan, mis. III/a, IV/b"
+    },
+    "jabatan": {
+      "type": "string",
+      "enum": [
+        "Kepala Sekolah",
+        "Guru",
+        "Tenaga Kependidikan"
+      ]
+    },
+    "tugas_tambahan": {
+      "type": "string",
+      "enum": [
+        "Tidak Ada",
+        "Wakil Kepala Sekolah",
+        "Waka Kurikulum",
+        "Waka Kesiswaan",
+        "Waka Sarpras",
+        "Waka Humas",
+        "Pembina OSIS",
+        "Guru Wali",
+        "Wali Kelas",
+        "Guru BK",
+        "Bendahara",
+        "Kepala Perpustakaan",
+        "Kepala Lab IPA",
+        "Pelatih Ekstra",
+        "Penjaga Sekolah",
+        "Tenaga Kebersihan"
+      ]
+    },
+    "mata_pelajaran": {
+      "type": "string",
+      "description": "Mata pelajaran / bidang yang diajarkan"
+    },
+    "tmt_jabatan": {
+      "type": "string",
+      "description": "Terhitung Mulai Tanggal jabatan"
+    },
+    "masa_kerja": {
+      "type": "string",
+      "description": "Masa kerja dalam tahun"
+    },
+    "sertifikasi": {
+      "type": "string",
+      "enum": [
+        "Sudah",
+        "Belum"
+      ],
+      "description": "Status sertifikasi pendidik"
+    },
+    "no_sertifikat": {
+      "type": "string",
+      "description": "Nomor sertifikat pendidik"
+    },
+    "pendidikan_terakhir": {
+      "type": "string",
+      "description": "Pendidikan terakhir, mis. S1, S2"
+    },
+    "jurusan": {
+      "type": "string",
+      "description": "Jurusan / Program Studi"
+    },
+    "universitas": {
+      "type": "string",
+      "description": "Universitas / Institusi pendidikan"
+    },
+    "tahun_lulus_pendidikan": {
+      "type": "string",
+      "description": "Tahun lulus pendidikan terakhir"
+    },
+    "penghargaan": {
+      "type": "string",
+      "description": "Penghargaan / prestasi yang pernah diraih"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan khusus"
+    },
+    "riwayat_penugasan": {
+      "type": "string",
+      "description": "JSON array riwayat penugasan guru"
+    },
+    "email": {
+      "type": "string",
+      "format": "email"
+    },
+    "nomor_hp": {
+      "type": "string"
+    },
+    "foto_url": {
+      "type": "string",
+      "description": "URL foto profil guru"
+    },
+    "allowed_menu_pages": {
+      "type": "string",
+      "description": "JSON array page keys menu yang diizinkan untuk guru ini (kosong = semua menu tampil)"
+    },
+    "status_aktif": {
+      "type": "boolean",
+      "default": true,
+      "description": "Status aktif guru (true = Aktif, false = Tidak Aktif)"
+    },
+    "is_admin": {
+      "type": "boolean",
+      "default": false,
+      "description": "Jika true, guru ini memiliki akses penuh (semua menu & semua filter mapel) seperti admin"
+    },
+    "rfid_uid": {
+      "type": "string",
+      "description": "UID kartu RFID yang terhubung ke guru (untuk modul Presensi RFID + Fingerprint)"
+    },
+    "fingerprint_id": {
+      "type": "string",
+      "description": "ID fingerprint yang terdaftar pada mesin E-DIAJAR V6.3 untuk guru ini"
+    },
+    "ttd_url": {
+      "type": "string",
+      "description": "URL gambar tanda tangan digital guru (dipakai di laporan hasil ujian)"
+    }
+  },
+  "required": [
+    "nama",
+    "jenis_kelamin",
+    "jabatan"
+  ]
+}

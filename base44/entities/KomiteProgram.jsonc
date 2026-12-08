@@ -1,0 +1,45 @@
+{
+  "name": "KomiteProgram",
+  "type": "object",
+  "properties": {
+    "nama_program": {
+      "type": "string",
+      "description": "Nama program kerja"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi program"
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal mulai"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal selesai"
+    },
+    "anggaran": {
+      "type": "number",
+      "description": "Estimasi anggaran (Rp)"
+    },
+    "penanggung_jawab": {
+      "type": "string",
+      "description": "Penanggung jawab"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Terencana",
+        "Berlangsung",
+        "Selesai"
+      ],
+      "default": "Terencana",
+      "description": "Status program"
+    }
+  },
+  "required": [
+    "nama_program"
+  ]
+}

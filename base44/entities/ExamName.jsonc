@@ -1,0 +1,21 @@
+{
+  "name": "ExamName",
+  "type": "object",
+  "properties": {
+    "nama_ujian": {
+      "type": "string",
+      "description": "Nama ujian (contoh: Ujian Tengah Semester Ganjil 2024/2025)"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran (contoh: 2024/2025)"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "nama_ujian"
+  ]
+}

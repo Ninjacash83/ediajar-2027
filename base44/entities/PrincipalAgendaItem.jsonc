@@ -1,0 +1,58 @@
+{
+  "name": "PrincipalAgendaItem",
+  "type": "object",
+  "properties": {
+    "judul": {
+      "type": "string",
+      "description": "Judul/kegiatan agenda"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal agenda"
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai (HH:MM)"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai (HH:MM)"
+    },
+    "lokasi": {
+      "type": "string",
+      "description": "Lokasi kegiatan"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    },
+    "sumber": {
+      "type": "string",
+      "enum": [
+        "manual",
+        "google_calendar"
+      ],
+      "default": "manual",
+      "description": "Sumber agenda: manual input atau sinkronisasi Google Calendar"
+    },
+    "google_event_id": {
+      "type": "string",
+      "description": "ID event Google Calendar (jika sumber = google_calendar)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Terjadwal",
+        "Selesai",
+        "Dibatalkan"
+      ],
+      "default": "Terjadwal",
+      "description": "Status agenda"
+    }
+  },
+  "required": [
+    "judul",
+    "tanggal"
+  ]
+}

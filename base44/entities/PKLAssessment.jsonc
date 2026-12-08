@@ -1,0 +1,36 @@
+{
+  "name": "PKLAssessment",
+  "type": "object",
+  "properties": {
+    "placement_id": {
+      "type": "string",
+      "description": "ID penempatan PKL"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa"
+    },
+    "aspek_penilaian": {
+      "type": "string",
+      "description": "Aspek penilaian (contoh: Kedisiplinan, Keterampilan, Sikap, dll)"
+    },
+    "nilai": {
+      "type": "number",
+      "description": "Nilai (0-100)"
+    },
+    "penilai": {
+      "type": "string",
+      "description": "Nama penilai (pembimbing mitra/sekolah)"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan penilaian"
+    }
+  },
+  "required": [
+    "placement_id",
+    "siswa_nama",
+    "aspek_penilaian",
+    "nilai"
+  ]
+}

@@ -1,0 +1,126 @@
+export const AGAMA_OPTIONS = ['Islam', 'Kristen', 'Katolik', 'Hindu', 'Buddha', 'Khonghucu'];
+export const PENDIDIKAN_OPTIONS = ['Tidak Sekolah', 'SD/Sederajat', 'SMP/Sederajat', 'SMA/SMK/Sederajat', 'D1', 'D2', 'D3', 'D4/S1', 'S2', 'S3'];
+export const PENGHASILAN_OPTIONS = [
+  'Tidak Berpenghasilan',
+  'Kurang dari Rp500.000',
+  'Rp500.000 - Rp999.999',
+  'Rp1.000.000 - Rp1.999.999',
+  'Rp2.000.000 - Rp4.999.999',
+  'Rp5.000.000 - Rp9.999.999',
+  'Rp10.000.000 ke atas',
+];
+export const STATUS_TINGGAL_OPTIONS = [
+  'Bersama Orang Tua',
+  'Wali',
+  'Kost',
+  'Asrama',
+  'Panti Asuhan',
+  'Rumah Saudara',
+  'Lainnya',
+];
+export const TRANSPORTASI_OPTIONS = [
+  'Jalan Kaki',
+  'Sepeda',
+  'Sepeda Motor',
+  'Mobil Pribadi',
+  'Antar Jemput',
+  'Ojek Online',
+  'Angkutan Umum',
+  'Perahu',
+  'Lainnya',
+];
+export const STATUS_ORANGTUA_OPTIONS = ['Hidup, Bekerja', 'Hidup, Tidak Bekerja', 'Meninggal'];
+export const KPS_OPTIONS = ['Tidak Ada', 'KPS', 'KPH'];
+export const KIP_OPTIONS = ['Tidak Ada', 'KIP', 'PIP'];
+
+export const PROFILE_SECTIONS = [
+  {
+    key: 'identitas',
+    title: 'Identitas Peserta Didik',
+    emoji: '🪪',
+    fields: [
+      { key: 'nama', label: 'Nama lengkap (sesuai ijazah/akta)', type: 'text' },
+      { key: 'nama_panggilan', label: 'Nama panggilan', type: 'text' },
+      { key: 'jenis_kelamin', label: 'Jenis kelamin', type: 'select', options: ['Laki-laki', 'Perempuan'] },
+      { key: 'nisn', label: 'NISN', type: 'text' },
+      { key: 'nik', label: 'NIK', type: 'text' },
+      { key: 'no_kk', label: 'Nomor Kartu Keluarga (KK)', type: 'text' },
+      { key: 'no_akta_kelahiran', label: 'Nomor akta kelahiran', type: 'text' },
+      { key: 'tempat_lahir', label: 'Tempat lahir', type: 'text' },
+      { key: 'tanggal_lahir', label: 'Tanggal lahir', type: 'date' },
+      { key: 'agama', label: 'Agama', type: 'select', options: AGAMA_OPTIONS },
+      { key: 'kewarganegaraan', label: 'Kewarganegaraan', type: 'select', options: ['WNI', 'WNA'] },
+      { key: 'anak_ke', label: 'Urutan anak kandung', type: 'number' },
+      { key: 'alamat', label: 'Alamat (jalan)', type: 'text', full: true },
+      { key: 'rt', label: 'RT', type: 'text' },
+      { key: 'rw', label: 'RW', type: 'text' },
+      { key: 'dusun', label: 'Dusun', type: 'text' },
+      { key: 'desa_kelurahan', label: 'Desa / Kelurahan', type: 'text' },
+      { key: 'kecamatan', label: 'Kecamatan', type: 'text' },
+      { key: 'kabupaten', label: 'Kabupaten / Kota', type: 'text' },
+      { key: 'provinsi', label: 'Provinsi', type: 'text' },
+      { key: 'kode_pos', label: 'Kode pos', type: 'text' },
+      { key: 'status_tinggal', label: 'Status tempat tinggal', type: 'select', options: STATUS_TINGGAL_OPTIONS },
+      { key: 'moda_transportasi', label: 'Moda transportasi ke sekolah', type: 'select', options: TRANSPORTASI_OPTIONS },
+      { key: 'kebutuhan_khusus', label: 'Kebutuhan khusus (jika ada)', type: 'text' },
+      { key: 'kps_kph', label: 'Kepesertaan KPS / KPH', type: 'select', options: KPS_OPTIONS },
+      { key: 'kip_pip', label: 'Kepesertaan KIP / PIP', type: 'select', options: KIP_OPTIONS },
+      { key: 'email', label: 'Email', type: 'text' },
+      { key: 'nomor_hp', label: 'No. HP (aktif WhatsApp)', type: 'text' },
+    ],
+  },
+  {
+    key: 'ayah',
+    title: 'Data Ayah Kandung',
+    emoji: '👨',
+    fields: [
+      { key: 'nama_ayah', label: 'Nama lengkap', type: 'text' },
+      { key: 'ayah_nik', label: 'NIK', type: 'text' },
+      { key: 'ayah_tahun_lahir', label: 'Tahun lahir', type: 'text' },
+      { key: 'pendidikan_ayah', label: 'Pendidikan terakhir', type: 'select', options: PENDIDIKAN_OPTIONS },
+      { key: 'pekerjaan_ayah', label: 'Jenis pekerjaan', type: 'text' },
+      { key: 'penghasilan_ayah', label: 'Penghasilan per bulan', type: 'select', options: PENGHASILAN_OPTIONS },
+      { key: 'ayah_status_hidup', label: 'Status', type: 'select', options: STATUS_ORANGTUA_OPTIONS },
+      { key: 'ayah_hp', label: 'No. HP (aktif WhatsApp)', type: 'text' },
+      { key: 'ayah_email', label: 'Email', type: 'text' },
+    ],
+  },
+  {
+    key: 'ibu',
+    title: 'Data Ibu Kandung',
+    emoji: '👩',
+    fields: [
+      { key: 'nama_ibu', label: 'Nama lengkap', type: 'text' },
+      { key: 'ibu_nik', label: 'NIK', type: 'text' },
+      { key: 'ibu_tahun_lahir', label: 'Tahun lahir', type: 'text' },
+      { key: 'pendidikan_ibu', label: 'Pendidikan terakhir', type: 'select', options: PENDIDIKAN_OPTIONS },
+      { key: 'pekerjaan_ibu', label: 'Jenis pekerjaan', type: 'text' },
+      { key: 'penghasilan_ibu', label: 'Penghasilan per bulan', type: 'select', options: PENGHASILAN_OPTIONS },
+      { key: 'ibu_status_hidup', label: 'Status', type: 'select', options: STATUS_ORANGTUA_OPTIONS },
+      { key: 'ibu_hp', label: 'No. HP (aktif WhatsApp)', type: 'text' },
+      { key: 'ibu_email', label: 'Email', type: 'text' },
+    ],
+  },
+  {
+    key: 'wali',
+    title: 'Data Wali (opsional)',
+    emoji: '🧑',
+    fields: [
+      { key: 'nama_wali', label: 'Nama wali', type: 'text' },
+      { key: 'hubungan_wali', label: 'Hubungan dengan siswa', type: 'text' },
+      { key: 'pekerjaan_wali', label: 'Pekerjaan', type: 'text' },
+    ],
+  },
+  {
+    key: 'periodik',
+    title: 'Data Periodik Siswa',
+    emoji: '📏',
+    fields: [
+      { key: 'tinggi_badan', label: 'Tinggi badan (cm)', type: 'number' },
+      { key: 'berat_badan', label: 'Berat badan (kg)', type: 'number' },
+      { key: 'jarak_km', label: 'Jarak tempuh ke sekolah (km)', type: 'number' },
+      { key: 'waktu_tempuh', label: 'Waktu tempuh (mis. 15 menit)', type: 'text' },
+      { key: 'saudara_kandung', label: 'Jumlah saudara kandung', type: 'number' },
+    ],
+  },
+];

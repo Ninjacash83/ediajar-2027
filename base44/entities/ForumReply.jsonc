@@ -1,0 +1,47 @@
+{
+  "name": "ForumReply",
+  "type": "object",
+  "properties": {
+    "post_id": {
+      "type": "string",
+      "description": "ID post forum"
+    },
+    "konten": {
+      "type": "string",
+      "description": "Isi balasan"
+    },
+    "penulis_id": {
+      "type": "string",
+      "description": "ID penulis (siswa/guru) - optional untuk balasan publik"
+    },
+    "penulis_nama": {
+      "type": "string",
+      "description": "Nama penulis"
+    },
+    "penulis_tipe": {
+      "type": "string",
+      "enum": [
+        "Siswa",
+        "Guru",
+        "Orang Tua",
+        "Alumni",
+        "Umum"
+      ],
+      "default": "Siswa"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file lampiran"
+    },
+    "is_answer": {
+      "type": "boolean",
+      "default": false,
+      "description": "Ditandai sebagai jawaban terbaik"
+    }
+  },
+  "required": [
+    "post_id",
+    "konten",
+    "penulis_nama"
+  ]
+}

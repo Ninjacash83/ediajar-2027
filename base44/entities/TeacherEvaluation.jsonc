@@ -1,0 +1,76 @@
+{
+  "name": "TeacherEvaluation",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string"
+    },
+    "evaluator_id": {
+      "type": "string"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "tanggal_evaluasi": {
+      "type": "string",
+      "format": "date"
+    },
+    "pencapaian_target_kurikulum": {
+      "type": "number"
+    },
+    "kualitas_rencana_pembelajaran": {
+      "type": "number"
+    },
+    "pelaksanaan_pembelajaran": {
+      "type": "number"
+    },
+    "hasil_belajar_siswa": {
+      "type": "number"
+    },
+    "pengembangan_diri": {
+      "type": "number"
+    },
+    "kontribusi_sekolah": {
+      "type": "number"
+    },
+    "kerjasama_tim": {
+      "type": "number"
+    },
+    "komunikasi_ortu": {
+      "type": "number"
+    },
+    "kekuatan": {
+      "type": "string"
+    },
+    "kelemahan": {
+      "type": "string"
+    },
+    "program_tindak_lanjut": {
+      "type": "string"
+    },
+    "kesimpulan": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Final"
+      ],
+      "default": "Draft"
+    }
+  },
+  "required": [
+    "guru_id",
+    "semester",
+    "tahun_ajaran",
+    "tanggal_evaluasi"
+  ]
+}

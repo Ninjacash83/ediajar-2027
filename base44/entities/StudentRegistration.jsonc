@@ -1,0 +1,120 @@
+{
+  "name": "StudentRegistration",
+  "type": "object",
+  "properties": {
+    "nomor_pendaftaran": {
+      "type": "string",
+      "description": "Nomor pendaftaran unik"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran pendaftaran"
+    },
+    "nama_lengkap": {
+      "type": "string",
+      "description": "Nama lengkap calon siswa"
+    },
+    "nik": {
+      "type": "string",
+      "description": "NIK (Nomor Induk Kependudukan)"
+    },
+    "nisn": {
+      "type": "string",
+      "description": "NISN calon siswa"
+    },
+    "jenis_kelamin": {
+      "type": "string",
+      "enum": [
+        "Laki-laki",
+        "Perempuan"
+      ]
+    },
+    "tempat_lahir": {
+      "type": "string"
+    },
+    "tanggal_lahir": {
+      "type": "string",
+      "format": "date"
+    },
+    "agama": {
+      "type": "string",
+      "enum": [
+        "Islam",
+        "Kristen",
+        "Katolik",
+        "Hindu",
+        "Buddha",
+        "Konghucu"
+      ]
+    },
+    "alamat": {
+      "type": "string"
+    },
+    "no_hp_siswa": {
+      "type": "string",
+      "description": "Nomor HP siswa"
+    },
+    "asal_sekolah": {
+      "type": "string",
+      "description": "Sekolah asal (SD/MI)"
+    },
+    "tahun_lulus": {
+      "type": "string",
+      "description": "Tahun lulus dari SD/MI"
+    },
+    "nama_ayah": {
+      "type": "string"
+    },
+    "pekerjaan_ayah": {
+      "type": "string",
+      "description": "Pekerjaan ayah"
+    },
+    "nama_ibu": {
+      "type": "string"
+    },
+    "pekerjaan_ibu": {
+      "type": "string",
+      "description": "Pekerjaan ibu"
+    },
+    "no_hp_ortu": {
+      "type": "string",
+      "description": "Nomor HP orang tua"
+    },
+    "email_ortu": {
+      "type": "string",
+      "description": "Email orang tua untuk konfirmasi"
+    },
+    "paket": {
+      "type": "string",
+      "enum": [
+        "Paket A",
+        "Paket B",
+        "Paket C"
+      ],
+      "description": "Paket yang dipilih (khusus PKBM)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Diterima",
+        "Ditolak"
+      ],
+      "default": "Pending"
+    },
+    "tanggal_daftar": {
+      "type": "string",
+      "format": "date"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan dari admin"
+    }
+  },
+  "required": [
+    "nama_lengkap",
+    "jenis_kelamin",
+    "tanggal_daftar",
+    "no_hp_ortu"
+  ]
+}

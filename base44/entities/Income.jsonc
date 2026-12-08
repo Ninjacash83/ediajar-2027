@@ -1,0 +1,41 @@
+{
+  "name": "Income",
+  "type": "object",
+  "properties": {
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal penerimaan"
+    },
+    "sumber": {
+      "type": "string",
+      "enum": [
+        "SPP",
+        "Dana BOS",
+        "Dana APBD",
+        "Donasi",
+        "Sumbangan Orang Tua",
+        "Kegiatan Sekolah",
+        "Lainnya"
+      ],
+      "default": "SPP"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan pendapatan"
+    },
+    "jumlah": {
+      "type": "number",
+      "description": "Jumlah pendapatan"
+    },
+    "nomor_referensi": {
+      "type": "string",
+      "description": "Nomor referensi/kwitansi"
+    }
+  },
+  "required": [
+    "tanggal",
+    "sumber",
+    "jumlah"
+  ]
+}

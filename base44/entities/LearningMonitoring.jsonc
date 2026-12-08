@@ -1,0 +1,71 @@
+{
+  "name": "LearningMonitoring",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string"
+    },
+    "kelas_id": {
+      "type": "string"
+    },
+    "mata_pelajaran": {
+      "type": "string"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "kesesuaian_rpp": {
+      "type": "number",
+      "description": "1-4"
+    },
+    "kehadiran_siswa_persen": {
+      "type": "number"
+    },
+    "ketuntasan_materi": {
+      "type": "number"
+    },
+    "keaktifan_siswa": {
+      "type": "number"
+    },
+    "penggunaan_metode": {
+      "type": "number"
+    },
+    "penggunaan_media": {
+      "type": "number"
+    },
+    "penilaian_harian": {
+      "type": "number"
+    },
+    "tindak_lanjut": {
+      "type": "number"
+    },
+    "kendala": {
+      "type": "string"
+    },
+    "solusi": {
+      "type": "string"
+    },
+    "catatan_monitor": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "guru_id",
+    "kelas_id",
+    "mata_pelajaran",
+    "tanggal",
+    "semester",
+    "tahun_ajaran"
+  ]
+}

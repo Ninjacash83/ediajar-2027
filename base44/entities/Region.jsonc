@@ -1,0 +1,29 @@
+{
+  "name": "Region",
+  "type": "object",
+  "properties": {
+    "nama_wilayah": {
+      "type": "string",
+      "description": "Nama wilayah/desa tempat kelompok belajar PKBM dilaksanakan"
+    },
+    "alamat": {
+      "type": "string",
+      "description": "Alamat lengkap wilayah"
+    },
+    "koordinator_id": {
+      "type": "string",
+      "description": "ID guru yang menjadi koordinator wilayah"
+    },
+    "koordinator": {
+      "type": "string",
+      "description": "Nama koordinator wilayah (disinkron dari data guru)"
+    },
+    "kontak": {
+      "type": "string",
+      "description": "Nomor kontak koordinator wilayah (disinkron dari nomor HP guru)"
+    }
+  },
+  "required": [
+    "nama_wilayah"
+  ]
+}

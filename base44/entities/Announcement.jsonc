@@ -1,0 +1,83 @@
+{
+  "name": "Announcement",
+  "type": "object",
+  "properties": {
+    "judul": {
+      "type": "string",
+      "description": "Judul pengumuman"
+    },
+    "konten": {
+      "type": "string",
+      "description": "Isi pengumuman"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Akademik",
+        "Kesiswaan",
+        "Ekstrakurikuler",
+        "Ujian",
+        "Libur",
+        "Acara",
+        "Umum",
+        "Penting"
+      ],
+      "default": "Umum"
+    },
+    "prioritas": {
+      "type": "string",
+      "enum": [
+        "Rendah",
+        "Sedang",
+        "Tinggi",
+        "Mendesak"
+      ],
+      "default": "Sedang"
+    },
+    "target_audiens": {
+      "type": "string",
+      "enum": [
+        "Semua",
+        "Siswa",
+        "Guru",
+        "Orang Tua",
+        "Kelas Tertentu"
+      ],
+      "default": "Semua"
+    },
+    "target_kelas_id": {
+      "type": "string",
+      "description": "ID kelas target (hanya digunakan jika target_audiens = Kelas Tertentu)"
+    },
+    "tanggal_publikasi": {
+      "type": "string",
+      "format": "date"
+    },
+    "tanggal_berakhir": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Aktif",
+        "Kedaluwarsa"
+      ],
+      "default": "Draft"
+    },
+    "lampiran_url": {
+      "type": "string",
+      "description": "URL file lampiran"
+    },
+    "penulis": {
+      "type": "string",
+      "description": "Nama penulis pengumuman"
+    }
+  },
+  "required": [
+    "judul",
+    "konten",
+    "tanggal_publikasi"
+  ]
+}

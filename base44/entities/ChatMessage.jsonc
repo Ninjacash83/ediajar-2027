@@ -1,0 +1,60 @@
+{
+  "name": "ChatMessage",
+  "type": "object",
+  "properties": {
+    "room_id": {
+      "type": "string",
+      "description": "ID ruang chat (bisa berupa kelas_id, mapel_id, atau 'global')"
+    },
+    "room_type": {
+      "type": "string",
+      "enum": [
+        "Kelas",
+        "Guru",
+        "Umum",
+        "DM"
+      ],
+      "description": "Tipe ruang chat"
+    },
+    "sender_type": {
+      "type": "string",
+      "enum": [
+        "Guru",
+        "Siswa"
+      ],
+      "description": "Pengirim pesan"
+    },
+    "sender_id": {
+      "type": "string",
+      "description": "ID pengirim (siswa_id atau guru_id)"
+    },
+    "sender_name": {
+      "type": "string",
+      "description": "Nama pengirim"
+    },
+    "message": {
+      "type": "string",
+      "description": "Isi pesan"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL lampiran file (opsional)"
+    },
+    "file_name": {
+      "type": "string",
+      "description": "Nama file lampiran"
+    },
+    "read_by": {
+      "type": "string",
+      "description": "JSON array berisi ID pengguna yang sudah membaca pesan ini"
+    }
+  },
+  "required": [
+    "room_id",
+    "room_type",
+    "sender_type",
+    "sender_id",
+    "sender_name",
+    "message"
+  ]
+}

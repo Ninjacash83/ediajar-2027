@@ -1,0 +1,81 @@
+{
+  "name": "LearningMaterial",
+  "type": "object",
+  "properties": {
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "judul": {
+      "type": "string",
+      "description": "Judul materi"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi materi"
+    },
+    "konten": {
+      "type": "string",
+      "description": "Isi materi pembelajaran"
+    },
+    "tipe_materi": {
+      "type": "string",
+      "enum": [
+        "Teks",
+        "Video",
+        "Dokumen",
+        "Link",
+        "Mixed"
+      ],
+      "default": "Teks"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file materi"
+    },
+    "video_url": {
+      "type": "string",
+      "description": "URL video pembelajaran"
+    },
+    "durasi_menit": {
+      "type": "number",
+      "description": "Estimasi durasi belajar dalam menit"
+    },
+    "level_kesulitan": {
+      "type": "string",
+      "enum": [
+        "Mudah",
+        "Sedang",
+        "Sulit"
+      ],
+      "default": "Sedang"
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan materi dalam topik",
+      "default": 0
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Aktif",
+        "Arsip"
+      ],
+      "default": "Draft"
+    },
+    "tanggal_publikasi": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "mata_pelajaran_id",
+    "kelas_id",
+    "judul"
+  ]
+}

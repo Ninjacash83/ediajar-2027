@@ -1,0 +1,61 @@
+{
+  "name": "KahootQuestion",
+  "type": "object",
+  "properties": {
+    "quiz_id": {
+      "type": "string",
+      "description": "ID kuis"
+    },
+    "question_text": {
+      "type": "string",
+      "description": "Teks pertanyaan"
+    },
+    "question_image_url": {
+      "type": "string",
+      "description": "URL gambar pertanyaan (opsional)"
+    },
+    "option_a": {
+      "type": "string",
+      "description": "Opsi jawaban A"
+    },
+    "option_b": {
+      "type": "string",
+      "description": "Opsi jawaban B"
+    },
+    "option_c": {
+      "type": "string",
+      "description": "Opsi jawaban C"
+    },
+    "option_d": {
+      "type": "string",
+      "description": "Opsi jawaban D"
+    },
+    "correct_answer": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "Jawaban benar"
+    },
+    "points": {
+      "type": "number",
+      "description": "Poin untuk jawaban benar",
+      "default": 100
+    },
+    "order": {
+      "type": "number",
+      "description": "Urutan pertanyaan"
+    }
+  },
+  "required": [
+    "quiz_id",
+    "question_text",
+    "option_a",
+    "option_b",
+    "correct_answer",
+    "order"
+  ]
+}

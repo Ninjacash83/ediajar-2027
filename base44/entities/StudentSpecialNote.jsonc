@@ -1,0 +1,45 @@
+{
+  "name": "StudentSpecialNote",
+  "type": "object",
+  "properties": {
+    "student_id": {
+      "type": "string",
+      "description": "ID siswa target catatan"
+    },
+    "note_content": {
+      "type": "string",
+      "description": "Isi catatan khusus yang akan ditampilkan sebagai teks berjalan"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Status aktif catatan"
+    },
+    "start_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal mulai tampil (opsional)"
+    },
+    "end_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal berakhir tampil (opsional)"
+    },
+    "color": {
+      "type": "string",
+      "enum": [
+        "yellow",
+        "red",
+        "blue",
+        "green",
+        "purple"
+      ],
+      "default": "yellow",
+      "description": "Warna tema catatan"
+    }
+  },
+  "required": [
+    "student_id",
+    "note_content"
+  ]
+}

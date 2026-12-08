@@ -1,0 +1,44 @@
+{
+  "name": "SchoolOrganizationPosition",
+  "type": "object",
+  "properties": {
+    "posisi": {
+      "type": "string",
+      "description": "Nama posisi/jabatan"
+    },
+    "level": {
+      "type": "number",
+      "description": "Level hierarki (1=Kepala Sekolah, 2=Wakil, dst)",
+      "default": 1
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Kepala Sekolah",
+        "Wakil Kepala Sekolah",
+        "Unit Pendukung",
+        "Guru"
+      ],
+      "default": "Guru"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru yang memegang posisi ini"
+    },
+    "warna": {
+      "type": "string",
+      "description": "Warna untuk kartu",
+      "default": "blue"
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan tampilan dalam kategori yang sama",
+      "default": 0
+    }
+  },
+  "required": [
+    "posisi",
+    "level",
+    "kategori"
+  ]
+}

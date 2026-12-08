@@ -1,0 +1,64 @@
+{
+  "name": "Alumni",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama lengkap alumni"
+    },
+    "nis": {
+      "type": "string",
+      "description": "Nomor Induk Siswa"
+    },
+    "jenis_kelamin": {
+      "type": "string",
+      "enum": [
+        "L",
+        "P"
+      ]
+    },
+    "tahun_lulus": {
+      "type": "string",
+      "description": "Tahun kelulusan"
+    },
+    "kelas_terakhir": {
+      "type": "string",
+      "description": "Kelas terakhir saat lulus"
+    },
+    "tempat_lahir": {
+      "type": "string"
+    },
+    "tanggal_lahir": {
+      "type": "string",
+      "format": "date"
+    },
+    "alamat": {
+      "type": "string"
+    },
+    "no_telepon": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "pekerjaan": {
+      "type": "string"
+    },
+    "instansi": {
+      "type": "string",
+      "description": "Nama sekolah/kampus/perusahaan"
+    },
+    "prestasi": {
+      "type": "string"
+    },
+    "foto_url": {
+      "type": "string"
+    },
+    "keterangan": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "nama"
+  ]
+}

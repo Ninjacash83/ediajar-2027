@@ -1,0 +1,65 @@
+{
+  "name": "JournalAttendance",
+  "type": "object",
+  "properties": {
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kehadiran"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "mapel_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ],
+      "default": "Ganjil"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran, contoh: 2025/2026"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "nama_siswa": {
+      "type": "string",
+      "description": "Nama siswa (cache)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Hadir",
+        "Izin",
+        "Sakit",
+        "Alpa"
+      ],
+      "default": "Hadir",
+      "description": "Status kehadiran siswa"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru yang menginput kehadiran"
+    }
+  },
+  "required": [
+    "tanggal",
+    "kelas_id",
+    "mapel_id",
+    "siswa_id",
+    "status"
+  ]
+}

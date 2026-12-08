@@ -1,0 +1,70 @@
+{
+  "name": "StudentBehavior",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru penilai"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal penilaian"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "aspek_sikap": {
+      "type": "string",
+      "enum": [
+        "Kejujuran",
+        "Disiplin",
+        "Tanggung Jawab",
+        "Gotong Royong",
+        "Toleransi",
+        "Percaya Diri",
+        "Sopan Santun",
+        "Peduli Lingkungan"
+      ]
+    },
+    "nilai": {
+      "type": "string",
+      "enum": [
+        "Sangat Baik",
+        "Baik",
+        "Cukup",
+        "Kurang"
+      ]
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Catatan/observasi perilaku siswa"
+    },
+    "tindak_lanjut": {
+      "type": "string",
+      "description": "Rekomendasi tindak lanjut"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "kelas_id",
+    "tanggal",
+    "aspek_sikap",
+    "nilai"
+  ]
+}

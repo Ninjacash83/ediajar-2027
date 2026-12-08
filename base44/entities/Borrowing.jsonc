@@ -1,0 +1,49 @@
+{
+  "name": "Borrowing",
+  "type": "object",
+  "properties": {
+    "anggota_id": {
+      "type": "string",
+      "description": "ID anggota perpustakaan"
+    },
+    "buku_id": {
+      "type": "string",
+      "description": "ID buku"
+    },
+    "tanggal_pinjam": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal peminjaman"
+    },
+    "tanggal_harus_kembali": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal harus kembali"
+    },
+    "tanggal_kembali": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pengembalian aktual"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Dipinjam",
+        "Dikembalikan",
+        "Terlambat"
+      ],
+      "default": "Dipinjam"
+    },
+    "denda": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah denda keterlambatan"
+    }
+  },
+  "required": [
+    "anggota_id",
+    "buku_id",
+    "tanggal_pinjam",
+    "tanggal_harus_kembali"
+  ]
+}

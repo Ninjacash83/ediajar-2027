@@ -1,0 +1,116 @@
+{
+  "name": "RPP",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pembuat RPP"
+    },
+    "judul": {
+      "type": "string",
+      "description": "Judul RPP/Modul Ajar"
+    },
+    "jenjang_pendidikan": {
+      "type": "string",
+      "enum": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "description": "Jenjang pendidikan"
+    },
+    "fase": {
+      "type": "string",
+      "enum": [
+        "Fase A",
+        "Fase B",
+        "Fase C",
+        "Fase D",
+        "Fase E",
+        "Fase F"
+      ],
+      "description": "Fase kurikulum merdeka"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "mata_pelajaran_nama": {
+      "type": "string",
+      "description": "Nama mata pelajaran"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "kelas_nama": {
+      "type": "string",
+      "description": "Nama kelas"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ],
+      "description": "Semester"
+    },
+    "topik_materi": {
+      "type": "string",
+      "description": "Topik/Materi pembelajaran"
+    },
+    "alokasi_waktu": {
+      "type": "string",
+      "description": "Alokasi waktu (contoh: 2 x 40 menit)"
+    },
+    "model_pembelajaran": {
+      "type": "string",
+      "description": "Model pembelajaran (PBL, PJBL, Discovery Learning, dll)"
+    },
+    "deep_learning_mode": {
+      "type": "boolean",
+      "default": false,
+      "description": "Menggunakan pendekatan deep learning"
+    },
+    "capaian_pembelajaran": {
+      "type": "string",
+      "description": "Capaian pembelajaran"
+    },
+    "elemen_pembelajaran": {
+      "type": "string",
+      "description": "Elemen pembelajaran"
+    },
+    "tujuan_pembelajaran": {
+      "type": "string",
+      "description": "Tujuan pembelajaran"
+    },
+    "profil_pelajar_pancasila": {
+      "type": "string",
+      "description": "Dimensi profil pelajar Pancasila yang dikembangkan"
+    },
+    "diferensiasi": {
+      "type": "string",
+      "description": "Diferensiasi pembelajaran (konten, proses, produk)"
+    },
+    "asesmen": {
+      "type": "string",
+      "description": "Asesmen (diagnostik, formatif, sumatif)"
+    },
+    "konten_lengkap": {
+      "type": "string",
+      "description": "Konten lengkap RPP dalam format JSON string"
+    },
+    "generated_by_ai": {
+      "type": "boolean",
+      "default": false,
+      "description": "Dibuat dengan AI atau manual"
+    }
+  },
+  "required": [
+    "judul",
+    "jenjang_pendidikan",
+    "mata_pelajaran_nama",
+    "kelas_nama"
+  ]
+}

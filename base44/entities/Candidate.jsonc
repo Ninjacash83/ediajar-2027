@@ -1,0 +1,44 @@
+{
+  "name": "Candidate",
+  "type": "object",
+  "properties": {
+    "election_id": {
+      "type": "string",
+      "description": "ID pemilihan"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "nomor_urut": {
+      "type": "number",
+      "description": "Nomor urut kandidat"
+    },
+    "nama": {
+      "type": "string",
+      "description": "Nama kandidat"
+    },
+    "foto_url": {
+      "type": "string",
+      "description": "URL foto kandidat"
+    },
+    "visi": {
+      "type": "string",
+      "description": "Visi kandidat"
+    },
+    "misi": {
+      "type": "string",
+      "description": "Misi kandidat"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas kandidat"
+    }
+  },
+  "required": [
+    "election_id",
+    "siswa_id",
+    "nomor_urut",
+    "nama"
+  ]
+}

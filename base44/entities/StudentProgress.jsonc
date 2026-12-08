@@ -1,0 +1,58 @@
+{
+  "name": "StudentProgress",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "materi_id": {
+      "type": "string",
+      "description": "ID materi yang dipelajari"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Belum Mulai",
+        "Sedang Belajar",
+        "Selesai"
+      ],
+      "default": "Belum Mulai"
+    },
+    "persentase_selesai": {
+      "type": "number",
+      "default": 0,
+      "description": "Persentase penyelesaian (0-100)"
+    },
+    "waktu_belajar_menit": {
+      "type": "number",
+      "default": 0,
+      "description": "Total waktu belajar dalam menit"
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "format": "date"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date"
+    },
+    "quiz_score": {
+      "type": "number",
+      "description": "Nilai kuis terkait materi"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan siswa"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "mata_pelajaran_id",
+    "materi_id"
+  ]
+}

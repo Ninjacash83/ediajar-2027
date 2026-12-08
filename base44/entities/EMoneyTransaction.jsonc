@@ -1,0 +1,57 @@
+{
+  "name": "EMoneyTransaction",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "nomor_kartu": {
+      "type": "string",
+      "description": "Nomor kartu"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "jam": {
+      "type": "string",
+      "description": "Jam transaksi (HH:MM)"
+    },
+    "jenis_transaksi": {
+      "type": "string",
+      "enum": [
+        "Top Up",
+        "Pembelian",
+        "Refund"
+      ]
+    },
+    "nominal": {
+      "type": "number",
+      "description": "Nominal transaksi"
+    },
+    "saldo_sebelum": {
+      "type": "number",
+      "description": "Saldo sebelum transaksi"
+    },
+    "saldo_sesudah": {
+      "type": "number",
+      "description": "Saldo sesudah transaksi"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan transaksi"
+    },
+    "operator": {
+      "type": "string",
+      "description": "Nama operator"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "nomor_kartu",
+    "tanggal",
+    "jenis_transaksi",
+    "nominal"
+  ]
+}

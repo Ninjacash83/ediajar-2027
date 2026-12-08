@@ -1,0 +1,188 @@
+{
+  "name": "SchoolProfile",
+  "type": "object",
+  "properties": {
+    "nama_sekolah": {
+      "type": "string",
+      "description": "Nama lengkap sekolah/PKBM"
+    },
+    "npsn": {
+      "type": "string",
+      "description": "Nomor Pokok Sekolah Nasional"
+    },
+    "nss": {
+      "type": "string",
+      "description": "Nomor Statistik Sekolah"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Email sekolah"
+    },
+    "logo_url": {
+      "type": "string",
+      "description": "URL logo utama sekolah (kiri)"
+    },
+    "logo_kanan_url": {
+      "type": "string",
+      "description": "URL logo kanan sekolah (opsional)"
+    },
+    "logo_utama": {
+      "type": "string",
+      "enum": [
+        "kiri",
+        "kanan"
+      ],
+      "default": "kiri",
+      "description": "Pilihan logo yang dijadikan logo utama"
+    },
+    "pemerintah": {
+      "type": "string",
+      "description": "Nama pemerintah (contoh: PEMERINTAH KABUPATEN KENDAL)"
+    },
+    "naungan": {
+      "type": "string",
+      "description": "Naungan sekolah"
+    },
+    "jenis_sekolah": {
+      "type": "string",
+      "enum": [
+        "Umum",
+        "Madrasah",
+        "PKBM"
+      ],
+      "default": "Umum",
+      "description": "Jenis sekolah: Umum, Madrasah, atau PKBM"
+    },
+    "jenjang": {
+      "type": "string",
+      "enum": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK",
+        "MI",
+        "MTs",
+        "MA",
+        "Paket A",
+        "Paket B",
+        "Paket C"
+      ],
+      "default": "SMP"
+    },
+    "paket_aktif": {
+      "type": "string",
+      "description": "JSON array paket yang aktif untuk PKBM (contoh: [\"Paket A\",\"Paket B\",\"Paket C\"])"
+    },
+    "enable_wilayah": {
+      "type": "boolean",
+      "default": false,
+      "description": "Aktifkan fitur wilayah/desa untuk PKBM"
+    },
+    "gunakan_jurusan": {
+      "type": "boolean",
+      "default": false,
+      "description": "Aktifkan fitur jurusan"
+    },
+    "bop_usia_min": {
+      "type": "number",
+      "description": "Usia minimum (tahun) untuk kategori BOP \u2014 khusus PKBM"
+    },
+    "bop_usia_max": {
+      "type": "number",
+      "description": "Usia maksimum (tahun) untuk kategori BOP \u2014 khusus PKBM"
+    },
+    "bop_besaran_paket_a": {
+      "type": "number",
+      "description": "Besaran dana BOP per siswa untuk Paket A (khusus PKBM)"
+    },
+    "bop_besaran_paket_b": {
+      "type": "number",
+      "description": "Besaran dana BOP per siswa untuk Paket B (khusus PKBM)"
+    },
+    "bop_besaran_paket_c": {
+      "type": "number",
+      "description": "Besaran dana BOP per siswa untuk Paket C (khusus PKBM)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Negeri",
+        "Swasta"
+      ],
+      "default": "Swasta"
+    },
+    "akreditasi": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "Belum Terakreditasi"
+      ]
+    },
+    "jalan": {
+      "type": "string"
+    },
+    "rt_rw": {
+      "type": "string"
+    },
+    "kode_pos": {
+      "type": "string"
+    },
+    "kelurahan": {
+      "type": "string"
+    },
+    "kecamatan": {
+      "type": "string"
+    },
+    "kabupaten": {
+      "type": "string"
+    },
+    "provinsi": {
+      "type": "string"
+    },
+    "kepala_sekolah": {
+      "type": "string",
+      "description": "Nama kepala sekolah/PKBM"
+    },
+    "nip_type_kepala_sekolah": {
+      "type": "string",
+      "enum": [
+        "NIP",
+        "NUPTK"
+      ],
+      "default": "NIP",
+      "description": "Jenis nomor identitas kepala sekolah: NIP atau NUPTK"
+    },
+    "nip_kepala_sekolah": {
+      "type": "string",
+      "description": "Nomor NIP/NUPTK Kepala Sekolah/PKBM (sesuai pilihan nip_type_kepala_sekolah)"
+    },
+    "kontak": {
+      "type": "string"
+    },
+    "tahun_ajaran": {
+      "type": "string",
+      "description": "Tahun ajaran aktif"
+    },
+    "tte_mode": {
+      "type": "string",
+      "enum": [
+        "none",
+        "barcode",
+        "manual"
+      ],
+      "default": "none",
+      "description": "Mode TTE: none=tanda tangan biasa, barcode=QR barcode dengan logo, manual=upload gambar tanda tangan"
+    },
+    "ttd_manual_url": {
+      "type": "string",
+      "description": "URL gambar tanda tangan manual kepala sekolah"
+    }
+  },
+  "required": [
+    "nama_sekolah",
+    "npsn"
+  ]
+}

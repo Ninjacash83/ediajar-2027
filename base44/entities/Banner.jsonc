@@ -1,0 +1,31 @@
+{
+  "name": "Banner",
+  "type": "object",
+  "properties": {
+    "judul": {
+      "type": "string",
+      "description": "Judul atau nama banner"
+    },
+    "gambar_url": {
+      "type": "string",
+      "description": "URL gambar background"
+    },
+    "template_id": {
+      "type": "string",
+      "description": "ID template desain"
+    },
+    "text_elements_json": {
+      "type": "string",
+      "description": "JSON string of text elements array"
+    },
+    "aktif": {
+      "type": "boolean",
+      "description": "Apakah banner ini aktif",
+      "default": false
+    }
+  },
+  "required": [
+    "judul",
+    "template_id"
+  ]
+}

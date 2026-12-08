@@ -1,0 +1,61 @@
+{
+  "name": "CantinProduct",
+  "type": "object",
+  "properties": {
+    "kode_produk": {
+      "type": "string",
+      "description": "Kode produk"
+    },
+    "nama_produk": {
+      "type": "string",
+      "description": "Nama menu / produk kantin"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Makanan Berat",
+        "Makanan Ringan",
+        "Minuman",
+        "Snack",
+        "Lainnya"
+      ],
+      "default": "Makanan Berat",
+      "description": "Kategori produk"
+    },
+    "harga_beli": {
+      "type": "number",
+      "description": "Harga beli / modal (Rp)"
+    },
+    "harga_jual": {
+      "type": "number",
+      "description": "Harga jual (Rp)"
+    },
+    "stok": {
+      "type": "number",
+      "default": 0,
+      "description": "Stok tersedia"
+    },
+    "stok_minimum": {
+      "type": "number",
+      "default": 5,
+      "description": "Batas stok minimum"
+    },
+    "satuan": {
+      "type": "string",
+      "default": "Porsi",
+      "description": "Satuan (Porsi, Pcs, Gelas, dll)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Aktif",
+        "Tidak Aktif"
+      ],
+      "default": "Aktif"
+    }
+  },
+  "required": [
+    "nama_produk",
+    "harga_jual"
+  ]
+}

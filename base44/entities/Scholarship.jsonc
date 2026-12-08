@@ -1,0 +1,74 @@
+{
+  "name": "Scholarship",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa penerima beasiswa"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa"
+    },
+    "kelas": {
+      "type": "string",
+      "description": "Kelas siswa"
+    },
+    "nama_beasiswa": {
+      "type": "string",
+      "description": "Nama program beasiswa"
+    },
+    "penyelenggara": {
+      "type": "string",
+      "description": "Pihak penyelenggara beasiswa"
+    },
+    "jenis": {
+      "type": "string",
+      "enum": [
+        "Prestasi",
+        "Tidak Mampu",
+        "KIP",
+        "Lainnya"
+      ],
+      "description": "Jenis beasiswa"
+    },
+    "nominal": {
+      "type": "number",
+      "description": "Nominal beasiswa per periode"
+    },
+    "tahun": {
+      "type": "string",
+      "description": "Tahun ajaran beasiswa (contoh: 2025/2026)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Diterima",
+        "Diusulkan",
+        "Ditolak"
+      ],
+      "default": "Diusulkan",
+      "description": "Status penerimaan beasiswa"
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal mulai beasiswa"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal selesai beasiswa"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "siswa_nama",
+    "nama_beasiswa",
+    "jenis"
+  ]
+}

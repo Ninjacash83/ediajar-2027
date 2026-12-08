@@ -1,0 +1,56 @@
+{
+  "name": "StudentDuty",
+  "type": "object",
+  "properties": {
+    "hari": {
+      "type": "string",
+      "enum": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ],
+      "description": "Hari piket"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa yang bertugas"
+    },
+    "area_piket": {
+      "type": "string",
+      "enum": [
+        "Kelas",
+        "Halaman",
+        "Toilet",
+        "Perpustakaan",
+        "Kantin",
+        "Musholla",
+        "Lapangan"
+      ],
+      "default": "Kelas"
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai piket (HH:MM)",
+      "default": "06:30"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai piket (HH:MM)",
+      "default": "07:00"
+    }
+  },
+  "required": [
+    "hari",
+    "kelas_id",
+    "siswa_id",
+    "area_piket"
+  ]
+}

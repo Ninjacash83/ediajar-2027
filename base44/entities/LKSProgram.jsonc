@@ -1,0 +1,97 @@
+{
+  "name": "LKSProgram",
+  "type": "object",
+  "properties": {
+    "nama": {
+      "type": "string",
+      "description": "Nama program LKS, mis. LKS Ramadan 1447 H"
+    },
+    "tipe": {
+      "type": "string",
+      "enum": [
+        "Ramadan",
+        "Reguler 11 Bulan",
+        "Tahunan"
+      ],
+      "default": "Reguler 11 Bulan",
+      "enumColors": [
+        "purple",
+        "emerald",
+        "blue"
+      ]
+    },
+    "deskripsi": {
+      "type": "string"
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "agama": {
+      "type": "string",
+      "default": "Semua",
+      "description": "Semua = lintas keyakinan; Islam = khusus LKS Ramadan"
+    },
+    "bulan_hijriah": {
+      "type": "string",
+      "description": "Mis. Ramadan, Syawal"
+    },
+    "tema": {
+      "type": "string",
+      "description": "Tema pembiasaan periode ini"
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "format": "date"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date"
+    },
+    "target_mingguan": {
+      "type": "number",
+      "default": 5,
+      "description": "Target aktivitas terverifikasi per minggu pada program ini"
+    },
+    "kegiatan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "kode": {
+            "type": "string"
+          },
+          "nama": {
+            "type": "string"
+          },
+          "habit_kode": {
+            "type": "string"
+          },
+          "deskripsi": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Daftar kegiatan LKS yang terhubung ke 7 KAIH"
+    },
+    "urutan": {
+      "type": "number",
+      "default": 1
+    },
+    "aktif": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "nama",
+    "tipe"
+  ]
+}

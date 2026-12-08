@@ -1,0 +1,39 @@
+{
+  "name": "IncomingMail",
+  "type": "object",
+  "properties": {
+    "nomor_surat": {
+      "type": "string"
+    },
+    "tanggal_surat": {
+      "type": "string",
+      "format": "date"
+    },
+    "tanggal_terima": {
+      "type": "string",
+      "format": "date"
+    },
+    "pengirim": {
+      "type": "string"
+    },
+    "perihal": {
+      "type": "string"
+    },
+    "keterangan": {
+      "type": "string"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Daftar URL file lampiran"
+    }
+  },
+  "required": [
+    "nomor_surat",
+    "tanggal_surat",
+    "pengirim",
+    "perihal"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "name": "StudentAchievement",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "jenis_prestasi": {
+      "type": "string",
+      "enum": [
+        "Akademik",
+        "Non-Akademik",
+        "Olahraga",
+        "Seni",
+        "Keagamaan",
+        "Perilaku Positif",
+        "Lainnya"
+      ],
+      "default": "Akademik",
+      "description": "Jenis prestasi"
+    },
+    "nama_prestasi": {
+      "type": "string",
+      "description": "Nama prestasi/lomba"
+    },
+    "tingkat": {
+      "type": "string",
+      "enum": [
+        "Sekolah",
+        "Kecamatan",
+        "Kabupaten/Kota",
+        "Provinsi",
+        "Nasional",
+        "Internasional"
+      ],
+      "default": "Sekolah",
+      "description": "Tingkat lomba"
+    },
+    "peringkat": {
+      "type": "string",
+      "description": "Peringkat yang diraih"
+    },
+    "poin_prestasi": {
+      "type": "number",
+      "default": 0,
+      "description": "Poin prestasi yang diberikan kepada siswa"
+    },
+    "sumber_poin": {
+      "type": "string",
+      "enum": [
+        "Manual",
+        "Dari Nilai Rapor",
+        "Dari Lomba",
+        "Perilaku Positif"
+      ],
+      "default": "Manual",
+      "description": "Sumber pemberian poin prestasi"
+    },
+    "penyelenggara": {
+      "type": "string",
+      "description": "Penyelenggara lomba"
+    },
+    "tanggal_lomba": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pelaksanaan lomba"
+    },
+    "tempat": {
+      "type": "string",
+      "description": "Tempat pelaksanaan lomba"
+    },
+    "pembimbing": {
+      "type": "string",
+      "description": "Nama pembimbing"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "nama_prestasi",
+    "jenis_prestasi",
+    "tingkat"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "name": "TeacherHonorarium",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru"
+    },
+    "bulan": {
+      "type": "string",
+      "description": "Bulan honor (MM)"
+    },
+    "tahun": {
+      "type": "string",
+      "description": "Tahun honor (YYYY)"
+    },
+    "jam_mengajar": {
+      "type": "number",
+      "description": "Jumlah jam mengajar sesuai jadwal (dari kehadiran)",
+      "default": 0
+    },
+    "jam_kehadiran": {
+      "type": "number",
+      "description": "Jumlah jam kehadiran tanpa jadwal",
+      "default": 0
+    },
+    "tarif_jam_mengajar": {
+      "type": "number",
+      "description": "Tarif per jam mengajar terjadwal",
+      "default": 50000
+    },
+    "tarif_jam_kehadiran": {
+      "type": "number",
+      "description": "Tarif per jam kehadiran non-jadwal",
+      "default": 30000
+    },
+    "tunjangan_1": {
+      "type": "number",
+      "description": "Tunjangan 1",
+      "default": 0
+    },
+    "tunjangan_2": {
+      "type": "number",
+      "description": "Tunjangan 2",
+      "default": 0
+    },
+    "tunjangan_3": {
+      "type": "number",
+      "description": "Tunjangan 3",
+      "default": 0
+    },
+    "tunjangan_4": {
+      "type": "number",
+      "description": "Tunjangan 4",
+      "default": 0
+    },
+    "tunjangan_5": {
+      "type": "number",
+      "description": "Tunjangan 5",
+      "default": 0
+    },
+    "potongan_1": {
+      "type": "number",
+      "description": "Potongan 1",
+      "default": 0
+    },
+    "potongan_2": {
+      "type": "number",
+      "description": "Potongan 2",
+      "default": 0
+    },
+    "potongan_3": {
+      "type": "number",
+      "description": "Potongan 3",
+      "default": 0
+    },
+    "potongan_4": {
+      "type": "number",
+      "description": "Potongan 4",
+      "default": 0
+    },
+    "potongan_5": {
+      "type": "number",
+      "description": "Potongan 5",
+      "default": 0
+    },
+    "nama_tunjangan_1": {
+      "type": "string",
+      "description": "Nama tunjangan 1",
+      "default": "Tunjangan 1"
+    },
+    "nama_tunjangan_2": {
+      "type": "string",
+      "description": "Nama tunjangan 2",
+      "default": "Tunjangan 2"
+    },
+    "nama_tunjangan_3": {
+      "type": "string",
+      "description": "Nama tunjangan 3",
+      "default": "Tunjangan 3"
+    },
+    "nama_tunjangan_4": {
+      "type": "string",
+      "description": "Nama tunjangan 4",
+      "default": "Tunjangan 4"
+    },
+    "nama_tunjangan_5": {
+      "type": "string",
+      "description": "Nama tunjangan 5",
+      "default": "Tunjangan 5"
+    },
+    "nama_potongan_1": {
+      "type": "string",
+      "description": "Nama potongan 1",
+      "default": "Potongan 1"
+    },
+    "nama_potongan_2": {
+      "type": "string",
+      "description": "Nama potongan 2",
+      "default": "Potongan 2"
+    },
+    "nama_potongan_3": {
+      "type": "string",
+      "description": "Nama potongan 3",
+      "default": "Potongan 3"
+    },
+    "nama_potongan_4": {
+      "type": "string",
+      "description": "Nama potongan 4",
+      "default": "Potongan 4"
+    },
+    "nama_potongan_5": {
+      "type": "string",
+      "description": "Nama potongan 5",
+      "default": "Potongan 5"
+    },
+    "status_pembayaran": {
+      "type": "string",
+      "enum": [
+        "Belum Dibayar",
+        "Dibayar",
+        "Ditunda"
+      ],
+      "default": "Belum Dibayar",
+      "description": "Status pembayaran honor"
+    },
+    "tanggal_pembayaran": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pembayaran"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan tambahan"
+    }
+  },
+  "required": [
+    "guru_id",
+    "bulan",
+    "tahun"
+  ]
+}

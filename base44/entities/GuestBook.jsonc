@@ -1,0 +1,48 @@
+{
+  "name": "GuestBook",
+  "type": "object",
+  "properties": {
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kunjungan"
+    },
+    "jam_datang": {
+      "type": "string",
+      "description": "Jam kedatangan"
+    },
+    "jam_keluar": {
+      "type": "string",
+      "description": "Jam kepulangan"
+    },
+    "nama_tamu": {
+      "type": "string",
+      "description": "Nama tamu"
+    },
+    "instansi": {
+      "type": "string",
+      "description": "Asal instansi/lembaga"
+    },
+    "keperluan": {
+      "type": "string",
+      "description": "Keperluan kunjungan"
+    },
+    "yang_dituju": {
+      "type": "string",
+      "description": "Yang dituju"
+    },
+    "nomor_hp": {
+      "type": "string",
+      "description": "Nomor HP tamu"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "tanggal",
+    "nama_tamu",
+    "keperluan"
+  ]
+}

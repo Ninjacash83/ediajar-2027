@@ -1,0 +1,73 @@
+{
+  "name": "ForumPost",
+  "type": "object",
+  "properties": {
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "judul": {
+      "type": "string",
+      "description": "Judul topik diskusi"
+    },
+    "konten": {
+      "type": "string",
+      "description": "Isi diskusi"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Pertanyaan",
+        "Diskusi",
+        "Pengumuman",
+        "Tugas",
+        "Umum"
+      ],
+      "default": "Umum"
+    },
+    "penulis_id": {
+      "type": "string",
+      "description": "ID penulis (siswa/guru)"
+    },
+    "penulis_nama": {
+      "type": "string",
+      "description": "Nama penulis"
+    },
+    "penulis_tipe": {
+      "type": "string",
+      "enum": [
+        "Siswa",
+        "Guru"
+      ],
+      "default": "Siswa"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file lampiran"
+    },
+    "is_pinned": {
+      "type": "boolean",
+      "default": false,
+      "description": "Topik dipinned"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Aktif",
+        "Ditutup",
+        "Dihapus"
+      ],
+      "default": "Aktif"
+    }
+  },
+  "required": [
+    "judul",
+    "konten",
+    "penulis_id",
+    "penulis_nama"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "StudentPermission",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal mulai izin"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal selesai izin"
+    },
+    "jenis_izin": {
+      "type": "string",
+      "enum": [
+        "Sakit",
+        "Izin",
+        "Keperluan Keluarga",
+        "Lainnya"
+      ],
+      "default": "Izin",
+      "description": "Jenis izin"
+    },
+    "alasan": {
+      "type": "string",
+      "description": "Alasan izin"
+    },
+    "surat_izin_url": {
+      "type": "string",
+      "description": "URL file surat izin"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Disetujui",
+        "Ditolak"
+      ],
+      "default": "Pending",
+      "description": "Status persetujuan"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan dari guru/admin"
+    },
+    "disetujui_oleh": {
+      "type": "string",
+      "description": "Nama yang menyetujui"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "tanggal_mulai",
+    "tanggal_selesai",
+    "jenis_izin",
+    "alasan"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "name": "MedicineStock",
+  "type": "object",
+  "properties": {
+    "nama_obat": {
+      "type": "string",
+      "description": "Nama obat"
+    },
+    "jenis_obat": {
+      "type": "string",
+      "enum": [
+        "Tablet",
+        "Kapsul",
+        "Sirup",
+        "Salep",
+        "Tetes",
+        "Plester",
+        "Perban",
+        "Antiseptik",
+        "Lainnya"
+      ],
+      "default": "Tablet"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Obat Bebas",
+        "Obat Bebas Terbatas",
+        "Obat Keras",
+        "Alat Kesehatan",
+        "P3K"
+      ],
+      "default": "Obat Bebas"
+    },
+    "satuan": {
+      "type": "string",
+      "enum": [
+        "Strip",
+        "Box",
+        "Botol",
+        "Tube",
+        "Pcs",
+        "Pack"
+      ],
+      "default": "Strip"
+    },
+    "stok": {
+      "type": "number",
+      "description": "Jumlah stok saat ini",
+      "default": 0
+    },
+    "stok_minimum": {
+      "type": "number",
+      "description": "Batas minimum stok",
+      "default": 5
+    },
+    "tanggal_kadaluarsa": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal kadaluarsa"
+    },
+    "no_batch": {
+      "type": "string",
+      "description": "Nomor batch produksi"
+    },
+    "lokasi_penyimpanan": {
+      "type": "string",
+      "description": "Lokasi penyimpanan di UKS"
+    },
+    "harga_satuan": {
+      "type": "number",
+      "description": "Harga per satuan"
+    },
+    "supplier": {
+      "type": "string",
+      "description": "Nama supplier/toko obat"
+    },
+    "indikasi": {
+      "type": "string",
+      "description": "Kegunaan/indikasi obat"
+    },
+    "dosis": {
+      "type": "string",
+      "description": "Dosis penggunaan"
+    },
+    "catatan": {
+      "type": "string",
+      "description": "Catatan tambahan"
+    }
+  },
+  "required": [
+    "nama_obat",
+    "jenis_obat",
+    "stok"
+  ]
+}

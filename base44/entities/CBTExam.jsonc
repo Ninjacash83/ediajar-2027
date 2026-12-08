@@ -1,0 +1,91 @@
+{
+  "name": "CBTExam",
+  "type": "object",
+  "properties": {
+    "judul_ujian": {
+      "type": "string",
+      "description": "Judul ujian"
+    },
+    "mata_pelajaran_id": {
+      "type": "string",
+      "description": "ID mata pelajaran"
+    },
+    "kelas_id": {
+      "type": "string",
+      "description": "ID kelas yang mengikuti ujian"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru pembuat ujian"
+    },
+    "tanggal_mulai": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Tanggal dan waktu mulai ujian"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Tanggal dan waktu selesai ujian"
+    },
+    "durasi": {
+      "type": "number",
+      "description": "Durasi ujian dalam menit"
+    },
+    "waktu_per_soal": {
+      "type": "number",
+      "default": 0,
+      "description": "Batas waktu per soal dalam detik (0 = tidak ada batas)"
+    },
+    "jumlah_soal": {
+      "type": "number",
+      "description": "Jumlah soal"
+    },
+    "acak_soal": {
+      "type": "boolean",
+      "default": false,
+      "description": "Acak urutan soal"
+    },
+    "acak_jawaban": {
+      "type": "boolean",
+      "default": false,
+      "description": "Acak urutan jawaban"
+    },
+    "tampilkan_nilai": {
+      "type": "boolean",
+      "default": true,
+      "description": "Tampilkan nilai setelah selesai"
+    },
+    "tampilkan_pembahasan": {
+      "type": "boolean",
+      "default": false,
+      "description": "Tampilkan pembahasan setelah selesai"
+    },
+    "passing_grade": {
+      "type": "number",
+      "default": 75,
+      "description": "Nilai minimum kelulusan"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Aktif",
+        "Selesai",
+        "Ditutup"
+      ],
+      "default": "Draft",
+      "description": "Status ujian"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan ujian"
+    }
+  },
+  "required": [
+    "judul_ujian",
+    "mata_pelajaran_id",
+    "tanggal_mulai",
+    "durasi"
+  ]
+}

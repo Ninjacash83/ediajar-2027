@@ -1,0 +1,60 @@
+{
+  "name": "QueueTicket",
+  "type": "object",
+  "properties": {
+    "nomor_antrian": {
+      "type": "string",
+      "description": "Nomor antrian (contoh: A-015)"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pengambilan antrian"
+    },
+    "jam_ambil": {
+      "type": "string",
+      "description": "Jam pengambilan antrian (HH:MM)"
+    },
+    "jenis_layanan_id": {
+      "type": "string",
+      "description": "ID jenis layanan"
+    },
+    "nama_pengunjung": {
+      "type": "string",
+      "description": "Nama pengunjung"
+    },
+    "nomor_hp": {
+      "type": "string",
+      "description": "Nomor HP pengunjung (opsional)"
+    },
+    "loket_id": {
+      "type": "string",
+      "description": "ID loket yang melayani"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Menunggu",
+        "Dipanggil",
+        "Selesai",
+        "Terlewati"
+      ],
+      "default": "Menunggu"
+    },
+    "jam_panggil": {
+      "type": "string",
+      "description": "Jam saat dipanggil (HH:MM)"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam saat selesai dilayani (HH:MM)"
+    }
+  },
+  "required": [
+    "nomor_antrian",
+    "tanggal",
+    "jam_ambil",
+    "jenis_layanan_id",
+    "nama_pengunjung"
+  ]
+}

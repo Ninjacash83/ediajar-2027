@@ -1,0 +1,73 @@
+{
+  "name": "IQQuestion",
+  "type": "object",
+  "properties": {
+    "test_id": {
+      "type": "string",
+      "description": "ID tes IQ"
+    },
+    "teks_soal": {
+      "type": "string",
+      "description": "Teks pertanyaan"
+    },
+    "opsi_a": {
+      "type": "string",
+      "description": "Opsi jawaban A"
+    },
+    "opsi_b": {
+      "type": "string",
+      "description": "Opsi jawaban B"
+    },
+    "opsi_c": {
+      "type": "string",
+      "description": "Opsi jawaban C"
+    },
+    "opsi_d": {
+      "type": "string",
+      "description": "Opsi jawaban D"
+    },
+    "jawaban_benar": {
+      "type": "string",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "description": "Jawaban yang benar"
+    },
+    "kategori": {
+      "type": "string",
+      "enum": [
+        "Verbal",
+        "Numerik",
+        "Logis",
+        "Spasial",
+        "Pola"
+      ],
+      "default": "Verbal",
+      "description": "Kategori soal IQ"
+    },
+    "jenjang": {
+      "type": "string",
+      "enum": [
+        "",
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "default": "",
+      "description": "Jenjang soal: SD (setara SD/MI/Paket A), SMP (setara SMP/MTs/Paket B), SMA (setara SMA/SMK/MA/Paket C). Kosong = semua jenjang."
+    },
+    "urutan": {
+      "type": "number",
+      "description": "Urutan soal"
+    }
+  },
+  "required": [
+    "test_id",
+    "teks_soal",
+    "jawaban_benar",
+    "kategori"
+  ]
+}

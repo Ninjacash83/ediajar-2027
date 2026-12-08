@@ -1,0 +1,83 @@
+{
+  "name": "TeacherSupervision",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru yang disupervisi"
+    },
+    "supervisor_id": {
+      "type": "string",
+      "description": "ID supervisor/kepala sekolah"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "kelas_id": {
+      "type": "string"
+    },
+    "mata_pelajaran": {
+      "type": "string"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "perencanaan_pembelajaran": {
+      "type": "number",
+      "description": "Skor 1-4"
+    },
+    "pelaksanaan_pembukaan": {
+      "type": "number"
+    },
+    "pelaksanaan_inti": {
+      "type": "number"
+    },
+    "pelaksanaan_penutup": {
+      "type": "number"
+    },
+    "pengelolaan_kelas": {
+      "type": "number"
+    },
+    "penggunaan_media": {
+      "type": "number"
+    },
+    "penilaian_pembelajaran": {
+      "type": "number"
+    },
+    "penguasaan_materi": {
+      "type": "number"
+    },
+    "interaksi_siswa": {
+      "type": "number"
+    },
+    "catatan": {
+      "type": "string"
+    },
+    "rekomendasi": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Selesai"
+      ],
+      "default": "Draft"
+    }
+  },
+  "required": [
+    "guru_id",
+    "tanggal",
+    "mata_pelajaran",
+    "semester",
+    "tahun_ajaran"
+  ]
+}

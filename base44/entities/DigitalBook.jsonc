@@ -1,0 +1,87 @@
+{
+  "name": "DigitalBook",
+  "type": "object",
+  "properties": {
+    "judul": {
+      "type": "string",
+      "description": "Judul buku digital"
+    },
+    "pengarang": {
+      "type": "string",
+      "description": "Nama pengarang"
+    },
+    "penerbit": {
+      "type": "string",
+      "description": "Nama penerbit"
+    },
+    "tahun_terbit": {
+      "type": "string",
+      "description": "Tahun terbit"
+    },
+    "isbn": {
+      "type": "string",
+      "description": "Nomor ISBN"
+    },
+    "jenis_koleksi": {
+      "type": "string",
+      "enum": [
+        "Buku Teks Pelajaran",
+        "Buku Referensi",
+        "Buku Fiksi",
+        "Buku Non-Fiksi",
+        "Jurnal & Makalah",
+        "Modul Pembelajaran",
+        "Ensiklopedia",
+        "Biografi",
+        "Agama",
+        "Sains & Teknologi",
+        "Lainnya"
+      ],
+      "default": "Buku Teks Pelajaran",
+      "description": "Jenis koleksi buku digital"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi atau sinopsis buku"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file buku digital (PDF/EPUB) yang diupload"
+    },
+    "link_buku": {
+      "type": "string",
+      "description": "Link eksternal buku (Google Drive, Scribd, dll)"
+    },
+    "nama_file": {
+      "type": "string",
+      "description": "Nama file asli"
+    },
+    "cover_url": {
+      "type": "string",
+      "description": "URL gambar cover buku"
+    },
+    "ukuran_file": {
+      "type": "string",
+      "description": "Ukuran file (misal: 2.5 MB)"
+    },
+    "tipe_file": {
+      "type": "string",
+      "description": "Tipe file (pdf, epub, dll)"
+    },
+    "jumlah_download": {
+      "type": "number",
+      "default": 0,
+      "description": "Jumlah download / buka link"
+    },
+    "aktif": {
+      "type": "boolean",
+      "default": true,
+      "description": "Status aktif (tersedia untuk didownload)"
+    }
+  },
+  "required": [
+    "judul",
+    "pengarang",
+    "jenis_koleksi"
+  ]
+}

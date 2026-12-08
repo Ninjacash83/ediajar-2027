@@ -1,0 +1,54 @@
+{
+  "name": "TeacherAttendance",
+  "type": "object",
+  "properties": {
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Hadir",
+        "Izin",
+        "Sakit",
+        "Alpa"
+      ]
+    },
+    "jam_masuk": {
+      "type": "string",
+      "description": "Jam masuk (HH:MM)"
+    },
+    "jam_pulang": {
+      "type": "string",
+      "description": "Jam pulang (HH:MM)"
+    },
+    "hadir_sesuai_jadwal": {
+      "type": "number",
+      "description": "Jumlah jam hadir sesuai jadwal mengajar",
+      "default": 0
+    },
+    "hadir_tanpa_jadwal": {
+      "type": "number",
+      "description": "Jumlah jam hadir tanpa jadwal mengajar",
+      "default": 0
+    },
+    "presensi_method": {
+      "type": "string",
+      "enum": [
+        "barcode",
+        "rfid_fingerprint"
+      ],
+      "description": "Metode presensi: barcode (Absensi Barcode) atau rfid_fingerprint (Presensi RFID + Fingerprint)"
+    }
+  },
+  "required": [
+    "guru_id",
+    "tanggal",
+    "status"
+  ]
+}

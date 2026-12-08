@@ -1,0 +1,39 @@
+{
+  "name": "IQTest",
+  "type": "object",
+  "properties": {
+    "judul_tes": {
+      "type": "string",
+      "description": "Judul tes IQ"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi tes"
+    },
+    "durasi_menit": {
+      "type": "number",
+      "default": 30,
+      "description": "Durasi pengerjaan tes dalam menit"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Aktif",
+        "Selesai"
+      ],
+      "default": "Draft",
+      "description": "Status tes"
+    },
+    "kelas_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ID kelas yang mengikuti tes (kosong = semua kelas)"
+    }
+  },
+  "required": [
+    "judul_tes"
+  ]
+}

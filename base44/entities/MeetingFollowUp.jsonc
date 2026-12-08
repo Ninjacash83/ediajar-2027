@@ -1,0 +1,45 @@
+{
+  "name": "MeetingFollowUp",
+  "type": "object",
+  "properties": {
+    "meeting_id": {
+      "type": "string",
+      "description": "ID jadwal rapat"
+    },
+    "tugas": {
+      "type": "string",
+      "description": "Deskripsi tugas tindak lanjut"
+    },
+    "penanggung_jawab": {
+      "type": "string",
+      "description": "Nama penanggung jawab"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Belum Dikerjakan",
+        "Dalam Proses",
+        "Selesai",
+        "Terlambat"
+      ],
+      "default": "Belum Dikerjakan"
+    },
+    "keterangan": {
+      "type": "string"
+    },
+    "tanggal_selesai": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "meeting_id",
+    "tugas",
+    "penanggung_jawab",
+    "deadline"
+  ]
+}

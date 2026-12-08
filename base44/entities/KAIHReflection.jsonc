@@ -1,0 +1,76 @@
+{
+  "name": "KAIHReflection",
+  "type": "object",
+  "properties": {
+    "siswa_id": {
+      "type": "string"
+    },
+    "siswa_nama": {
+      "type": "string"
+    },
+    "kelas_id": {
+      "type": "string"
+    },
+    "kelas_nama": {
+      "type": "string"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "program_id": {
+      "type": "string"
+    },
+    "perasaan": {
+      "type": "string",
+      "enum": [
+        "Sangat Baik",
+        "Baik",
+        "Biasa",
+        "Kurang Baik"
+      ],
+      "default": "Baik"
+    },
+    "isi": {
+      "type": "string",
+      "description": "Jurnal refleksi siswa hari ini"
+    },
+    "syukur": {
+      "type": "string"
+    },
+    "target_besok": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draf",
+        "Menunggu Tanggapan",
+        "Ditanggapi"
+      ],
+      "default": "Menunggu Tanggapan",
+      "enumColors": [
+        "gray",
+        "yellow",
+        "green"
+      ]
+    },
+    "tanggapan_guru": {
+      "type": "string"
+    },
+    "penanggung_guru": {
+      "type": "string"
+    },
+    "tanggapan_ortu": {
+      "type": "string"
+    },
+    "penanggung_ortu": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "siswa_id",
+    "tanggal",
+    "isi"
+  ]
+}

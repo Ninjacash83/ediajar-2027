@@ -1,0 +1,123 @@
+{
+  "name": "PeerObservation",
+  "type": "object",
+  "properties": {
+    "observed_teacher_id": {
+      "type": "string",
+      "description": "ID Teacher yang diobservasi"
+    },
+    "observer_teacher_id": {
+      "type": "string",
+      "description": "ID Teacher sejawat/observer"
+    },
+    "subject_id": {
+      "type": "string"
+    },
+    "class_id": {
+      "type": "string"
+    },
+    "school_id": {
+      "type": "string"
+    },
+    "tahun_ajaran": {
+      "type": "string"
+    },
+    "semester": {
+      "type": "string",
+      "enum": [
+        "Ganjil",
+        "Genap"
+      ]
+    },
+    "konsentrasi_keahlian": {
+      "type": "string"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "jam_pelajaran": {
+      "type": "string"
+    },
+    "materi": {
+      "type": "string"
+    },
+    "model_metode": {
+      "type": "string"
+    },
+    "jumlah_peserta": {
+      "type": "number",
+      "description": "Dihitung dari entity Student berdasarkan class_id"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "SCHEDULED",
+        "IN_PROGRESS",
+        "SUBMITTED",
+        "REVIEWED",
+        "FOLLOW_UP",
+        "COMPLETED"
+      ],
+      "default": "DRAFT"
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "section_scores": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "total_score": {
+      "type": "number"
+    },
+    "final_score": {
+      "type": "number"
+    },
+    "predicate": {
+      "type": "string"
+    },
+    "catatan": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "refleksi": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "umpan_balik": {
+      "type": "object",
+      "additionalProperties": true
+    },
+    "followups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true
+      }
+    },
+    "review_note": {
+      "type": "string"
+    },
+    "updated_by": {
+      "type": "string"
+    },
+    "submitted_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "observed_teacher_id"
+  ]
+}

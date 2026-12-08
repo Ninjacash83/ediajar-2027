@@ -1,0 +1,49 @@
+{
+  "name": "PsychologyTest",
+  "type": "object",
+  "properties": {
+    "judul_tes": {
+      "type": "string",
+      "description": "Judul tes psikologi"
+    },
+    "deskripsi": {
+      "type": "string",
+      "description": "Deskripsi tes"
+    },
+    "durasi_menit": {
+      "type": "number",
+      "default": 30,
+      "description": "Durasi pengerjaan tes dalam menit"
+    },
+    "jenis_tes": {
+      "type": "string",
+      "enum": [
+        "Multiple Intelligences",
+        "Gaya Belajar",
+        "Kepribadian"
+      ],
+      "default": "Multiple Intelligences",
+      "description": "Jenis tes psikologi"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Aktif",
+        "Selesai"
+      ],
+      "default": "Draft",
+      "description": "Status tes"
+    },
+    "kelas_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "ID kelas yang mengikuti tes (kosong = semua kelas)"
+    }
+  },
+  "required": [
+    "judul_tes"
+  ]
+}

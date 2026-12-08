@@ -1,0 +1,39 @@
+{
+  "name": "KahootQuiz",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Judul kuis"
+    },
+    "description": {
+      "type": "string",
+      "description": "Deskripsi kuis"
+    },
+    "teacher_id": {
+      "type": "string",
+      "description": "ID guru pembuat"
+    },
+    "teacher_name": {
+      "type": "string",
+      "description": "Nama guru pembuat"
+    },
+    "duration_per_question": {
+      "type": "number",
+      "description": "Durasi per pertanyaan dalam detik",
+      "default": 20
+    },
+    "cover_image_url": {
+      "type": "string",
+      "description": "URL gambar cover kuis"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "title",
+    "teacher_name"
+  ]
+}

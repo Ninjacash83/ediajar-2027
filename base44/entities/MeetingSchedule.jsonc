@@ -1,0 +1,70 @@
+{
+  "name": "MeetingSchedule",
+  "type": "object",
+  "properties": {
+    "judul_rapat": {
+      "type": "string",
+      "description": "Judul/tema rapat"
+    },
+    "tanggal": {
+      "type": "string",
+      "format": "date"
+    },
+    "jam_mulai": {
+      "type": "string",
+      "description": "Jam mulai (HH:MM)"
+    },
+    "jam_selesai": {
+      "type": "string",
+      "description": "Jam selesai (HH:MM)"
+    },
+    "tempat": {
+      "type": "string",
+      "description": "Lokasi rapat"
+    },
+    "pemimpin_rapat": {
+      "type": "string",
+      "description": "Nama pemimpin rapat"
+    },
+    "jenis_rapat": {
+      "type": "string",
+      "enum": [
+        "Rutin",
+        "Insidental",
+        "Evaluasi",
+        "Koordinasi",
+        "Pleno",
+        "Lainnya"
+      ],
+      "default": "Rutin"
+    },
+    "agenda": {
+      "type": "string",
+      "description": "Agenda rapat"
+    },
+    "peserta": {
+      "type": "string",
+      "description": "Daftar peserta (JSON string array)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Terjadwal",
+        "Berlangsung",
+        "Selesai",
+        "Ditunda",
+        "Dibatalkan"
+      ],
+      "default": "Terjadwal"
+    },
+    "catatan": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "judul_rapat",
+    "tanggal",
+    "jam_mulai",
+    "tempat"
+  ]
+}

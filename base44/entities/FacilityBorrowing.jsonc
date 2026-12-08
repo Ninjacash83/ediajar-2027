@@ -1,0 +1,70 @@
+{
+  "name": "FacilityBorrowing",
+  "type": "object",
+  "properties": {
+    "peminjam": {
+      "type": "string",
+      "description": "Nama peminjam"
+    },
+    "jenis_peminjam": {
+      "type": "string",
+      "enum": [
+        "Siswa",
+        "Guru",
+        "Lainnya"
+      ],
+      "default": "Siswa",
+      "description": "Jenis peminjam"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa (jika peminjam adalah siswa)"
+    },
+    "guru_id": {
+      "type": "string",
+      "description": "ID guru (jika peminjam adalah guru)"
+    },
+    "barang_id": {
+      "type": "string",
+      "description": "ID barang yang dipinjam"
+    },
+    "jumlah": {
+      "type": "number",
+      "description": "Jumlah barang yang dipinjam"
+    },
+    "tanggal_pinjam": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal peminjaman"
+    },
+    "tanggal_kembali": {
+      "type": "string",
+      "format": "date",
+      "description": "Tanggal pengembalian"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Dipinjam",
+        "Dikembalikan"
+      ],
+      "default": "Dipinjam",
+      "description": "Status peminjaman"
+    },
+    "keperluan": {
+      "type": "string",
+      "description": "Keperluan peminjaman"
+    },
+    "keterangan": {
+      "type": "string",
+      "description": "Keterangan tambahan"
+    }
+  },
+  "required": [
+    "peminjam",
+    "jenis_peminjam",
+    "barang_id",
+    "jumlah",
+    "tanggal_pinjam"
+  ]
+}

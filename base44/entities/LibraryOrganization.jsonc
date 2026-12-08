@@ -1,0 +1,52 @@
+{
+  "name": "LibraryOrganization",
+  "type": "object",
+  "properties": {
+    "position": {
+      "type": "string",
+      "description": "Jabatan dalam struktur perpustakaan"
+    },
+    "member_name": {
+      "type": "string",
+      "description": "Nama anggota"
+    },
+    "member_id": {
+      "type": "string",
+      "description": "ID referensi ke entitas Guru atau Siswa"
+    },
+    "member_type": {
+      "type": "string",
+      "enum": [
+        "teacher",
+        "student",
+        "other"
+      ],
+      "description": "Tipe anggota"
+    },
+    "level": {
+      "type": "number",
+      "description": "Level hierarki (1 = paling atas)"
+    },
+    "warna": {
+      "type": "string",
+      "description": "Warna kartu"
+    },
+    "description": {
+      "type": "string",
+      "description": "Deskripsi singkat atau tugas"
+    },
+    "photo_url": {
+      "type": "string",
+      "description": "URL foto anggota"
+    },
+    "order": {
+      "type": "number",
+      "description": "Urutan tampilan dalam level"
+    }
+  },
+  "required": [
+    "position",
+    "member_name",
+    "member_type"
+  ]
+}

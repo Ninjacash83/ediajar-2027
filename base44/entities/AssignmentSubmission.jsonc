@@ -1,0 +1,90 @@
+{
+  "name": "AssignmentSubmission",
+  "type": "object",
+  "properties": {
+    "assignment_id": {
+      "type": "string",
+      "description": "ID tugas"
+    },
+    "siswa_id": {
+      "type": "string",
+      "description": "ID siswa"
+    },
+    "siswa_nama": {
+      "type": "string",
+      "description": "Nama siswa (diisi manual dari halaman publik)"
+    },
+    "siswa_nis": {
+      "type": "string",
+      "description": "NIS siswa (opsional)"
+    },
+    "file_url": {
+      "type": "string",
+      "description": "URL file yang dikumpulkan"
+    },
+    "file_upload_url": {
+      "type": "string",
+      "description": "URL file jawaban pertama yang diunggah langsung dari perangkat siswa"
+    },
+    "file_upload_name": {
+      "type": "string",
+      "description": "Nama asli file jawaban pertama yang diunggah siswa"
+    },
+    "file_uploads": {
+      "type": "array",
+      "description": "Daftar file jawaban yang diunggah siswa (bisa lebih dari satu, khususnya gambar)",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "URL file jawaban"
+          },
+          "name": {
+            "type": "string",
+            "description": "Nama asli file jawaban"
+          }
+        }
+      }
+    },
+    "jawaban_text": {
+      "type": "string",
+      "description": "Jawaban dalam bentuk teks"
+    },
+    "tanggal_submit": {
+      "type": "string",
+      "format": "date"
+    },
+    "jam_submit": {
+      "type": "string",
+      "description": "Jam submit (HH:MM)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Dikumpulkan",
+        "Terlambat",
+        "Dinilai"
+      ],
+      "default": "Dikumpulkan"
+    },
+    "nilai": {
+      "type": "number",
+      "description": "Nilai yang diberikan"
+    },
+    "feedback": {
+      "type": "string",
+      "description": "Feedback dari guru"
+    },
+    "tanggal_dinilai": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "required": [
+    "assignment_id",
+    "siswa_id",
+    "tanggal_submit"
+  ]
+}
